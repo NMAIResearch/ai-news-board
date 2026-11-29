@@ -1,5 +1,205 @@
 [
   {
+    "id": "alert_60f3f1f92819e3af5a51e908",
+    "timestamp": "2026-11-28T18:02:08.500526+00:00",
+    "alert_schema_version": 2,
+    "source": "EU AI Office & Digital Strategy",
+    "jurisdiction": "European Union",
+    "title": "Commission hosts Apply AI Summit to boost Europe’s AI innovation and uptake",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/commission-hosts-apply-ai-summit-boost-europes-ai-innovation-and-uptake",
+    "source_queue_priority": 1,
+    "substantive_priority": 4,
+    "is_operator_duty_shift": false,
+    "duty_type": "none",
+    "statutory_reference": null,
+    "summary": "The document announces the Apply AI Summit and related events, highlighting the one-year anniversary of the Apply AI Strategy. It mentions a consultation on a draft template for fundamental rights impact assessments under Article 27 of the AI Act, but this is a feedback collection process, not a binding duty shift for operators in this specific text.",
+    "denominator_disclosed": "no",
+    "actionable_trigger": "Monitor the outcome of the feedback collection on the Article 27 fundamental rights impact assessment template.",
+    "evaluation_method": "local-model",
+    "model": "qwen3.8:latest",
+    "reviewed": false,
+    "source_sha256": "89a41445899ffe05a6aa60c6c637fde8e0eaa9f431728823bc768545a0b6e024",
+    "source_text_sha256": "8afc1ea47cc65cca27d87dea3f133b34da0035f11dcb711ba1be29ff9ba650e1",
+    "assessment_version": 4,
+    "assessment_coverage": {
+      "scope": "extracted text",
+      "selection_status": "selected",
+      "selector": "full-text",
+      "text_chars": 2042,
+      "ranges": [
+        [
+          0,
+          2042
+        ]
+      ],
+      "passages_total": 1,
+      "passages_read": 1,
+      "passages_left": 0,
+      "selected_text_sha256": "8afc1ea47cc65cca27d87dea3f133b34da0035f11dcb711ba1be29ff9ba650e1"
+    },
+    "source_capture_url": "https://digital-strategy.ec.europa.eu/en/news/commission-hosts-apply-ai-summit-boost-europes-ai-innovation-and-uptake",
+    "document_status": "other",
+    "ai_relevance": "relevant",
+    "evidence_quote": "The Commission is collecting feedback on the draft template for a questionnaire to facilitate certain deployers of high-risk AI system in complying with their obligations to prepare a fundamental rights impact assessment under Article 27 AI Act.",
+    "assessment_error": null
+  },
+  {
+    "id": "alert_03bfd32bbdf9fbccc36cc55a",
+    "timestamp": "2026-11-28T18:01:47.064108+00:00",
+    "alert_schema_version": 2,
+    "source": "EU AI Office & Digital Strategy",
+    "jurisdiction": "European Union",
+    "title": "Call for evidence on advertising repositories",
+    "url": "https://digital-strategy.ec.europa.eu/en/consultations/call-evidence-advertising-repositories",
+    "source_queue_priority": 1,
+    "substantive_priority": 3,
+    "is_operator_duty_shift": false,
+    "duty_type": "transparency",
+    "statutory_reference": "Under Article 39 of the DSA, providers of VLOPs and VLOSEs are required to maintain publicly accessible repositories of advertisements displayed on their services.",
+    "summary": "The document outlines a call for evidence regarding upcoming technical guidelines for advertising repositories under the Digital Services Act. While Article 39 imposes a binding duty on VLOPs and VLOSEs to maintain these repositories, the specific guidelines discussed are in a consultation phase and not yet binding. The measure is relevant to transparency but does not constitute a new duty shift for AI operators specifically, as it targets platform-level ad transparency.",
+    "denominator_disclosed": "n/a",
+    "actionable_trigger": "Monitor the targeted public consultation in 2027 and the planned publication of guidelines in Q2 2028 for final operational requirements.",
+    "evaluation_method": "local-model",
+    "model": "qwen3.8:latest",
+    "reviewed": false,
+    "source_sha256": "57105560522035b12a1deeca82a055f4f960404bf745f7606f1707fd89e1db89",
+    "source_text_sha256": "0f318c9376bf77a7f55359e8798882c35ad5462afca10d90dfca3ca89555937c",
+    "assessment_version": 4,
+    "assessment_coverage": {
+      "scope": "extracted text",
+      "selection_status": "selected",
+      "selector": "full-text",
+      "text_chars": 2840,
+      "ranges": [
+        [
+          0,
+          2840
+        ]
+      ],
+      "passages_total": 1,
+      "passages_read": 1,
+      "passages_left": 0,
+      "selected_text_sha256": "0f318c9376bf77a7f55359e8798882c35ad5462afca10d90dfca3ca89555937c"
+    },
+    "source_capture_url": "https://digital-strategy.ec.europa.eu/en/consultations/call-evidence-advertising-repositories",
+    "document_status": "consultation",
+    "ai_relevance": "relevant",
+    "evidence_quote": "The Commission is seeking feedback on upcoming technical guidelines concerning advertising repositories under the Digital Services Act (DSA).",
+    "assessment_error": null
+  },
+  {
+    "id": "alert_80406507088b3666681965e0",
+    "timestamp": "2026-11-28T18:01:17.086630+00:00",
+    "alert_schema_version": 2,
+    "source": "US Federal Register (AI Rules & Notices)",
+    "jurisdiction": "United States",
+    "title": "Regulation Crypto Asset Transactions and Regulation Crypto Asset Markets",
+    "url": "https://www.federalregister.gov/documents/2026/10/13/2026-20888/regulation-crypto-asset-transactions-and-regulation-crypto-asset-markets",
+    "source_queue_priority": 1,
+    "substantive_priority": 5,
+    "is_operator_duty_shift": false,
+    "duty_type": "none",
+    "statutory_reference": null,
+    "summary": "The document is a proposed rulemaking by the CFTC regarding the regulation of crypto asset markets and transactions. It discusses the potential benefits of integrated models for retail customers and references the AI economy in the context of compute power, but it does not establish current binding obligations for AI operators.",
+    "denominator_disclosed": "no",
+    "actionable_trigger": "Monitor for final rule adoption regarding crypto asset market regulation, as it may indirectly impact AI infrastructure costs via compute derivatives, but no direct AI operator duty is currently imposed.",
+    "evaluation_method": "local-model",
+    "model": "qwen3.8:latest",
+    "reviewed": false,
+    "source_sha256": "025c2d2cb61557c8579e85d6921086906591226b8ebf45a2fdac8ace0c9024c7",
+    "source_text_sha256": "ccc1a4a0c9ddc15ce5e9aa29723c8add5086f564fa7e3cd8901f40431ddb6b5a",
+    "assessment_version": 4,
+    "assessment_coverage": {
+      "scope": "passages only",
+      "selection_status": "selected",
+      "selector": "ai-keywords-v2",
+      "text_chars": 257700,
+      "ranges": [
+        [
+          0,
+          623
+        ],
+        [
+          59357,
+          60656
+        ],
+        [
+          78406,
+          79711
+        ],
+        [
+          165635,
+          166835
+        ],
+        [
+          173240,
+          174416
+        ],
+        [
+          228139,
+          229471
+        ],
+        [
+          229471,
+          230478
+        ]
+      ],
+      "passages_total": 7,
+      "passages_read": 7,
+      "passages_left": 0,
+      "selected_text_sha256": "23ef6489daf3cb72fca5cef8cfbf52ccfc9df94ae1c9eb53c306caa22389dcad"
+    },
+    "source_capture_url": "https://www.federalregister.gov/documents/full_text/html/2026/10/13/2026-20888.html",
+    "document_status": "proposed",
+    "ai_relevance": "not_relevant",
+    "evidence_quote": "The CFTC will continue to act to ensure access to this critical commodity by improving the financial market for compute.” CFTC, CFTC Requests Comment on the Listing of Compute Derivatives Contracts, Release No. 9286-26 (Aug. 19, 2026)",
+    "assessment_error": null
+  },
+  {
+    "id": "alert_6163d36668c7c979699c9304",
+    "timestamp": "2026-11-28T18:00:47.372445+00:00",
+    "alert_schema_version": 2,
+    "source": "US Federal Register (AI Rules & Notices)",
+    "jurisdiction": "United States",
+    "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Fraud.gov Tip Intake and Referral Form",
+    "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24266/agency-information-collection-activities-submission-for-omb-review-comment-request-fraudgov-tip",
+    "source_queue_priority": 1,
+    "substantive_priority": 5,
+    "is_operator_duty_shift": false,
+    "duty_type": "none",
+    "statutory_reference": null,
+    "summary": "The document is a US Federal notice regarding the Paperwork Reduction Act (PRA) for a fraud reporting form. It mentions the use of an AI tool to assist with data standardization and routing but does not impose binding regulatory duties on AI operators. It is a procedural notice for public comment on an information collection, not a regulatory mandate.",
+    "denominator_disclosed": "yes",
+    "actionable_trigger": "No immediate action required for AI operators; monitor for final OMB approval if tracking US government AI usage in fraud detection.",
+    "evaluation_method": "local-model",
+    "model": "qwen3.8:latest",
+    "reviewed": false,
+    "source_sha256": "43e55516b26546c1cfd7815cb9dc2f191df492b6046eceaede9482fd5bda07c8",
+    "source_text_sha256": "7bbc713d0edeb2173c086c6489ffd4c03f90fce08e25d542320f0d00771e90d3",
+    "assessment_version": 4,
+    "assessment_coverage": {
+      "scope": "extracted text",
+      "selection_status": "selected",
+      "selector": "full-text",
+      "text_chars": 3964,
+      "ranges": [
+        [
+          0,
+          3964
+        ]
+      ],
+      "passages_total": 1,
+      "passages_read": 1,
+      "passages_left": 0,
+      "selected_text_sha256": "7bbc713d0edeb2173c086c6489ffd4c03f90fce08e25d542320f0d00771e90d3"
+    },
+    "source_capture_url": "https://www.federalregister.gov/documents/full_text/html/2026/11/30/2026-24266.html",
+    "document_status": "consultation",
+    "ai_relevance": "relevant",
+    "evidence_quote": "An artificial intelligence tool will process the initial entry and populate it into standardized fields, along with suggested routing recommendations, which respondents can review and edit before submitting.",
+    "assessment_error": null
+  },
+  {
     "id": "alert_a792c265d6e290d06b44b6b9",
     "timestamp": "2026-11-27T06:00:56.959629+00:00",
     "alert_schema_version": 2,
@@ -4275,45 +4475,6 @@
     "ai_relevance": "relevant",
     "evidence_quote": "To aid Congress's understanding of these issues, the Office is soliciting written responses on the subjects of inquiry below.",
     "assessment_error": null
-  },
-  {
-    "id": "alert_80406507088b3666681965e0",
-    "timestamp": "2026-11-10T06:01:05.256368+00:00",
-    "alert_schema_version": 2,
-    "source": "US Federal Register (AI Rules & Notices)",
-    "jurisdiction": "United States",
-    "title": "Regulation Crypto Asset Transactions and Regulation Crypto Asset Markets",
-    "url": "https://www.federalregister.gov/documents/2026/10/13/2026-20888/regulation-crypto-asset-transactions-and-regulation-crypto-asset-markets",
-    "source_queue_priority": 1,
-    "substantive_priority": null,
-    "is_operator_duty_shift": false,
-    "duty_type": "none",
-    "statutory_reference": null,
-    "summary": "Unassessed capture from US Federal Register (AI Rules & Notices): Regulation Crypto Asset Transactions and Regulation Crypto Asset Markets",
-    "denominator_disclosed": "unassessed",
-    "actionable_trigger": "Review the captured primary document.",
-    "evaluation_method": "unassessed",
-    "model": "qwen3.8:latest",
-    "reviewed": false,
-    "source_sha256": "025c2d2cb61557c8579e85d6921086906591226b8ebf45a2fdac8ace0c9024c7",
-    "source_text_sha256": "ccc1a4a0c9ddc15ce5e9aa29723c8add5086f564fa7e3cd8901f40431ddb6b5a",
-    "assessment_version": 4,
-    "assessment_coverage": {
-      "scope": "unassessed",
-      "selection_status": "not assessed",
-      "selector": "ai-keywords-v2",
-      "text_chars": 257700,
-      "ranges": [],
-      "passages_total": 7,
-      "passages_read": 0,
-      "passages_left": 7,
-      "selected_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    "source_capture_url": "https://www.federalregister.gov/documents/full_text/html/2026/10/13/2026-20888.html",
-    "document_status": "unassessed",
-    "ai_relevance": "unassessed",
-    "evidence_quote": null,
-    "assessment_error": "supporting quote is absent from the selected source ranges"
   },
   {
     "id": "alert_936364687ed6528a67f762c7",
