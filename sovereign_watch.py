@@ -9,7 +9,7 @@ Daily regulatory intake:
 4. Evaluates captured source text as unverified machine candidates with bounded retries.
 5. Monitors local jurisdiction-pack changes without publishing local paths or private contents.
 6. Writes public alert records, local runtime logs and desktop notifications.
-7. Rebuilds the AI News Board and Mission Control command deck.
+7. Rebuilds the AI News Board.
 """
 
 from __future__ import annotations
@@ -587,8 +587,8 @@ def send_desktop_notification(title: str, body: str, urgency: str = "normal") ->
 
 
 def send_pre_warning() -> None:
-    """Sends desktop warning 5 minutes before scheduled 06:00 AM Qwen execution."""
-    msg = "Qwen 3.8 (27B) will engage GPU VRAM in 5 minutes (06:00 AM). Please ensure gaming / heavy GPU loads are paused."
+    """Sends desktop warning 5 minutes before scheduled 18:00 Qwen execution."""
+    msg = "Qwen 3.8 (27B) will engage GPU VRAM in 5 minutes (18:00). Please ensure gaming / heavy GPU loads are paused."
     print(f"[{dt.datetime.now().strftime('%H:%M:%S')}] ⚡ Dispatching 5-minute GPU pre-warning...")
     send_desktop_notification("⚡ Sovereign Watch: GPU Pre-Warning (5m)", msg, urgency="critical")
 
@@ -816,14 +816,10 @@ def write_alert_bulletin(alerts: List[Dict[str, Any]], health=None) -> pathlib.P
 
 
 def run_rebuilds() -> None:
-    """Run each configured local rebuild and propagate any failure."""
+    """Rebuild the news board and propagate a build failure."""
     build_py = HERE / "build.py"
     if build_py.exists():
         subprocess.run([sys.executable, str(build_py)], cwd=HERE, check=True)
-
-    deck_py = WORKSPACE_ROOT / "Workflow" / "records" / "build_command_deck.py"
-    if deck_py.exists():
-        subprocess.run([sys.executable, str(deck_py)], cwd=deck_py.parent, check=True)
 
 
 def run_surveillance_pass(model: str = DEFAULT_MODEL, trigger_rebuild: bool = True) -> Tuple[int, int]:
