@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-29 12:34 UTC",
+ "fetched": "2026-11-29 18:20 UTC",
  "items": [
   {
    "entity": "",
@@ -48,6 +48,52 @@
    "entity_basis": "unresolved"
   },
   {
+   "entity": "",
+   "headline": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+   "date": "Sun, 29 Nov 2026",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "N",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "techcrunch.com",
+     "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 7,
+    "total": 7
+   },
+   "label_evidence": "model read all 7 figure-sentence(s); 1 of 7 figure-sentence(s) matched a base cue",
+   "content_hash": "b0fab6a6573d0ebb867b4fe5462702140fabb348c907ab8413425dfde440b1ba",
+   "evidence_hash": "2c19161e573be0121646a69a0d51cdce9506074b0f5d2af2196523b680d498ae",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "Salesforce",
+     "count": 3
+    },
+    {
+     "name": "Anthropic",
+     "count": 2
+    },
+    {
+     "name": "Nvidia",
+     "count": 2
+    }
+   ],
+   "publisher_topic": "Accel",
+   "entity_basis": "unresolved"
+  },
+  {
    "entity": "Anthropic",
    "headline": "Anthropic denies that Claude is ‘trained to sabotage work’",
    "date": "Sat, 28 Nov 2026",
@@ -63,19 +109,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 3,
     "total": 3
    },
-   "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "b3895d98cec6f7f1555fdb5ed001520ce04bc1c998a5579d786b57501812921f",
    "evidence_hash": "4735b55a6746496fbb3eeef0e23ee313005c39cf90b8e9122678212f9c7a91cf",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Anthropic",
@@ -105,18 +151,18 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "label_evidence": "no figure in 1711 chars of article text",
    "evidence_method": "rule",
    "evidence_coverage": {
     "seen": 0,
     "total": 0
    },
-   "label_evidence": "no figure in 1711 chars of article text",
+   "label_schema_version": 2,
    "content_hash": "792cd2333d5782fecc1eead43f9588487b38d3bb25c8223fee342e5c94a63be5",
    "evidence_hash": "722a4b84479ec65627fae18256a9935c13817edb6129e2b526355994b6040abb",
-   "label_schema_version": 2,
-   "auto_labelled": true,
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "OpenAI",
@@ -150,18 +196,18 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "label_evidence": "no figure in 5558 chars of article text",
    "evidence_method": "rule",
    "evidence_coverage": {
     "seen": 0,
     "total": 0
    },
-   "label_evidence": "no figure in 5558 chars of article text",
+   "label_schema_version": 2,
    "content_hash": "33edd3c084ddbb8a40d5694da4ba9307feac05db23b700be5af5b43b2574e528",
    "evidence_hash": "daa42ecb99a24ae351d427800fc379bb0a2ea80377f490338be8ec3e184f4bae",
-   "label_schema_version": 2,
-   "auto_labelled": true,
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Anthropic",
@@ -367,52 +413,6 @@
    "entity_basis": "headline"
   },
   {
-   "entity": "Nvidia",
-   "headline": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-   "date": "Wed, 25 Nov 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "N",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "techcrunch.com",
-     "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 1,
-    "total": 1
-   },
-   "label_schema_version": 2,
-   "content_hash": "a58ca6d460f230a699537cff000b0cdd312320e7d72551e7ecd67f34b4d9f1fb",
-   "evidence_hash": "8608f49b96f24f2386b183ad65ca3177ed611d3d1b7db4df1b06b9fd3751a0d9",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [
-    {
-     "name": "Nvidia",
-     "count": 13
-    },
-    {
-     "name": "Anthropic",
-     "count": 2
-    },
-    {
-     "name": "Apple",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "corporate culture",
-   "entity_basis": "headline"
-  },
-  {
    "entity": "",
    "headline": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
    "date": "2026-11-28T13:54",
@@ -428,19 +428,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 1,
     "total": 1
    },
-   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "98847c22de41fecda937803fa4a97b1ee6e43ccc7ed3a142a09af968048b5e27",
    "evidence_hash": "9435d3e0446d6644c78037032b9608ff7e786898cc1ff0afec6ddbfc29542ba7",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Apple",
@@ -466,19 +466,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 3,
     "total": 3
    },
-   "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "20cff4936ffc0c603935378ac490053531afe4aa3860b25c2b0397303189afbf",
    "evidence_hash": "2071422746446144e8db2754ae03ccca3749170f5402f586bd15260086e7e68f",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Google",
@@ -1186,19 +1186,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 7 figure-sentence(s); 1 of 7 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 7,
     "total": 7
    },
-   "label_evidence": "model read all 7 figure-sentence(s); 1 of 7 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "6ff3e60815de215e70eea7c5b64bf272d8a74b15035d7d2164075a5d8c1cf164",
    "evidence_hash": "0f933fffdfaab5cb1589ef793fa75223441872de1d7580cbd098fc65c677c944",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Amazon",
@@ -1210,16 +1210,16 @@
   },
   {
    "entity": "",
-   "headline": "New York bans AI toys, including those using internet to talk to children",
-   "date": "2026-11-25",
+   "headline": "Crowdsourcing AI Agents to Solve P Equals NP",
+   "date": "Sun, 29 Nov 2026",
    "topic": "",
    "claim_type": "unclassified",
    "denominator_stated": "N",
    "reviewed": false,
    "sources": [
     {
-     "name": "theguardian.com",
-     "url": "https://www.theguardian.com/us-news/2026/nov/25/new-york-bans-ai-toys",
+     "name": "pequalnp.com",
+     "url": "https://pequalnp.com/pnp",
      "source_type": "other",
      "source_tier": 3
     }
@@ -1227,23 +1227,18 @@
    "rating": "ok",
    "evidence_method": "local-model",
    "evidence_coverage": {
-    "seen": 2,
-    "total": 2
+    "seen": 3,
+    "total": 3
    },
-   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
-   "content_hash": "5e9346f9bbfccd8a2a1eebb671a5db9375c28bc0920cf75ca9529c53e8e59a63",
-   "evidence_hash": "9d87ee7d144108533556f1cfa920cd85480d7b0678e6cdcf5a3129f9747ac5a9",
+   "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
+   "content_hash": "76e375b121b080bdd6cf230ebdf26b58e780d86490076cd551938f162a95aa22",
+   "evidence_hash": "6c08d60c4a13130885e7c19ceca9fc07e5a335356b462347702ae7cdced984cc",
    "label_schema_version": 2,
    "auto_labelled": true,
    "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
-   "mentions": [
-    {
-     "name": "Amazon",
-     "count": 5
-    }
-   ],
-   "publisher_topic": "New York",
+   "mentions": [],
+   "publisher_topic": "",
    "entity_basis": "unresolved"
   },
   {
@@ -1262,18 +1257,18 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "label_evidence": "no figure in 65 chars of article text",
    "evidence_method": "rule",
    "evidence_coverage": {
     "seen": 0,
     "total": 0
    },
-   "label_evidence": "no figure in 65 chars of article text",
+   "label_schema_version": 2,
    "content_hash": "4e4cb1cd22d7dd4c6da7037c77d27e045829022eb29842b0b4aaa596704c0a70",
    "evidence_hash": "6038bdf2670b954204259f6584d1990b4eadb29c7292985575c015cdb8f1a522",
-   "label_schema_version": 2,
-   "auto_labelled": true,
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [],
    "publisher_topic": "Character.AI",
    "entity_basis": "unresolved"
@@ -1294,19 +1289,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 4 figure-sentence(s); 0 of 4 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 4,
     "total": 4
    },
-   "label_evidence": "model read all 4 figure-sentence(s); 0 of 4 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "2467813ba6bc9e20556ebee5bcee767e6d24325711555ef978cde255d9731011",
    "evidence_hash": "dddc9e9959ba06d27b257163c730e1bb54e55f1af24c45b2f3a80a8072ffb6ed",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [],
    "publisher_topic": "",
    "entity_basis": "unresolved"
@@ -1327,19 +1322,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 34 figure-sentence(s); 1 of 34 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 34,
     "total": 34
    },
-   "label_evidence": "model read all 34 figure-sentence(s); 1 of 34 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "8aca9a4fbb374c036f892ad42bf84779649d30e5f05476896f03a54774e311e4",
    "evidence_hash": "29d89cba8e771dc440b92a4f07b4f508ebd8b35f67405b55346433b7d9d75c83",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [],
    "publisher_topic": "",
    "entity_basis": "unresolved"
@@ -1360,19 +1355,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 50 figure-sentence(s); 3 of 50 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 50,
     "total": 50
    },
-   "label_evidence": "model read all 50 figure-sentence(s); 3 of 50 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "64ff7495336b9a481d3fe7df5b8a3e21bfdec385aa976af2650c596e586661b5",
    "evidence_hash": "6e0ac2fbbcd0856585626da1eae9f12482887b1354cf2e12ada26c4523612605",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Hugging Face",
@@ -1402,19 +1397,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 9 figure-sentence(s); 0 of 9 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 9,
     "total": 9
    },
-   "label_evidence": "model read all 9 figure-sentence(s); 0 of 9 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "f0332cb6cb89a26dac2293628211a718a9e2387ec37b6b59f04a9faf8404bc1b",
    "evidence_hash": "357f6ae2042bc568a30bea96559b5d08185fea1f9ec9c6b90cdf1e12c3c22cbf",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [],
    "publisher_topic": "",
    "entity_basis": "unresolved"
@@ -1435,18 +1430,18 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "label_evidence": "no figure in 2911 chars of article text",
    "evidence_method": "rule",
    "evidence_coverage": {
     "seen": 0,
     "total": 0
    },
-   "label_evidence": "no figure in 2911 chars of article text",
+   "label_schema_version": 2,
    "content_hash": "4cfcc31502946b240c5f6cd7aacbd7181bb50fdbde5569e6c356c0cf78c5c7dd",
    "evidence_hash": "1360006b05ec7c2c88571ca295ac19c8eb820253e567660b285cbcc571ce43ae",
-   "label_schema_version": 2,
-   "auto_labelled": true,
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "OpenAI",
@@ -1476,19 +1471,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 1,
     "total": 1
    },
-   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "89e385496980faa901cf915546718d6e711410a2617e157419f70dbeae3b4e45",
    "evidence_hash": "474810fac6c94a4a8e51fa8b90b30142eb1c31a16fad7e19b1e5f36de7776cbb",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [],
    "publisher_topic": "",
    "entity_basis": "unresolved"
@@ -3361,19 +3356,19 @@
      "source_tier": 5
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 5 figure-sentence(s); 1 of 5 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 5,
     "total": 5
    },
-   "label_evidence": "model read all 5 figure-sentence(s); 1 of 5 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "27fd9fc1185bf728f5003c7feb25fb1de43584c951af7bef68c7ed79dd33846d",
    "evidence_hash": "f66ccd843f5ae4c0aadf8aeba38576bbdcc53cf2ca554f50dff3f1df562eeede",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Hugging Face",
