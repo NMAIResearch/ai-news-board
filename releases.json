@@ -1,9 +1,9 @@
 {
- "generated": "2026-11-27 06:21 UTC",
+ "generated": "2026-11-29 12:35 UTC",
  "window_days": 60,
  "counts": {
-  "total": 84,
-  "closed": 31,
+  "total": 81,
+  "closed": 28,
   "open_weights": 53
  },
  "releases": [
@@ -261,7 +261,7 @@
   },
   {
    "lab": "Inclusionai",
-   "model": "inclusionAI: Ling 3.2 Flash (free)",
+   "model": "inclusionAI: Ling 3.2 Flash",
    "id": "inclusionai/ling-3.2-flash",
    "date": "2026-11-13",
    "url": "https://openrouter.ai/inclusionai/ling-3.2-flash",
@@ -977,42 +977,6 @@
    "evidence": "open-weights",
    "evidence_note": "weights published at huggingface.co/inclusionAI/Ling-3.1-flash; downloadable and hashable",
    "hf_id": "inclusionAI/Ling-3.1-flash",
-   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
-  },
-  {
-   "lab": "OpenAI",
-   "model": "OpenAI: GPT-6.1 Sol Pro",
-   "id": "openai/gpt-6.1-sol-pro",
-   "date": "2026-09-29",
-   "url": "https://openrouter.ai/openai/gpt-6.1-sol-pro",
-   "context_length": 1050000,
-   "evidence": "closed",
-   "evidence_note": "served over an API only; no artefact to inspect",
-   "hf_id": "",
-   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
-  },
-  {
-   "lab": "OpenAI",
-   "model": "OpenAI: GPT-6.1 Sol",
-   "id": "openai/gpt-6.1-sol",
-   "date": "2026-09-29",
-   "url": "https://openrouter.ai/openai/gpt-6.1-sol",
-   "context_length": 1050000,
-   "evidence": "closed",
-   "evidence_note": "served over an API only; no artefact to inspect",
-   "hf_id": "",
-   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
-  },
-  {
-   "lab": "Anthropic",
-   "model": "Anthropic: Claude Sonnet 5.5",
-   "id": "anthropic/claude-sonnet-5.5",
-   "date": "2026-09-28",
-   "url": "https://openrouter.ai/anthropic/claude-sonnet-5.5",
-   "context_length": 1000000,
-   "evidence": "closed",
-   "evidence_note": "served over an API only; no artefact to inspect",
-   "hf_id": "",
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
   }
  ],
