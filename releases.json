@@ -1,12 +1,24 @@
 {
- "generated": "2026-11-29 18:21 UTC",
+ "generated": "2026-11-30 18:21 UTC",
  "window_days": 60,
  "counts": {
-  "total": 81,
-  "closed": 28,
-  "open_weights": 53
+  "total": 80,
+  "closed": 29,
+  "open_weights": 51
  },
  "releases": [
+  {
+   "lab": "Stepfun",
+   "model": "StepFun: Step 5",
+   "id": "stepfun/step-5",
+   "date": "2026-11-30",
+   "url": "https://openrouter.ai/stepfun/step-5",
+   "context_length": 1000000,
+   "evidence": "closed",
+   "evidence_note": "served over an API only; no artefact to inspect",
+   "hf_id": "",
+   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
+  },
   {
    "lab": "Inclusionai",
    "model": "inclusionAI: LingSante 3.1 Air VL",
@@ -18,6 +30,18 @@
    "evidence_note": "weights published at huggingface.co/inclusionAI/LingSante-3.1-air-VL; downloadable and hashable",
    "hf_id": "inclusionAI/LingSante-3.1-air-VL",
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
+  },
+  {
+   "lab": "Microsoft",
+   "model": "CogACT2-RoboDojo",
+   "id": "microsoft/CogACT2-RoboDojo",
+   "date": "2026-11-26",
+   "url": "https://huggingface.co/microsoft/CogACT2-RoboDojo",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "microsoft/CogACT2-RoboDojo",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
   },
   {
    "lab": "Microsoft",
@@ -56,6 +80,54 @@
    "source": "Hugging Face API; date is repo creation, not necessarily release"
   },
   {
+   "lab": "IBM",
+   "model": "granite-docling-v2-500m-mlx",
+   "id": "ibm-granite/granite-docling-v2-500m-mlx",
+   "date": "2026-11-26",
+   "url": "https://huggingface.co/ibm-granite/granite-docling-v2-500m-mlx",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "ibm-granite/granite-docling-v2-500m-mlx",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
+   "lab": "IBM",
+   "model": "granite-docling-v2-2b-mlx",
+   "id": "ibm-granite/granite-docling-v2-2b-mlx",
+   "date": "2026-11-26",
+   "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b-mlx",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "ibm-granite/granite-docling-v2-2b-mlx",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
+   "lab": "Inclusionai",
+   "model": "inclusionAI: Ling 3.2 Air",
+   "id": "inclusionai/ling-3.2-air",
+   "date": "2026-11-25",
+   "url": "https://openrouter.ai/inclusionai/ling-3.2-air",
+   "context_length": 262144,
+   "evidence": "open-weights",
+   "evidence_note": "weights published at huggingface.co/inclusionAI/Ling-3.2-air; downloadable and hashable",
+   "hf_id": "inclusionAI/Ling-3.2-air",
+   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
+  },
+  {
+   "lab": "Nvidia",
+   "model": "CodonFM-Encodon-5B-CDWT-v1",
+   "id": "nvidia/CodonFM-Encodon-5B-CDWT-v1",
+   "date": "2026-11-25",
+   "url": "https://huggingface.co/nvidia/CodonFM-Encodon-5B-CDWT-v1",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "nvidia/CodonFM-Encodon-5B-CDWT-v1",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
    "lab": "Upstage",
    "model": "Upstage: Solar Mini 4.5 (Preview)",
    "id": "upstage/solar-mini-4-5",
@@ -80,6 +152,18 @@
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
   },
   {
+   "lab": "Nvidia",
+   "model": "CodonFM-Encodon-5B-v1",
+   "id": "nvidia/CodonFM-Encodon-5B-v1",
+   "date": "2026-11-24",
+   "url": "https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "nvidia/CodonFM-Encodon-5B-v1",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
    "lab": "Xiaomi",
    "model": "Xiaomi: MiMo-V2.6-Flash-MOPD",
    "id": "xiaomi/mimo-v2.6-flash-mopd",
@@ -90,6 +174,18 @@
    "evidence_note": "weights published at huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-MOPD; downloadable and hashable",
    "hf_id": "XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
+  },
+  {
+   "lab": "IBM",
+   "model": "granite-docling-v2-2b",
+   "id": "ibm-granite/granite-docling-v2-2b",
+   "date": "2026-11-23",
+   "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "ibm-granite/granite-docling-v2-2b",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
   },
   {
    "lab": "Thinking Machines",
@@ -164,6 +260,18 @@
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
   },
   {
+   "lab": "Mistral",
+   "model": "Mistral-Multimodal-Embed-1B",
+   "id": "mistralai/Mistral-Multimodal-Embed-1B",
+   "date": "2026-11-18",
+   "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "mistralai/Mistral-Multimodal-Embed-1B",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
    "lab": "Ai2",
    "model": "RoboTracker-Warp",
    "id": "allenai/RoboTracker-Warp",
@@ -185,18 +293,6 @@
    "evidence": "open-weights",
    "evidence_note": "weights on Hugging Face; downloadable and hashable",
    "hf_id": "microsoft/Aion-1.0-Instruct-2.3B-ONNX-WebGPU",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
-  },
-  {
-   "lab": "Microsoft",
-   "model": "Aion-1.0-Instruct-2.3B",
-   "id": "microsoft/Aion-1.0-Instruct-2.3B",
-   "date": "2026-11-18",
-   "url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "microsoft/Aion-1.0-Instruct-2.3B",
    "source": "Hugging Face API; date is repo creation, not necessarily release"
   },
   {
@@ -296,6 +392,18 @@
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
   },
   {
+   "lab": "Ai2",
+   "model": "olmicro-2.7b-base",
+   "id": "allenai/olmicro-2.7b-base",
+   "date": "2026-11-15",
+   "url": "https://huggingface.co/allenai/olmicro-2.7b-base",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "allenai/olmicro-2.7b-base",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
    "lab": "Inclusionai",
    "model": "inclusionAI: Ling 3.2 Flash",
    "id": "inclusionai/ling-3.2-flash",
@@ -344,30 +452,6 @@
    "source": "Hugging Face API; date is repo creation, not necessarily release"
   },
   {
-   "lab": "Nvidia",
-   "model": "Qwen3.5-0.8B-Qwen3.8-27B-Draft",
-   "id": "nvidia/Qwen3.5-0.8B-Qwen3.8-27B-Draft",
-   "date": "2026-11-11",
-   "url": "https://huggingface.co/nvidia/Qwen3.5-0.8B-Qwen3.8-27B-Draft",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "nvidia/Qwen3.5-0.8B-Qwen3.8-27B-Draft",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
-  },
-  {
-   "lab": "Nvidia",
-   "model": "Qwen3.5-4B-Qwen3.8-27B-Draft",
-   "id": "nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft",
-   "date": "2026-11-11",
-   "url": "https://huggingface.co/nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "nvidia/Qwen3.5-4B-Qwen3.8-27B-Draft",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
-  },
-  {
    "lab": "Baidu",
    "model": "Baidu: ERNIE-5.5-Flash-Preview (free)",
    "id": "baidu/ernie-5.5-flash-preview",
@@ -401,18 +485,6 @@
    "evidence": "closed",
    "evidence_note": "served over an API only; no artefact to inspect",
    "hf_id": "",
-   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
-  },
-  {
-   "lab": "Nex Agi",
-   "model": "Nex AGI: Nex-N2.6",
-   "id": "nex-agi/nex-n2.6",
-   "date": "2026-11-10",
-   "url": "https://openrouter.ai/nex-agi/nex-n2.6",
-   "context_length": 262144,
-   "evidence": "open-weights",
-   "evidence_note": "weights published at huggingface.co/nex-agi/Nex-N2.6; downloadable and hashable",
-   "hf_id": "nex-agi/Nex-N2.6",
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
   },
   {
@@ -488,18 +560,6 @@
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
   },
   {
-   "lab": "Ai2",
-   "model": "Molmo2-4B-tb",
-   "id": "allenai/Molmo2-4B-tb",
-   "date": "2026-11-05",
-   "url": "https://huggingface.co/allenai/Molmo2-4B-tb",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "allenai/Molmo2-4B-tb",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
-  },
-  {
    "lab": "Google",
    "model": "Google: Gemini Omni 1.1 Flash",
    "id": "google/gemini-omni-1.1-flash",
@@ -560,6 +620,18 @@
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
   },
   {
+   "lab": "IBM",
+   "model": "granite-embedding-748m-vision-r2",
+   "id": "ibm-granite/granite-embedding-748m-vision-r2",
+   "date": "2026-10-30",
+   "url": "https://huggingface.co/ibm-granite/granite-embedding-748m-vision-r2",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "ibm-granite/granite-embedding-748m-vision-r2",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
    "lab": "Particle Ai",
    "model": "Particle AI: Particle-1",
    "id": "particle-ai/particle-1",
@@ -618,30 +690,6 @@
    "evidence_note": "weights published at huggingface.co/moonshotai/Kimi-K3.1-Pro; downloadable and hashable",
    "hf_id": "moonshotai/Kimi-K3.1-Pro",
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
-  },
-  {
-   "lab": "IBM",
-   "model": "granite-switch-4.1-8b-GGUF",
-   "id": "ibm-granite/granite-switch-4.1-8b-GGUF",
-   "date": "2026-10-22",
-   "url": "https://huggingface.co/ibm-granite/granite-switch-4.1-8b-GGUF",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "ibm-granite/granite-switch-4.1-8b-GGUF",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
-  },
-  {
-   "lab": "IBM",
-   "model": "granite-switch-4.1-30b-GGUF",
-   "id": "ibm-granite/granite-switch-4.1-30b-GGUF",
-   "date": "2026-10-22",
-   "url": "https://huggingface.co/ibm-granite/granite-switch-4.1-30b-GGUF",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "ibm-granite/granite-switch-4.1-30b-GGUF",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
   },
   {
    "lab": "Recursive",
@@ -716,30 +764,6 @@
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
   },
   {
-   "lab": "Moondream",
-   "model": "Moondream: Moondream 3 Preview",
-   "id": "moondream/moondream3-preview",
-   "date": "2026-10-15",
-   "url": "https://openrouter.ai/moondream/moondream3-preview",
-   "context_length": 32000,
-   "evidence": "open-weights",
-   "evidence_note": "weights published at huggingface.co/moondream/moondream3-preview; downloadable and hashable",
-   "hf_id": "moondream/moondream3-preview",
-   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
-  },
-  {
-   "lab": "Moondream",
-   "model": "Moondream: Moondream 3.1",
-   "id": "moondream/moondream3.1-9b-a2b",
-   "date": "2026-10-15",
-   "url": "https://openrouter.ai/moondream/moondream3.1-9b-a2b",
-   "context_length": 32000,
-   "evidence": "open-weights",
-   "evidence_note": "weights published at huggingface.co/moondream/moondream3.1-9B-A2B; downloadable and hashable",
-   "hf_id": "moondream/moondream3.1-9B-A2B",
-   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
-  },
-  {
    "lab": "Meta",
    "model": "Meta: Muse Spark Open",
    "id": "meta/muse-spark-open",
@@ -809,42 +833,6 @@
    "evidence": "open-weights",
    "evidence_note": "weights on Hugging Face; downloadable and hashable",
    "hf_id": "mistralai/Timestral-5M",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
-  },
-  {
-   "lab": "Mistral",
-   "model": "Timestral-209M",
-   "id": "mistralai/Timestral-209M",
-   "date": "2026-10-14",
-   "url": "https://huggingface.co/mistralai/Timestral-209M",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "mistralai/Timestral-209M",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
-  },
-  {
-   "lab": "IBM",
-   "model": "granite-switch-4.1-8b",
-   "id": "ibm-granite/granite-switch-4.1-8b",
-   "date": "2026-10-14",
-   "url": "https://huggingface.co/ibm-granite/granite-switch-4.1-8b",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "ibm-granite/granite-switch-4.1-8b",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
-  },
-  {
-   "lab": "IBM",
-   "model": "granite-switch-4.1-30b",
-   "id": "ibm-granite/granite-switch-4.1-30b",
-   "date": "2026-10-14",
-   "url": "https://huggingface.co/ibm-granite/granite-switch-4.1-30b",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "ibm-granite/granite-switch-4.1-30b",
    "source": "Hugging Face API; date is repo creation, not necessarily release"
   },
   {
@@ -925,7 +913,7 @@
    "id": "stepfun/step-5-preview",
    "date": "2026-10-08",
    "url": "https://openrouter.ai/stepfun/step-5-preview",
-   "context_length": 1000000,
+   "context_length": 262144,
    "evidence": "open-weights",
    "evidence_note": "weights published at huggingface.co/stepfun-ai/Step-5-Preview; downloadable and hashable",
    "hf_id": "stepfun-ai/Step-5-Preview",

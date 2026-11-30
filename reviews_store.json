@@ -33545,12 +33545,13 @@
   "label_source": "machine"
  },
  "https://deepmind.google/blog/introducing-gemini-4-neon/": {
-  "denominator_stated": "?",
+  "denominator_stated": "Y",
   "auto_labelled": true,
-  "label_evidence": "model review failed; denominator remains unassessed",
-  "evidence_method": "unassessed",
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 27 figure-sentence(s); 3 of 27 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
   "evidence_coverage": {
-   "seen": 0,
+   "seen": 27,
    "total": 27
   },
   "label_schema_version": 2,
@@ -33560,12 +33561,13 @@
   "label_source": "machine"
  },
  "https://deepmind.google/blog/genie-4-is-now-available/": {
-  "denominator_stated": "?",
+  "denominator_stated": "N",
   "auto_labelled": true,
-  "label_evidence": "model review failed; denominator remains unassessed",
-  "evidence_method": "unassessed",
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 19 figure-sentence(s); 1 of 19 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
   "evidence_coverage": {
-   "seen": 0,
+   "seen": 19,
    "total": 19
   },
   "label_schema_version": 2,
@@ -36048,6 +36050,351 @@
   "label_schema_version": 2,
   "content_hash": "76e375b121b080bdd6cf230ebdf26b58e780d86490076cd551938f162a95aa22",
   "evidence_hash": "6c08d60c4a13130885e7c19ceca9fc07e5a335356b462347702ae7cdced984cc",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 4 figure-sentence(s); 0 of 4 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 4,
+   "total": 4
+  },
+  "label_schema_version": 2,
+  "content_hash": "e172c9ed57db90d10ad42b510c0e4ffac55282cb6ff8f132b2af411741864e4d",
+  "evidence_hash": "3217443232584fa45bb343221aaeaaa13c62c3134ae15919f7728844211660b2",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/": {
+  "denominator_stated": "partial",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 5 figure-sentence(s); 2 of 5 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 5,
+   "total": 5
+  },
+  "label_schema_version": 2,
+  "content_hash": "786f2f0e3135550116041f1aadada2c749be5ced263667d9ffa1bfe7fab79082",
+  "evidence_hash": "21ebbfbda7aeff33030d03e24da0eb0cafccaa321e40ebe4fd2d636bf8557c5a",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/": {
+  "denominator_stated": "n/a",
+  "auto_labelled": true,
+  "label_evidence": "no figure in 3077 chars of article text",
+  "evidence_method": "rule",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 0
+  },
+  "label_schema_version": 2,
+  "content_hash": "590121c5c61d85377d48e3b4af566950ed8b337217c0f37cc6d3ef74bd4fb40f",
+  "evidence_hash": "55d39095f2b5adb06380f6a7b35dfaae508170dd5cc93ce8fc5c7d379a1715f7",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/": {
+  "denominator_stated": "n/a",
+  "auto_labelled": true,
+  "label_evidence": "no figure in 2982 chars of article text",
+  "evidence_method": "rule",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 0
+  },
+  "label_schema_version": 2,
+  "content_hash": "5355177a9c1ce339dd5c7481ad3bff06877ba3ed25256bb672ffbbb53d0ed5a6",
+  "evidence_hash": "2ce345249a4ae2f95846a6e512e227c0e5eb7826df4ccb3248363caf8e1c01f4",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 4 figure-sentence(s); 1 of 4 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 4,
+   "total": 4
+  },
+  "label_schema_version": 2,
+  "content_hash": "933e3561ceceebd7ea4fc02174dbf1e7393be0b03171b1bbd68235bfda6b2ab8",
+  "evidence_hash": "2672ee23492c706bcb581154e237129dc6596a2f9b13973722b4b46fc4ca28f3",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/": {
+  "denominator_stated": "partial",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 2,
+   "total": 2
+  },
+  "label_schema_version": 2,
+  "content_hash": "b3884fd2b66df811ef479c8ed5a03fa88197c244a5799836e5b804282bc6639f",
+  "evidence_hash": "8524f75a6bfe1061083cff9b459a35537525739b24c28e9e0ffddcb7bdd1e348",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/": {
+  "denominator_stated": "n/a",
+  "auto_labelled": true,
+  "label_evidence": "no figure in 3539 chars of article text",
+  "evidence_method": "rule",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 0
+  },
+  "label_schema_version": 2,
+  "content_hash": "165dfe3413574e5dce37adc398782de3ae66633d9d8704bda586d0298dc7311e",
+  "evidence_hash": "788a4925f6fddeaeaa59f3337dde9c908a47526a2f5b3efa3f04d434378f3adf",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 3,
+   "total": 3
+  },
+  "label_schema_version": 2,
+  "content_hash": "62e811a7686b27c9eafcfa92e20971726993c2a5d543032d35295d8a5d355b2b",
+  "evidence_hash": "2b66f9420d3f86475479757ef2f286d0e3e80ccf98da48da20303847cd41315c",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 1,
+   "total": 1
+  },
+  "label_schema_version": 2,
+  "content_hash": "e8ba93ea57a47249d87321e9d4c308f919228d867e5766e9a0bdfa9f7acb53e0",
+  "evidence_hash": "5543f8043c629763e7ed2176fe7ba3d080c921e14843f4a30f0755117a35cb06",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc": {
+  "denominator_stated": "n/a",
+  "auto_labelled": true,
+  "label_evidence": "no figure in 2390 chars of article text",
+  "evidence_method": "rule",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 0
+  },
+  "label_schema_version": 2,
+  "content_hash": "ffaa27a79b87dd6f7342797dbbfc66b0ac471b2bf00fe32fc0fa88d2f8d0810f",
+  "evidence_hash": "e250a964a46e127f5fde3d89d1084db2701ad3dbf34ecc0a0653d10267922643",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 2,
+   "total": 2
+  },
+  "label_schema_version": 2,
+  "content_hash": "26353f84e78716e7cbae821f2b5b033b1f507b391e0b6443c6329b12ef598b93",
+  "evidence_hash": "7b9b0fdf3fc625f27f885638df433a4914e3b17d689fd6e611f282cc3811a1be",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 1,
+   "total": 1
+  },
+  "label_schema_version": 2,
+  "content_hash": "fb73597cc429516b7752386628bef9abdbe2eb5d1e341c76daa6b6c70d63c103",
+  "evidence_hash": "48944ba56918777e1556c366d04f44e57ef7ffcb412d6754539eaa597bf0e807",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 1,
+   "total": 1
+  },
+  "label_schema_version": 2,
+  "content_hash": "bfc22a7a9e7879cbc0b6ccfe19d4f2e6715c07365e2f3225f8e1b036aeb20f5f",
+  "evidence_hash": "2fbf5ab1ff6ba210f3edc17bfe3c2cc04522f5de387278febed04ddead533303",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week": {
+  "denominator_stated": "n/a",
+  "auto_labelled": true,
+  "label_evidence": "no figure in 2558 chars of article text",
+  "evidence_method": "rule",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 0
+  },
+  "label_schema_version": 2,
+  "content_hash": "1d8272236954b3cef09ac38e16cc9f27b1f520f3c5efec4ca48b255199d9e1db",
+  "evidence_hash": "418dd8573ccaca2b04fa3bbc52c0fc564ac1201042a5844ad49fe0891962ee94",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 1,
+   "total": 1
+  },
+  "label_schema_version": 2,
+  "content_hash": "ccb7af30c9c5b95285738467524fd4fe3e6b35af1a8e66b80b217e0053e1aa67",
+  "evidence_hash": "bacb764895013ee0e67c6f8171d0020c3a3c3aef426e289867bc02d511243f4e",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 1,
+   "total": 1
+  },
+  "label_schema_version": 2,
+  "content_hash": "dab2cb9ea664ae61a022620c21b34bd75bbc98664b71dbcc919cb78dca539913",
+  "evidence_hash": "7fa0881dc0367491fd45a1dbde57f36f4e1127af90d61e8ef11da70494e8850e",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://twitter.com/justalexoki/status/2127397764250456277": {
+  "denominator_stated": "?",
+  "auto_labelled": true,
+  "label_evidence": "article not fetched (robots-disallowed)",
+  "evidence_method": "unassessed",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 0
+  },
+  "label_schema_version": 2,
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "evidence_hash": "bd7f46b6d19ecd022b6a45257a79043e176347e06896ab63a1fda00572b0f4d8",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://weights-as-code.pages.dev/": {
+  "denominator_stated": "partial",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 29 figure-sentence(s); 1 of 29 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 29,
+   "total": 29
+  },
+  "label_schema_version": 2,
+  "content_hash": "b89f713a433d25feb3fb229f0b5977b5b914c43e1aa82c545c44074f2e97c37a",
+  "evidence_hash": "e3da961f20abb11c35244e0b401226324c454c9bb886385d8c403560fe65e7a7",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html": {
+  "denominator_stated": "partial",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 7 figure-sentence(s); 0 of 7 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 7,
+   "total": 7
+  },
+  "label_schema_version": 2,
+  "content_hash": "6afa0dbbc7993ffd8a1c4ce244217adbc22bc5dceddbc6348afbcd6cce026706",
+  "evidence_hash": "9273f1028621cbce13b2fada29e954147cc9764d11f10cf6c4c6193d554fd68f",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 11 figure-sentence(s); 0 of 11 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 11,
+   "total": 11
+  },
+  "label_schema_version": 2,
+  "content_hash": "f9515a41fff45b5a597b36d4f0a215e688a7806dd091e0512f97fd452a9c06c1",
+  "evidence_hash": "72d777c3af1b150ed4748cf915b2d740d78ccf676263c76bc82fa4936b523411",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://twitter.com/AndrewCurran_/status/2127127873802911864": {
+  "denominator_stated": "?",
+  "auto_labelled": true,
+  "label_evidence": "article not fetched (robots-disallowed)",
+  "evidence_method": "unassessed",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 0
+  },
+  "label_schema_version": 2,
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "evidence_hash": "bd7f46b6d19ecd022b6a45257a79043e176347e06896ab63a1fda00572b0f4d8",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 2,
+   "total": 2
+  },
+  "label_schema_version": 2,
+  "content_hash": "78fe4f4eef7a5307e114f62b2aaef874bc5c0eb68614e1a6e35122cb9d6e1750",
+  "evidence_hash": "34293b21a50cddbab0e8044cf77415ac1e176e87cfbbeba237bfbbc354814c73",
   "reviewed": false,
   "label_source": "machine"
  }
