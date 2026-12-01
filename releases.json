@@ -1,12 +1,36 @@
 {
- "generated": "2026-11-30 18:21 UTC",
+ "generated": "2026-12-01 18:21 UTC",
  "window_days": 60,
  "counts": {
-  "total": 80,
-  "closed": 29,
+  "total": 81,
+  "closed": 30,
   "open_weights": 51
  },
  "releases": [
+  {
+   "lab": "Amazon",
+   "model": "Amazon: Ergo 1.0",
+   "id": "amazon/ergo-1.0",
+   "date": "2026-12-01",
+   "url": "https://openrouter.ai/amazon/ergo-1.0",
+   "context_length": 1048568,
+   "evidence": "open-weights",
+   "evidence_note": "weights published at huggingface.co/Amazon-FMR/Ergo; downloadable and hashable",
+   "hf_id": "Amazon-FMR/Ergo",
+   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
+  },
+  {
+   "lab": "Scaledown",
+   "model": "ScaleDown: Toolcall (free)",
+   "id": "scaledown/toolcall",
+   "date": "2026-12-01",
+   "url": "https://openrouter.ai/scaledown/toolcall",
+   "context_length": 1000000,
+   "evidence": "closed",
+   "evidence_note": "served over an API only; no artefact to inspect",
+   "hf_id": "",
+   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
+  },
   {
    "lab": "Stepfun",
    "model": "StepFun: Step 5",
@@ -18,6 +42,42 @@
    "evidence_note": "served over an API only; no artefact to inspect",
    "hf_id": "",
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
+  },
+  {
+   "lab": "Ai2",
+   "model": "DR-Tulu2-4B",
+   "id": "allenai/DR-Tulu2-4B",
+   "date": "2026-11-30",
+   "url": "https://huggingface.co/allenai/DR-Tulu2-4B",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "allenai/DR-Tulu2-4B",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
+   "lab": "Microsoft",
+   "model": "vermeer-L-esm6B-multiscale",
+   "id": "microsoft/vermeer-L-esm6B-multiscale",
+   "date": "2026-11-30",
+   "url": "https://huggingface.co/microsoft/vermeer-L-esm6B-multiscale",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "microsoft/vermeer-L-esm6B-multiscale",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
+   "lab": "Microsoft",
+   "model": "vermeer-L-CA",
+   "id": "microsoft/vermeer-L-CA",
+   "date": "2026-11-30",
+   "url": "https://huggingface.co/microsoft/vermeer-L-CA",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "microsoft/vermeer-L-CA",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
   },
   {
    "lab": "Inclusionai",
@@ -65,18 +125,6 @@
    "evidence": "open-weights",
    "evidence_note": "weights on Hugging Face; downloadable and hashable",
    "hf_id": "microsoft/CogACT2-RoboTwin-Clean",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
-  },
-  {
-   "lab": "Microsoft",
-   "model": "CogACT2-LIBERO",
-   "id": "microsoft/CogACT2-LIBERO",
-   "date": "2026-11-26",
-   "url": "https://huggingface.co/microsoft/CogACT2-LIBERO",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "microsoft/CogACT2-LIBERO",
    "source": "Hugging Face API; date is repo creation, not necessarily release"
   },
   {
@@ -284,15 +332,15 @@
    "source": "Hugging Face API; date is repo creation, not necessarily release"
   },
   {
-   "lab": "Microsoft",
-   "model": "Aion-1.0-Instruct-2.3B-ONNX-WebGPU",
-   "id": "microsoft/Aion-1.0-Instruct-2.3B-ONNX-WebGPU",
+   "lab": "Nvidia",
+   "model": "Nemotron-3.5-Rerank-1B-NVFP4",
+   "id": "nvidia/Nemotron-3.5-Rerank-1B-NVFP4",
    "date": "2026-11-18",
-   "url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B-ONNX-WebGPU",
+   "url": "https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-NVFP4",
    "context_length": null,
    "evidence": "open-weights",
    "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "microsoft/Aion-1.0-Instruct-2.3B-ONNX-WebGPU",
+   "hf_id": "nvidia/Nemotron-3.5-Rerank-1B-NVFP4",
    "source": "Hugging Face API; date is repo creation, not necessarily release"
   },
   {
@@ -392,18 +440,6 @@
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
   },
   {
-   "lab": "Ai2",
-   "model": "olmicro-2.7b-base",
-   "id": "allenai/olmicro-2.7b-base",
-   "date": "2026-11-15",
-   "url": "https://huggingface.co/allenai/olmicro-2.7b-base",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "allenai/olmicro-2.7b-base",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
-  },
-  {
    "lab": "Inclusionai",
    "model": "inclusionAI: Ling 3.2 Flash",
    "id": "inclusionai/ling-3.2-flash",
@@ -438,18 +474,6 @@
    "evidence_note": "served over an API only; no artefact to inspect",
    "hf_id": "",
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
-  },
-  {
-   "lab": "Nvidia",
-   "model": "Llama-3.2-1B-Qwen3.8-27B-Draft",
-   "id": "nvidia/Llama-3.2-1B-Qwen3.8-27B-Draft",
-   "date": "2026-11-11",
-   "url": "https://huggingface.co/nvidia/Llama-3.2-1B-Qwen3.8-27B-Draft",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "nvidia/Llama-3.2-1B-Qwen3.8-27B-Draft",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
   },
   {
    "lab": "Baidu",
@@ -953,18 +977,6 @@
    "evidence": "open-weights",
    "evidence_note": "weights published at huggingface.co/mistralai/Mistral-Large-4-1T-A52B; downloadable and hashable",
    "hf_id": "mistralai/Mistral-Large-4-1T-A52B",
-   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
-  },
-  {
-   "lab": "Inclusionai",
-   "model": "inclusionAI: Ling 3.1 Flash",
-   "id": "inclusionai/ling-3.1-flash",
-   "date": "2026-10-02",
-   "url": "https://openrouter.ai/inclusionai/ling-3.1-flash",
-   "context_length": 1048576,
-   "evidence": "open-weights",
-   "evidence_note": "weights published at huggingface.co/inclusionAI/Ling-3.1-flash; downloadable and hashable",
-   "hf_id": "inclusionAI/Ling-3.1-flash",
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
   }
  ],

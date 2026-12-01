@@ -1,5 +1,61 @@
 [
   {
+    "id": "alert_2ac5e2a3f3df84e6cb3d972f",
+    "timestamp": "2026-12-01T18:00:55.510994+00:00",
+    "alert_schema_version": 2,
+    "source": "US Federal Register (AI Rules & Notices)",
+    "jurisdiction": "United States",
+    "title": "Request for Information Regarding Information Technology Exams",
+    "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24372/request-for-information-regarding-information-technology-exams",
+    "source_queue_priority": 1,
+    "substantive_priority": 2,
+    "is_operator_duty_shift": false,
+    "duty_type": "none",
+    "statutory_reference": null,
+    "summary": "The document is a Request for Information (RFI) issued by the FDIC regarding information technology examinations. It solicits feedback on risk management, third-party reliance, and the impact of emerging technologies such as Super Intelligence (SI) and agentic systems. It does not impose binding obligations on AI operators.",
+    "denominator_disclosed": "n/a",
+    "actionable_trigger": "Monitor for subsequent final rules or guidance that may codify the examination standards discussed in this RFI, particularly regarding third-party risk and SI threat capabilities.",
+    "evaluation_method": "local-model",
+    "model": "qwen3.8:latest",
+    "reviewed": false,
+    "source_sha256": "06ee4b28e6c16a061b0c1236ad8cb1fd165228df3d631b15185dcd6ef6c8a25b",
+    "source_text_sha256": "2c540593ca3fecb83160b2206d129306b1ba5599a312953b3bb0605a66b99e77",
+    "assessment_version": 4,
+    "assessment_coverage": {
+      "scope": "passages only",
+      "selection_status": "selected",
+      "selector": "ai-keywords-v2",
+      "text_chars": 27553,
+      "ranges": [
+        [
+          0,
+          605
+        ],
+        [
+          6372,
+          7733
+        ],
+        [
+          14281,
+          15402
+        ],
+        [
+          26512,
+          27553
+        ]
+      ],
+      "passages_total": 4,
+      "passages_read": 4,
+      "passages_left": 0,
+      "selected_text_sha256": "978b48b4a9f8d1009a5d98f18cfaffa2605521f937f3ed6bbe6efaebde7f4a92"
+    },
+    "source_capture_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/01/2026-24372.html",
+    "document_status": "consultation",
+    "ai_relevance": "relevant",
+    "evidence_quote": "Frontier SI models and agentic SI [ 10 ] systems have evolved in a manner that introduces potentially enhanced threat capabilities that could be used against financial institutions, such as rapid vulnerability discovery, automated exploitation, and more convincing social engineering.",
+    "assessment_error": null
+  },
+  {
     "id": "alert_acb1273ca1021a2e1886d5e7",
     "timestamp": "2026-11-30T18:00:41.208216+00:00",
     "alert_schema_version": 2,
