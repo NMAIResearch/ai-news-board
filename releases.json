@@ -1,12 +1,36 @@
 {
- "generated": "2026-12-02 18:21 UTC",
+ "generated": "2026-12-03 18:22 UTC",
  "window_days": 60,
  "counts": {
-  "total": 81,
+  "total": 84,
   "closed": 30,
-  "open_weights": 51
+  "open_weights": 54
  },
  "releases": [
+  {
+   "lab": "Minimax",
+   "model": "MiniMax: MiniMax M4",
+   "id": "minimax/minimax-m4",
+   "date": "2026-12-03",
+   "url": "https://openrouter.ai/minimax/minimax-m4",
+   "context_length": 1000000,
+   "evidence": "closed",
+   "evidence_note": "served over an API only; no artefact to inspect",
+   "hf_id": "",
+   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
+  },
+  {
+   "lab": "Recursive",
+   "model": "Recursive: Flint 1.1 (free)",
+   "id": "recursive/flint-v1.1",
+   "date": "2026-12-02",
+   "url": "https://openrouter.ai/recursive/flint-v1.1",
+   "context_length": 262144,
+   "evidence": "open-weights",
+   "evidence_note": "weights published at huggingface.co/RecursiveSI/flint-v1.1; downloadable and hashable",
+   "hf_id": "RecursiveSI/flint-v1.1",
+   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
+  },
   {
    "lab": "Z Ai",
    "model": "Z.ai: GLM 5.4",
@@ -18,6 +42,30 @@
    "evidence_note": "weights published at huggingface.co/zai-org/GLM-5.4; downloadable and hashable",
    "hf_id": "zai-org/GLM-5.4",
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
+  },
+  {
+   "lab": "Ai2",
+   "model": "Molmo3-8B",
+   "id": "allenai/Molmo3-8B",
+   "date": "2026-12-02",
+   "url": "https://huggingface.co/allenai/Molmo3-8B",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "allenai/Molmo3-8B",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
+   "lab": "Nvidia",
+   "model": "asenavln-4b",
+   "id": "nvidia/asenavln-4b",
+   "date": "2026-12-02",
+   "url": "https://huggingface.co/nvidia/asenavln-4b",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "nvidia/asenavln-4b",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
   },
   {
    "lab": "Amazon",
@@ -44,6 +92,30 @@
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
   },
   {
+   "lab": "Google",
+   "model": "medgemma-2-26B-A4B-it",
+   "id": "google/medgemma-2-26B-A4B-it",
+   "date": "2026-12-01",
+   "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "google/medgemma-2-26B-A4B-it",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
+   "lab": "Google",
+   "model": "medgemma-2-E4B-it",
+   "id": "google/medgemma-2-E4B-it",
+   "date": "2026-12-01",
+   "url": "https://huggingface.co/google/medgemma-2-E4B-it",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "google/medgemma-2-E4B-it",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
    "lab": "IBM",
    "model": "granite-vision-5.0-4b-GGUF",
    "id": "ibm-granite/granite-vision-5.0-4b-GGUF",
@@ -61,10 +133,10 @@
    "id": "stepfun/step-5",
    "date": "2026-11-30",
    "url": "https://openrouter.ai/stepfun/step-5",
-   "context_length": 1000000,
-   "evidence": "closed",
-   "evidence_note": "served over an API only; no artefact to inspect",
-   "hf_id": "",
+   "context_length": 1048576,
+   "evidence": "open-weights",
+   "evidence_note": "weights published at huggingface.co/stepfun-ai/Step-5; downloadable and hashable",
+   "hf_id": "stepfun-ai/Step-5",
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
   },
   {
@@ -116,18 +188,6 @@
    "source": "Hugging Face API; date is repo creation, not necessarily release"
   },
   {
-   "lab": "Ai2",
-   "model": "DR-Tulu2-4B",
-   "id": "allenai/DR-Tulu2-4B",
-   "date": "2026-11-30",
-   "url": "https://huggingface.co/allenai/DR-Tulu2-4B",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "allenai/DR-Tulu2-4B",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
-  },
-  {
    "lab": "Microsoft",
    "model": "vermeer-L-esm6B-multiscale",
    "id": "microsoft/vermeer-L-esm6B-multiscale",
@@ -149,6 +209,18 @@
    "evidence": "open-weights",
    "evidence_note": "weights on Hugging Face; downloadable and hashable",
    "hf_id": "microsoft/vermeer-L-CA",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
+   "lab": "Nvidia",
+   "model": "Alpamayo2-Edge-Robotics",
+   "id": "nvidia/Alpamayo2-Edge-Robotics",
+   "date": "2026-11-30",
+   "url": "https://huggingface.co/nvidia/Alpamayo2-Edge-Robotics",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "nvidia/Alpamayo2-Edge-Robotics",
    "source": "Hugging Face API; date is repo creation, not necessarily release"
   },
   {
@@ -237,6 +309,30 @@
   },
   {
    "lab": "Nvidia",
+   "model": "MiniMax-H3-FP8",
+   "id": "nvidia/MiniMax-H3-FP8",
+   "date": "2026-11-25",
+   "url": "https://huggingface.co/nvidia/MiniMax-H3-FP8",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "nvidia/MiniMax-H3-FP8",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
+   "lab": "Nvidia",
+   "model": "MiniMax-H3-NVFP4",
+   "id": "nvidia/MiniMax-H3-NVFP4",
+   "date": "2026-11-25",
+   "url": "https://huggingface.co/nvidia/MiniMax-H3-NVFP4",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "nvidia/MiniMax-H3-NVFP4",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
+   "lab": "Nvidia",
    "model": "CodonFM-Encodon-5B-CDWT-v1",
    "id": "nvidia/CodonFM-Encodon-5B-CDWT-v1",
    "date": "2026-11-25",
@@ -249,7 +345,7 @@
   },
   {
    "lab": "Upstage",
-   "model": "Upstage: Solar Mini 4.5 (Preview)",
+   "model": "Upstage: Solar Mini 4.5",
    "id": "upstage/solar-mini-4-5",
    "date": "2026-11-24",
    "url": "https://openrouter.ai/upstage/solar-mini-4-5",
@@ -270,18 +366,6 @@
    "evidence_note": "served over an API only; no artefact to inspect",
    "hf_id": "",
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
-  },
-  {
-   "lab": "Nvidia",
-   "model": "CodonFM-Encodon-5B-v1",
-   "id": "nvidia/CodonFM-Encodon-5B-v1",
-   "date": "2026-11-24",
-   "url": "https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "nvidia/CodonFM-Encodon-5B-v1",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
   },
   {
    "lab": "Xiaomi",
@@ -332,30 +416,6 @@
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
   },
   {
-   "lab": "Nvidia",
-   "model": "Ising-Decoder-SurfaceCode-Experimental-Ultra",
-   "id": "nvidia/Ising-Decoder-SurfaceCode-Experimental-Ultra",
-   "date": "2026-11-21",
-   "url": "https://huggingface.co/nvidia/Ising-Decoder-SurfaceCode-Experimental-Ultra",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "nvidia/Ising-Decoder-SurfaceCode-Experimental-Ultra",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
-  },
-  {
-   "lab": "Nvidia",
-   "model": "Ising-Decoder-ColorCode-Experimental-Ultra",
-   "id": "nvidia/Ising-Decoder-ColorCode-Experimental-Ultra",
-   "date": "2026-11-21",
-   "url": "https://huggingface.co/nvidia/Ising-Decoder-ColorCode-Experimental-Ultra",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "nvidia/Ising-Decoder-ColorCode-Experimental-Ultra",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
-  },
-  {
    "lab": "Mistral",
    "model": "Mistral: Pixtral Large 2502",
    "id": "mistralai/pixtral-large-2502",
@@ -389,18 +449,6 @@
    "evidence": "open-weights",
    "evidence_note": "weights on Hugging Face; downloadable and hashable",
    "hf_id": "mistralai/Mistral-Multimodal-Embed-1B",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
-  },
-  {
-   "lab": "Nvidia",
-   "model": "Nemotron-3.5-Rerank-1B-NVFP4",
-   "id": "nvidia/Nemotron-3.5-Rerank-1B-NVFP4",
-   "date": "2026-11-18",
-   "url": "https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-NVFP4",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "nvidia/Nemotron-3.5-Rerank-1B-NVFP4",
    "source": "Hugging Face API; date is repo creation, not necessarily release"
   },
   {
@@ -716,18 +764,6 @@
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
   },
   {
-   "lab": "Recursive",
-   "model": "Recursive: Flint (free)",
-   "id": "recursive/flint-v1.0",
-   "date": "2026-10-21",
-   "url": "https://openrouter.ai/recursive/flint-v1.0",
-   "context_length": 262144,
-   "evidence": "open-weights",
-   "evidence_note": "weights published at huggingface.co/RecursiveSI/flint; downloadable and hashable",
-   "hf_id": "RecursiveSI/flint",
-   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
-  },
-  {
    "lab": "Minimax",
    "model": "MiniMax: MiniMax M3.1 Flash",
    "id": "minimax/minimax-m3.1-flash",
@@ -745,6 +781,18 @@
    "id": "deepseek/deepseek-v4.1-flash-1017",
    "date": "2026-10-17",
    "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+   "context_length": 1048576,
+   "evidence": "open-weights",
+   "evidence_note": "weights published at huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017; downloadable and hashable",
+   "hf_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
+  },
+  {
+   "lab": "DeepSeek",
+   "model": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+   "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+   "date": "2026-10-17",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017:tee",
    "context_length": 1048576,
    "evidence": "open-weights",
    "evidence_note": "weights published at huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017; downloadable and hashable",
@@ -930,18 +978,6 @@
    "evidence_note": "weights on Hugging Face; downloadable and hashable",
    "hf_id": "Qwen/Qwen-Image-2.1-Turbo",
    "source": "Hugging Face API; date is repo creation, not necessarily release"
-  },
-  {
-   "lab": "Stepfun",
-   "model": "StepFun: Step 5 Preview",
-   "id": "stepfun/step-5-preview",
-   "date": "2026-10-08",
-   "url": "https://openrouter.ai/stepfun/step-5-preview",
-   "context_length": 262144,
-   "evidence": "open-weights",
-   "evidence_note": "weights published at huggingface.co/stepfun-ai/Step-5-Preview; downloadable and hashable",
-   "hf_id": "stepfun-ai/Step-5-Preview",
-   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
   },
   {
    "lab": "Anthropic",
