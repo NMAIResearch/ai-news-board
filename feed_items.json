@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-03 18:20 UTC",
+ "fetched": "2026-12-04 18:20 UTC",
  "items": [
   {
    "entity": "Nvidia",
@@ -17,18 +17,18 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "label_evidence": "no figure in 1873 chars of article text",
    "evidence_method": "rule",
    "evidence_coverage": {
     "seen": 0,
     "total": 0
    },
-   "label_evidence": "no figure in 1873 chars of article text",
+   "label_schema_version": 2,
    "content_hash": "862d5507561a7fcab011a495de2edd93640c620daed04957df1510303dc44091",
    "evidence_hash": "8a26efac315d6fe2ff02d8c4479106b97ae3b8ffb862bedb63802497757f271f",
-   "label_schema_version": 2,
-   "auto_labelled": true,
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Nvidia",
@@ -54,19 +54,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 6 figure-sentence(s); 1 of 6 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 6,
     "total": 6
    },
-   "label_evidence": "model read all 6 figure-sentence(s); 1 of 6 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "6f38bff069be08013a7fb4f279e43956226e475fff5ea145de4d65effa254336",
    "evidence_hash": "bbdfc267ce487f81f2e8cf9372ab3a9ce5ccba451f59afcc6adc1c21657f61c4",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Nvidia",
@@ -104,19 +104,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 1,
     "total": 1
    },
-   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "7c894f574c322ac001d22042b5ede66b73181c1366ff47232b20532367e4d0cf",
    "evidence_hash": "049d67e0b226c0bfd8c16ba9f030039f81e2ade7b739048002538c8946d1ca3f",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Nvidia",
@@ -139,84 +139,87 @@
    "entity_basis": "unresolved"
   },
   {
-   "entity": "Nvidia",
-   "headline": "‘The board did not ask me to leave,’ Jensen Huang says",
-   "date": "Thu, 03 Dec 2026",
+   "entity": "OpenAI",
+   "headline": "The biggest obstacle to runaway AI is paying for compute",
+   "date": "Fri, 04 Dec 2026",
    "topic": "",
    "claim_type": "unclassified",
-   "denominator_stated": "N",
+   "denominator_stated": "Y",
    "reviewed": false,
    "sources": [
     {
      "name": "techcrunch.com",
-     "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+     "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
      "source_type": "trade-press",
      "source_tier": 3
     }
    ],
    "rating": "ok",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 2,
-    "total": 2
-   },
-   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
-   "content_hash": "bf9955b769363b9f2d24bc2c27125c669da64d4bf23166ed5cd9cef07c0840d4",
-   "evidence_hash": "32d8c35567c51dfd8241a5d2d92bfef0544091282e7986a19a6f15d3f4b38ff3",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_source": "machine",
-   "mentions": [
-    {
-     "name": "Nvidia",
-     "count": 18
-    },
-    {
-     "name": "OpenAI",
-     "count": 1
-    },
-    {
-     "name": "Anthropic",
-     "count": 1
-    },
-    {
-     "name": "Amazon",
-     "count": 1
-    },
-    {
-     "name": "xAI",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "nvidia",
-   "entity_basis": "headline"
-  },
-  {
-   "entity": "Nvidia",
-   "headline": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-   "date": "Thu, 03 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "N",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "techcrunch.com",
-     "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "local-model",
+   "evidence_method": "rule",
    "evidence_coverage": {
     "seen": 1,
     "total": 1
    },
-   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
-   "content_hash": "14987bcd0092c9f74379632944b74ffd2f15049fe990e0a6fd99fe3fbf475dc6",
-   "evidence_hash": "80c06ef6589de336ec2fc2e9c000835696d13f053c58118e563fff25153abf94",
+   "label_evidence": "all 1 figure-sentence(s) state a base",
+   "content_hash": "96c21419d7ca08b78d40f3b12236633719b46de9bcea10d990be7d09c36d42c4",
+   "evidence_hash": "11575fdff25987448198ece4dee4bbc1543e8a8b3683eb14b0ae9abf2c1d4edf",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "OpenAI",
+     "count": 2
+    },
+    {
+     "name": "Anthropic",
+     "count": 2
+    },
+    {
+     "name": "Nvidia",
+     "count": 2
+    },
+    {
+     "name": "Amazon",
+     "count": 2
+    },
+    {
+     "name": "Hugging Face",
+     "count": 2
+    },
+    {
+     "name": "Perplexity",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "OpenAI",
+   "entity_basis": "tag"
+  },
+  {
+   "entity": "Nvidia",
+   "headline": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+   "date": "Fri, 04 Dec 2026",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "partial",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "techcrunch.com",
+     "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 5,
+    "total": 5
+   },
+   "label_evidence": "model read all 5 figure-sentence(s); 0 of 5 figure-sentence(s) matched a base cue",
+   "content_hash": "30ecdc34ded676d532cc77ee91e04937b3af79912c2074f7057933d93507f9cd",
+   "evidence_hash": "794c10755f40445a0592500594ba49a7369b511f03b9575725a303798adf4e6e",
    "label_schema_version": 2,
    "auto_labelled": true,
    "auto_labelled_by": "gemma4:12b",
@@ -224,7 +227,7 @@
    "mentions": [
     {
      "name": "Nvidia",
-     "count": 32
+     "count": 68
     },
     {
      "name": "OpenAI",
@@ -243,171 +246,9 @@
    "entity_basis": "headline"
   },
   {
-   "entity": "",
-   "headline": "Dew’s new web browser is an Arc alternative with AI agents",
-   "date": "Thu, 03 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "N",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "techcrunch.com",
-     "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 3,
-    "total": 3
-   },
-   "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
-   "content_hash": "4308c75ef04c282bd432f8792b157684cf20d6d30620c559f3033c3f15224628",
-   "evidence_hash": "3670b081557be5585c22b1082ec322ece746756bdc97437ab01d6b0bd8cb625d",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_source": "machine",
-   "mentions": [
-    {
-     "name": "Nvidia",
-     "count": 2
-    },
-    {
-     "name": "OpenAI",
-     "count": 1
-    },
-    {
-     "name": "Anthropic",
-     "count": 1
-    },
-    {
-     "name": "Amazon",
-     "count": 1
-    },
-    {
-     "name": "Apple",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "Apps",
-   "entity_basis": "unresolved"
-  },
-  {
-   "entity": "OpenAI",
-   "headline": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-   "date": "Thu, 03 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "N",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "techcrunch.com",
-     "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 2,
-    "total": 2
-   },
-   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
-   "content_hash": "b109eae29b8e9e0de5f7d5d718ae69467a50e32445d2862d1975dd7fcf5a95a4",
-   "evidence_hash": "f0fe3d4292d87baaa6529ea6c0ced840f73cf29afa72610ef25059e26fd50516",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_source": "machine",
-   "mentions": [
-    {
-     "name": "OpenAI",
-     "count": 13
-    },
-    {
-     "name": "Nvidia",
-     "count": 3
-    },
-    {
-     "name": "Anthropic",
-     "count": 2
-    },
-    {
-     "name": "xAI",
-     "count": 2
-    }
-   ],
-   "publisher_topic": "OpenAI",
-   "entity_basis": "headline"
-  },
-  {
-   "entity": "",
-   "headline": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-   "date": "Wed, 02 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "Y",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "techcrunch.com",
-     "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 2,
-    "total": 2
-   },
-   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
-   "content_hash": "2e0765a59702dc6244f259e33fc03acd672e652843ebd2770c383e65089ebfa3",
-   "evidence_hash": "73f9f2fe1a2d5b04cb0c03dcd59948a776813119813ba0bfd0981726d23f721a",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_source": "machine",
-   "mentions": [
-    {
-     "name": "Nvidia",
-     "count": 7
-    },
-    {
-     "name": "OpenAI",
-     "count": 6
-    },
-    {
-     "name": "Anthropic",
-     "count": 5
-    },
-    {
-     "name": "Google DeepMind",
-     "count": 2
-    },
-    {
-     "name": "Google",
-     "count": 2
-    },
-    {
-     "name": "Meta",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "bernie sanders",
-   "entity_basis": "unresolved"
-  },
-  {
-   "entity": "Perplexity",
-   "headline": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-   "date": "Wed, 02 Dec 2026",
+   "entity": "Nvidia",
+   "headline": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+   "date": "Fri, 04 Dec 2026",
    "topic": "",
    "claim_type": "unclassified",
    "denominator_stated": "n/a",
@@ -415,7 +256,7 @@
    "sources": [
     {
      "name": "techcrunch.com",
-     "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+     "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
      "source_type": "trade-press",
      "source_tier": 3
     }
@@ -426,28 +267,231 @@
     "seen": 0,
     "total": 0
    },
-   "label_evidence": "no figure in 1875 chars of article text",
-   "content_hash": "8ff968ec551237050b217ec7c7f7a81c166b14d28595316c1874bd4c42238c1a",
-   "evidence_hash": "0fc8e451890467111d23228a15e2b4336f9f7c6fa80cdc04b60c5cfe90d55626",
+   "label_evidence": "no figure in 4602 chars of article text",
+   "content_hash": "5068cfb7994dc7b1b868346bb285da84f77b0c772d2fc09f3ac29266e2e84595",
+   "evidence_hash": "0855ceb7d22eb17956121d22cb68ea7cd0c20f55cd162dfa6df26998bcb0a6d4",
    "label_schema_version": 2,
    "auto_labelled": true,
    "label_source": "machine",
    "mentions": [
     {
-     "name": "Perplexity",
-     "count": 6
+     "name": "Nvidia",
+     "count": 26
+    },
+    {
+     "name": "OpenAI",
+     "count": 1
+    },
+    {
+     "name": "Anthropic",
+     "count": 1
+    },
+    {
+     "name": "Amazon",
+     "count": 1
+    },
+    {
+     "name": "xAI",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "",
+   "entity_basis": "headline"
+  },
+  {
+   "entity": "Google",
+   "headline": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+   "date": "Thu, 03 Dec 2026",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "partial",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "techcrunch.com",
+     "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 3,
+    "total": 3
+   },
+   "label_evidence": "model read all 3 figure-sentence(s); 1 of 3 figure-sentence(s) matched a base cue",
+   "content_hash": "b3e0dca8c25ed47a60c6d4063a9ea5f08412bc4589281e3860c79de81c58711e",
+   "evidence_hash": "249823e7b410676e3c65e8566f63fcca67230b50a19cd8c4c3c9e3cfda3dacc9",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "Google",
+     "count": 9
     },
     {
      "name": "Nvidia",
-     "count": 3
+     "count": 2
+    },
+    {
+     "name": "OpenAI",
+     "count": 1
+    },
+    {
+     "name": "Anthropic",
+     "count": 1
     },
     {
      "name": "Amazon",
      "count": 1
     }
    ],
-   "publisher_topic": "cybersecurity",
+   "publisher_topic": "emergent",
+   "entity_basis": "tag"
+  },
+  {
+   "entity": "Nvidia",
+   "headline": "The most important indicator in AI hasn’t turned red yet",
+   "date": "Thu, 03 Dec 2026",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "partial",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "techcrunch.com",
+     "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 8,
+    "total": 8
+   },
+   "label_evidence": "model read all 8 figure-sentence(s); 1 of 8 figure-sentence(s) matched a base cue",
+   "content_hash": "31a15b001b5a59d8718d119a6e09dc94f92ad0401d860d8111deeb7e41d3474c",
+   "evidence_hash": "1cc48ed23e174e0ee958cfc57e4c77aa57219899d3932636be531aaea6142dc2",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "Nvidia",
+     "count": 11
+    },
+    {
+     "name": "Anthropic",
+     "count": 2
+    },
+    {
+     "name": "OpenAI",
+     "count": 1
+    },
+    {
+     "name": "Amazon",
+     "count": 1
+    },
+    {
+     "name": "xAI",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "nvidia",
+   "entity_basis": "tag"
+  },
+  {
+   "entity": "Nvidia",
+   "headline": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+   "date": "Thu, 03 Dec 2026",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "N",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "techcrunch.com",
+     "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 2,
+    "total": 2
+   },
+   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
+   "content_hash": "e92a715f05f3e4c3be5144449ae0327d8c9576f3e045a731770514f3af52e73a",
+   "evidence_hash": "9b7b3b690f06d64ae05f01d120aa3414bcc144a5aff53c852b5a39966701706c",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "Nvidia",
+     "count": 29
+    },
+    {
+     "name": "OpenAI",
+     "count": 1
+    },
+    {
+     "name": "Anthropic",
+     "count": 1
+    },
+    {
+     "name": "Amazon",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "Jensen Huang",
    "entity_basis": "headline"
+  },
+  {
+   "entity": "",
+   "headline": "DoorDash systems were hacked using ‘automated AI tools’",
+   "date": "2026-12-04T12:11",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "n/a",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "theverge.com",
+     "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "rule",
+   "evidence_coverage": {
+    "seen": 0,
+    "total": 0
+   },
+   "label_evidence": "no figure in 2737 chars of article text",
+   "content_hash": "40f5aee9a4ca5c01264d95a49dd24900bb0679314883d308f06358665e4cd8e0",
+   "evidence_hash": "bf7060fc6d3422ee9976c8dd46d687e7b10b0957d69df246c6482e8f4545812a",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "Google",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "",
+   "entity_basis": "unresolved"
   },
   {
    "entity": "Amazon",
@@ -465,18 +509,18 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "label_evidence": "all 1 figure-sentence(s) state a base",
    "evidence_method": "rule",
    "evidence_coverage": {
     "seen": 1,
     "total": 1
    },
-   "label_evidence": "all 1 figure-sentence(s) state a base",
+   "label_schema_version": 2,
    "content_hash": "9a88378007807d3e66f77aae3e670d85d43993d83cd6bb253897807ca97bb168",
    "evidence_hash": "44dd6268f9923ea7e6306e21d6faa669d0d0f479c99be77f05eeabe0af72306b",
-   "label_schema_version": 2,
-   "auto_labelled": true,
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Amazon",
@@ -495,9 +539,9 @@
    "entity_basis": "headline"
   },
   {
-   "entity": "Meta",
-   "headline": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-   "date": "2026-12-02T10:55",
+   "entity": "",
+   "headline": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+   "date": "2026-12-04T08:20",
    "topic": "",
    "claim_type": "unclassified",
    "denominator_stated": "N",
@@ -505,41 +549,177 @@
    "sources": [
     {
      "name": "theverge.com",
-     "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+     "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
      "source_type": "trade-press",
      "source_tier": 3
     }
    ],
-   "auto_labelled": true,
-   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
+   "rating": "ok",
    "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 4,
+    "total": 4
+   },
+   "label_evidence": "model read all 4 figure-sentence(s); 0 of 4 figure-sentence(s) matched a base cue",
+   "content_hash": "9758d7d53cf0a789d9e861bec6df27fc65d9fd348f43cb83d749493ecd567cb5",
+   "evidence_hash": "81a81e990c2552f723df19e1002b2f347e66ae15d290c12d23d98de9810003e8",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "Google",
+     "count": 1
+    },
+    {
+     "name": "Nvidia",
+     "count": 1
+    },
+    {
+     "name": "Apple",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "Report",
+   "entity_basis": "unresolved"
+  },
+  {
+   "entity": "Nvidia",
+   "headline": "Silicon Valley, is this your king?",
+   "date": "2026-12-03T18:34",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "N",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "theverge.com",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 4,
+    "total": 4
+   },
+   "label_evidence": "model read all 4 figure-sentence(s); 0 of 4 figure-sentence(s) matched a base cue",
+   "content_hash": "ea8b91997d7ff079eb2e13b0e87566c3cc32964e7d602904baf5808a5988778a",
+   "evidence_hash": "88b5c5e9ac55e9c45f1dc046458f005d368a595c03eee73948eb4ad57b5173d5",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "Nvidia",
+     "count": 55
+    }
+   ],
+   "publisher_topic": "Nvidia",
+   "entity_basis": "tag"
+  },
+  {
+   "entity": "",
+   "headline": "Rumors of the encryption AI apocalypse keep coming",
+   "date": "2026-12-03T18:24",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "n/a",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "theverge.com",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "rule",
+   "evidence_coverage": {
+    "seen": 0,
+    "total": 0
+   },
+   "label_evidence": "no figure in 11255 chars of article text",
+   "content_hash": "fe8e813f31715c71fd514837b44af4483c8664e88571e415932d7a64d63a7a54",
+   "evidence_hash": "1db685454a59b40f3a7ac9b32c868c9b8d370edd5be8d121ff3a7790fe8e2af5",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "Anthropic",
+     "count": 7
+    },
+    {
+     "name": "OpenAI",
+     "count": 1
+    },
+    {
+     "name": "Google",
+     "count": 1
+    },
+    {
+     "name": "xAI",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "",
+   "entity_basis": "unresolved"
+  },
+  {
+   "entity": "OpenAI",
+   "headline": "OpenAI slapped with a human rights complaint over its climate pollution",
+   "date": "2026-12-04T12:44",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "Y",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "theverge.com",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "rule",
    "evidence_coverage": {
     "seen": 1,
     "total": 1
    },
+   "label_evidence": "all 1 figure-sentence(s) state a base",
+   "content_hash": "22c5dca684a9e478c8f7b3ca0dd24f4bc564d5f792bb04bf9fe41abf9c32d77b",
+   "evidence_hash": "f495391a8026d940b17157900bc3fc6402482828e26791eaeedb2d77b1b409a9",
    "label_schema_version": 2,
-   "content_hash": "317d6931c8896e8b5516d089cbe06ce50c55f865a35b8513eb10ae52624ed929",
-   "evidence_hash": "2619a3354581ae08e7063e4ef3da7852724c5c013d4b9143eff3516978dfbfe3",
+   "auto_labelled": true,
    "label_source": "machine",
-   "rating": "ok",
-   "auto_labelled_by": "gemma4:12b",
    "mentions": [
     {
-     "name": "Meta",
-     "count": 27
+     "name": "OpenAI",
+     "count": 16
     },
     {
-     "name": "Anthropic",
+     "name": "Google",
+     "count": 2
+    },
+    {
+     "name": "Microsoft",
      "count": 1
     }
    ],
-   "publisher_topic": "Facebook",
+   "publisher_topic": "Environment",
    "entity_basis": "headline"
   },
   {
    "entity": "Google",
-   "headline": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
-   "date": "2026-12-03T13:12",
+   "headline": "Google has a new game-making tool for ‘co-creation’ with AI",
+   "date": "2026-12-03T16:08",
    "topic": "",
    "claim_type": "unclassified",
    "denominator_stated": "N",
@@ -552,19 +732,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 1,
     "total": 1
    },
-   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "af4c45d58f1f3ff2af2e6abbc8b95d8d2607c05ad4fae5cf80a440ccb882982c",
    "evidence_hash": "776187548db9b489f3f0441654cff1ae03952ae8433d3c5d0a65c93f1e174e6a",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Google",
@@ -598,19 +778,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 4 figure-sentence(s); 0 of 4 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 4,
     "total": 4
    },
-   "label_evidence": "model read all 4 figure-sentence(s); 0 of 4 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "edaf4cdb9381920a5670b4aa2d654580ad6fedeb1c25e089afdfe5ed9603a619",
    "evidence_hash": "4ed166928c5ccce7436beabcbb2b0caca6aa8c51fa09e981374ea174959fd5a6",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Meta",
@@ -656,19 +836,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 4 figure-sentence(s); 0 of 4 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 4,
     "total": 4
    },
-   "label_evidence": "model read all 4 figure-sentence(s); 0 of 4 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "90037d6e9ef1ab381200b471428a5b1f05f0e55b797ef0e5666f4994a601f3cb",
    "evidence_hash": "1cc98c6c94e5e600adc77967721558aa0891285840dca20b1145ca713cac26e1",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Nvidia",
@@ -683,17 +863,17 @@
    "entity_basis": "unresolved"
   },
   {
-   "entity": "",
-   "headline": "Bitcoin prices plunge after warnings of AI cryptography risks",
-   "date": "2026-12-03T10:17",
+   "entity": "Microsoft",
+   "headline": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+   "date": "Thu, 03 Dec 2026",
    "topic": "",
    "claim_type": "unclassified",
-   "denominator_stated": "partial",
+   "denominator_stated": "N",
    "reviewed": false,
    "sources": [
     {
-     "name": "theverge.com",
-     "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+     "name": "arstechnica.com",
+     "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
      "source_type": "trade-press",
      "source_tier": 3
     }
@@ -701,191 +881,23 @@
    "rating": "ok",
    "evidence_method": "local-model",
    "evidence_coverage": {
-    "seen": 2,
-    "total": 2
+    "seen": 4,
+    "total": 4
    },
-   "label_evidence": "model read all 2 figure-sentence(s); 1 of 2 figure-sentence(s) matched a base cue",
-   "content_hash": "a7fd9ab98c35abb422ce9b0dee8ecc6f3a1c118bbae9e0f943e4bdd1391e22e3",
-   "evidence_hash": "ebca27bab5a04a82cb83f4a4c42eb9eec10f530159e4b0da555dbc4357820342",
+   "label_evidence": "model read all 4 figure-sentence(s); 0 of 4 figure-sentence(s) matched a base cue",
+   "content_hash": "46c248410c3e25c1c35721a51aec6226648715e1a4dd81ceeaf3bbd48a62a34b",
+   "evidence_hash": "00e76e2e54eba7373bb9e6853d26f618767e0c5a25d96e8eb532a0ead77f0458",
    "label_schema_version": 2,
    "auto_labelled": true,
    "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
    "mentions": [
     {
-     "name": "Anthropic",
-     "count": 3
-    },
-    {
-     "name": "Nvidia",
-     "count": 3
-    },
-    {
-     "name": "OpenAI",
-     "count": 2
-    },
-    {
-     "name": "Google",
-     "count": 2
-    },
-    {
      "name": "Microsoft",
-     "count": 1
-    },
-    {
-     "name": "Amazon",
-     "count": 1
+     "count": 17
     }
    ],
-   "publisher_topic": "Crypto",
-   "entity_basis": "unresolved"
-  },
-  {
-   "entity": "",
-   "headline": "The head of Zocdoc is preparing for a world without websites",
-   "date": "2026-12-03T10:28",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "partial",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "theverge.com",
-     "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 20,
-    "total": 20
-   },
-   "label_evidence": "model read all 20 figure-sentence(s); 0 of 20 figure-sentence(s) matched a base cue",
-   "content_hash": "54f3d621785b3de464ee5983bc83d5812a5bb0f70777bf5e6ec33daae673d2ed",
-   "evidence_hash": "9fafb301d5b7070f3ae7e7a91d87305db5ecc47922d33ad6111562fb95826014",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_source": "machine",
-   "mentions": [
-    {
-     "name": "Amazon",
-     "count": 7
-    },
-    {
-     "name": "Meta",
-     "count": 4
-    },
-    {
-     "name": "Google",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "Decoder",
-   "entity_basis": "unresolved"
-  },
-  {
-   "entity": "Anthropic",
-   "headline": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-   "date": "2026-12-03T05:28",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "n/a",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "theverge.com",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "rule",
-   "evidence_coverage": {
-    "seen": 0,
-    "total": 0
-   },
-   "label_evidence": "no figure in 3564 chars of article text",
-   "content_hash": "672831bb5589c01e98257a6f37d19298e03ab455b291e74dd5e23aac67fe40ef",
-   "evidence_hash": "831679b3f97a282c334dbe2fcb677fff0b4f7e1d7041d73e83f4a43d6e16d831",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "label_source": "machine",
-   "mentions": [
-    {
-     "name": "Anthropic",
-     "count": 5
-    },
-    {
-     "name": "OpenAI",
-     "count": 3
-    },
-    {
-     "name": "Nvidia",
-     "count": 3
-    },
-    {
-     "name": "Google",
-     "count": 2
-    },
-    {
-     "name": "NIST",
-     "count": 2
-    },
-    {
-     "name": "Microsoft",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "Anthropic",
-   "entity_basis": "headline"
-  },
-  {
-   "entity": "Google",
-   "headline": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-   "date": "2026-12-02T14:01",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "n/a",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "theverge.com",
-     "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "rule",
-   "evidence_coverage": {
-    "seen": 0,
-    "total": 0
-   },
-   "label_evidence": "no figure in 3493 chars of article text",
-   "content_hash": "354455e8e94d3fb1f7cb478ac86c8eb08e01cca71ff4884be19d1762cb0302ee",
-   "evidence_hash": "fa1d870229a39c01be15c26ef234481261f439993f9757e5d7d2dba9c6693e58",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "label_source": "machine",
-   "mentions": [
-    {
-     "name": "Google",
-     "count": 15
-    },
-    {
-     "name": "Nvidia",
-     "count": 3
-    },
-    {
-     "name": "Meta",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "Google",
+   "publisher_topic": "",
    "entity_basis": "headline"
   },
   {
@@ -974,7 +986,7 @@
    "date": "Mon, 23 Nov 2026",
    "topic": "",
    "claim_type": "unclassified",
-   "denominator_stated": "partial",
+   "denominator_stated": "Y",
    "reviewed": false,
    "sources": [
     {
@@ -985,15 +997,15 @@
     }
    ],
    "auto_labelled": true,
-   "label_evidence": "model read all 5 figure-sentence(s); 0 of 5 figure-sentence(s) matched a base cue",
+   "label_evidence": "model read all 4 figure-sentence(s); 0 of 4 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
-    "seen": 5,
-    "total": 5
+    "seen": 4,
+    "total": 4
    },
    "label_schema_version": 2,
    "content_hash": "4cb513e25874433bfecff23211980ba29dd4fec00230dfade876e143bb56c861",
-   "evidence_hash": "3235d21e24b68892daa9089d1e62d94b62e8e491eb040237e5839c38a59737e3",
+   "evidence_hash": "a78f35ab9e5a4b0797e884fdd87561828af2773daad196e64b18e9da06567fe3",
    "label_source": "machine",
    "rating": "ok",
    "auto_labelled_by": "gemma4:12b",
@@ -1005,6 +1017,44 @@
    ],
    "publisher_topic": "",
    "entity_basis": "product:Grok"
+  },
+  {
+   "entity": "Amazon",
+   "headline": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+   "date": "Thu, 03 Dec 2026",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "N",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "arstechnica.com",
+     "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 4,
+    "total": 4
+   },
+   "label_evidence": "model read all 4 figure-sentence(s); 0 of 4 figure-sentence(s) matched a base cue",
+   "content_hash": "74760ff060378666c85fb6bffd351d5369f699bff7013239deb059e2d2a21f72",
+   "evidence_hash": "88c7a91079c74f27ad8a93b4dfa2b1e5627c5eef688a24539ea9ed41672038b3",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "Amazon",
+     "count": 8
+    }
+   ],
+   "publisher_topic": "",
+   "entity_basis": "headline"
   },
   {
    "entity": "Google",
@@ -1022,19 +1072,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 6 figure-sentence(s); 1 of 6 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 6,
     "total": 6
    },
-   "label_evidence": "model read all 6 figure-sentence(s); 1 of 6 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "b32e69383bce60e985541c796fab7b1a171a444f75409e60357b2690ac78c4c8",
    "evidence_hash": "15a2fefebea2d1275616619eacdf8c1039e470144e02289e96dce8b4b650add8",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Google",
@@ -1166,450 +1216,249 @@
    "entity_basis": "unresolved"
   },
   {
-   "entity": "Amazon",
-   "headline": "Amazon takes another shot at productivity software, this time with AI agents",
-   "date": "Mon, 30 Nov 2026",
+   "entity": "",
+   "headline": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "date": "2026-12-04",
    "topic": "",
    "claim_type": "unclassified",
    "denominator_stated": "N",
    "reviewed": false,
    "sources": [
     {
-     "name": "arstechnica.com",
-     "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-     "source_type": "trade-press",
+     "name": "an.dywa.ng",
+     "url": "https://an.dywa.ng/ecc.html",
+     "source_type": "other",
      "source_tier": 3
     }
    ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
+   "rating": "ok",
    "evidence_method": "local-model",
    "evidence_coverage": {
-    "seen": 2,
-    "total": 2
+    "seen": 24,
+    "total": 24
    },
+   "label_evidence": "model read all 24 figure-sentence(s); 2 of 24 figure-sentence(s) matched a base cue",
+   "content_hash": "4c9baeef38b2958e8aaed919a79bb0b9c0b2bffc164a4bb082fbc9500b4ebdbc",
+   "evidence_hash": "8e0e788a6e9f473a3a919496be46cb5af3c45d2be14c07cbb65d27a349e4f033",
    "label_schema_version": 2,
-   "content_hash": "9b4188f4b9b26ef312438e8d085fbf0dae0c494e54c53089baea29aec1bd264d",
-   "evidence_hash": "4655bfecb7c2d9b61e2f169eb516612fdfd153be8ec86acc4341e459e865682c",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
-   "rating": "ok",
    "mentions": [
     {
-     "name": "Amazon",
-     "count": 18
+     "name": "Anthropic",
+     "count": 3
+    },
+    {
+     "name": "NIST",
+     "count": 2
+    },
+    {
+     "name": "OpenAI",
+     "count": 1
     },
     {
      "name": "Google",
-     "count": 4
+     "count": 1
     },
     {
      "name": "Microsoft",
-     "count": 4
-    },
-    {
-     "name": "OpenAI",
-     "count": 1
-    },
-    {
-     "name": "Anthropic",
      "count": 1
     }
    ],
    "publisher_topic": "",
-   "entity_basis": "headline"
+   "entity_basis": "unresolved"
   },
   {
-   "entity": "Anthropic",
-   "headline": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-   "date": "Mon, 30 Nov 2026",
+   "entity": "OpenAI",
+   "headline": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+   "date": "2026-12-04",
    "topic": "",
    "claim_type": "unclassified",
-   "denominator_stated": "N",
+   "denominator_stated": "Y",
    "reviewed": false,
    "sources": [
     {
-     "name": "arstechnica.com",
-     "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-     "source_type": "trade-press",
+     "name": "theguardian.com",
+     "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+     "source_type": "other",
      "source_tier": 3
     }
    ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
+   "rating": "ok",
    "evidence_method": "local-model",
    "evidence_coverage": {
-    "seen": 1,
-    "total": 1
+    "seen": 9,
+    "total": 9
    },
+   "label_evidence": "model read all 9 figure-sentence(s); 0 of 9 figure-sentence(s) matched a base cue",
+   "content_hash": "f7e7924e04cb0959d5a6f7433d03d995409cc4715d3ef5863a8054a00506e66d",
+   "evidence_hash": "77fad6261fded9c272087e33e46cb9336cafc6e337791fe9cfb812dfa31cf1e8",
    "label_schema_version": 2,
-   "content_hash": "ccb7af30c9c5b95285738467524fd4fe3e6b35af1a8e66b80b217e0053e1aa67",
-   "evidence_hash": "bacb764895013ee0e67c6f8171d0020c3a3c3aef426e289867bc02d511243f4e",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
-   "rating": "ok",
    "mentions": [
+    {
+     "name": "OpenAI",
+     "count": 12
+    },
+    {
+     "name": "Nvidia",
+     "count": 4
+    },
     {
      "name": "Anthropic",
-     "count": 24
+     "count": 3
     },
     {
-     "name": "OpenAI",
-     "count": 2
-    }
-   ],
-   "publisher_topic": "",
-   "entity_basis": "headline"
-  },
-  {
-   "entity": "Google DeepMind",
-   "headline": "CellGemma: Predicting cell responses to help accelerate cancer research",
-   "date": "Tue, 01 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "Y",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "deepmind.google",
-     "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-     "source_type": "vendor-own",
-     "source_tier": 5
-    }
-   ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 8 figure-sentence(s); 1 of 8 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 8,
-    "total": 8
-   },
-   "label_schema_version": 2,
-   "content_hash": "751c3a510963e9a7df10138b427f6a03632700e1e87a9a97c9cbe22d0b747aa3",
-   "evidence_hash": "e27cbbc7be945739bd760deaa4a07d4a1c14b6ec3ff49cddf650e7041431d5cb",
-   "label_source": "machine",
-   "rating": "trusted",
-   "mentions": [
-    {
-     "name": "Meta",
-     "count": 2
-    },
-    {
-     "name": "Hugging Face",
-     "count": 2
-    }
-   ],
-   "publisher_topic": "None",
-   "entity_basis": "site"
-  },
-  {
-   "entity": "Google",
-   "headline": "Accurate scientific data curation and citation verification with Google Antigravity",
-   "date": "Tue, 01 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "Y",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "deepmind.google",
-     "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-     "source_type": "vendor-own",
-     "source_tier": 5
-    }
-   ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 21 figure-sentence(s); 3 of 21 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 21,
-    "total": 21
-   },
-   "label_schema_version": 2,
-   "content_hash": "f4acee477428b76b8d2f417254c1afbc51e88977d78e2a0d410c2977345408e5",
-   "evidence_hash": "1f38a80fd60d874ff991196a569275d5cd00e0af0555ef6436a97419e6a4f8fc",
-   "label_source": "machine",
-   "rating": "trusted",
-   "mentions": [
-    {
-     "name": "OpenAI",
-     "count": 1
-    },
-    {
-     "name": "Meta",
+     "name": "Microsoft",
      "count": 1
     }
    ],
-   "publisher_topic": "",
+   "publisher_topic": "OpenAI",
    "entity_basis": "headline"
   },
   {
    "entity": "Google",
-   "headline": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-   "date": "Tue, 24 Nov 2026",
+   "headline": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+   "date": "Fri, 04 Dec 2026",
    "topic": "",
    "claim_type": "unclassified",
-   "denominator_stated": "n/a",
+   "denominator_stated": "?",
    "reviewed": false,
    "sources": [
     {
-     "name": "deepmind.google",
-     "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-     "source_type": "vendor-own",
-     "source_tier": 5
+     "name": "reddit.com",
+     "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+     "source_type": "aggregator",
+     "source_tier": 3
     }
    ],
-   "auto_labelled": true,
-   "label_evidence": "no figure in 80 chars of article text",
-   "evidence_method": "rule",
+   "rating": "ok",
+   "evidence_method": "unassessed",
    "evidence_coverage": {
     "seen": 0,
     "total": 0
    },
+   "label_evidence": "article not fetched (robots-disallowed)",
+   "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "evidence_hash": "bd7f46b6d19ecd022b6a45257a79043e176347e06896ab63a1fda00572b0f4d8",
    "label_schema_version": 2,
-   "content_hash": "4691d7668e66cbfc7f2de97a9f6401da0173bc6b9e46d538aa15865d2ccac002",
-   "evidence_hash": "3e67de6cdc5c2744f65c0f3b492a6587b81146a42b4a867d4dd89039470139c9",
+   "auto_labelled": true,
    "label_source": "machine",
-   "rating": "trusted",
    "mentions": [],
    "publisher_topic": "",
    "entity_basis": "headline"
   },
   {
-   "entity": "Google DeepMind",
-   "headline": "Finding faster quantum algorithms with agents and formal verification",
-   "date": "Mon, 23 Nov 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "n/a",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "deepmind.google",
-     "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-     "source_type": "vendor-own",
-     "source_tier": 5
-    }
-   ],
-   "auto_labelled": true,
-   "label_evidence": "no figure in 104 chars of article text",
-   "evidence_method": "rule",
-   "evidence_coverage": {
-    "seen": 0,
-    "total": 0
-   },
-   "label_schema_version": 2,
-   "content_hash": "54fb7644495930cef114742054744c2f96fcecbca5b993bff547215011f995fb",
-   "evidence_hash": "e74f482d3be4f4df266452a6de776b1d7594cabc8ba1a960c04f32c0a61eec58",
-   "label_source": "machine",
-   "rating": "trusted",
-   "mentions": [],
-   "publisher_topic": "",
-   "entity_basis": "site"
-  },
-  {
-   "entity": "Google DeepMind",
-   "headline": "Introducing Gemini 4 Neon",
-   "date": "Wed, 18 Nov 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "Y",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "deepmind.google",
-     "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-     "source_type": "vendor-own",
-     "source_tier": 5
-    }
-   ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 27 figure-sentence(s); 3 of 27 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 27,
-    "total": 27
-   },
-   "label_schema_version": 2,
-   "content_hash": "6652777678bf9126f5c0003bfc37e86629ed0ae1dfbb6601cbe2f6c7d6f67c9f",
-   "evidence_hash": "15be8c087ebd85a8e2e6a135c99c9026dce11757021ac8541f0743396cca4150",
-   "label_source": "machine",
-   "rating": "trusted",
-   "mentions": [
-    {
-     "name": "Meta",
-     "count": 2
-    },
-    {
-     "name": "SEC",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "None",
-   "entity_basis": "product:Gemini"
-  },
-  {
-   "entity": "Google DeepMind",
-   "headline": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-   "date": "Wed, 18 Nov 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "Y",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "deepmind.google",
-     "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-     "source_type": "vendor-own",
-     "source_tier": 5
-    }
-   ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 13 figure-sentence(s); 1 of 13 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 13,
-    "total": 13
-   },
-   "label_schema_version": 2,
-   "content_hash": "5d776f6d56cd84585207d3d5450e3e5a908ebdc1ea187691e55b6ebdfd0504ab",
-   "evidence_hash": "8a8ffd7acbc579e2dad781740b37d3b9b5d57ed9774c8b96a53fa5cde3d6aebd",
-   "label_source": "machine",
-   "rating": "trusted",
-   "mentions": [
-    {
-     "name": "Meta",
-     "count": 2
-    }
-   ],
-   "publisher_topic": "None",
-   "entity_basis": "product:Gemini"
-  },
-  {
-   "entity": "Google DeepMind",
-   "headline": "Genie 4 is now available",
-   "date": "Wed, 18 Nov 2026",
+   "entity": "",
+   "headline": "Ask HN: What non-AI products are you working on?",
+   "date": "Fri, 04 Dec 2026",
    "topic": "",
    "claim_type": "unclassified",
    "denominator_stated": "N",
    "reviewed": false,
    "sources": [
     {
-     "name": "deepmind.google",
-     "url": "https://deepmind.google/blog/genie-4-is-now-available/",
-     "source_type": "vendor-own",
-     "source_tier": 5
+     "name": "news.ycombinator.com",
+     "url": "https://news.ycombinator.com/item?id=50760079",
+     "source_type": "aggregator",
+     "source_tier": 3
     }
    ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 19 figure-sentence(s); 1 of 19 figure-sentence(s) matched a base cue",
+   "rating": "ok",
    "evidence_method": "local-model",
    "evidence_coverage": {
-    "seen": 19,
-    "total": 19
+    "seen": 103,
+    "total": 103
    },
+   "label_evidence": "model read all 103 figure-sentence(s); 1 of 103 figure-sentence(s) matched a base cue",
+   "content_hash": "890eb85fcef43a50c01a21797a0ed996cccedfa2742843a1b55b6c16749e93a3",
+   "evidence_hash": "18e6195135f654f9e3a2658aa8cae486b7a34738026887c6de15be4c1bfb47fe",
    "label_schema_version": 2,
-   "content_hash": "f3386ea14e6d304ef6cd7336700bcba61c6f5a0d6b0c2b599cce65d02389a46b",
-   "evidence_hash": "82facca7b5ba02654cb07fa3117e78dd96ec4cda2cea9ae485caf23c31deb798",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
-   "rating": "trusted",
    "mentions": [
     {
-     "name": "Meta",
+     "name": "Google",
      "count": 2
-    }
-   ],
-   "publisher_topic": "None",
-   "entity_basis": "site"
-  },
-  {
-   "entity": "Google DeepMind",
-   "headline": "Introducing Gemini 4 Hydrogen",
-   "date": "Thu, 12 Nov 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "partial",
-   "reviewed": false,
-   "sources": [
+    },
     {
-     "name": "deepmind.google",
-     "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-     "source_type": "vendor-own",
-     "source_tier": 5
-    }
-   ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 16 figure-sentence(s); 3 of 16 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 16,
-    "total": 16
-   },
-   "label_schema_version": 2,
-   "content_hash": "70c7bbdc5a4425e31de96d2647dd086f2c348ef305a0e958a22a9852c846b7eb",
-   "evidence_hash": "61e9b27bfb11fb38f9ad69f11ab813ea5fc9826620fe03052f08dba434c59fe2",
-   "label_source": "machine",
-   "rating": "trusted",
-   "mentions": [
+     "name": "Apple",
+     "count": 2
+    },
+    {
+     "name": "Microsoft",
+     "count": 1
+    },
     {
      "name": "Meta",
-     "count": 2
-    }
-   ],
-   "publisher_topic": "None",
-   "entity_basis": "product:Gemini"
-  },
-  {
-   "entity": "Google DeepMind",
-   "headline": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-   "date": "Wed, 11 Nov 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "partial",
-   "reviewed": false,
-   "sources": [
+     "count": 1
+    },
     {
-     "name": "deepmind.google",
-     "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-     "source_type": "vendor-own",
-     "source_tier": 5
+     "name": "Amazon",
+     "count": 1
     }
    ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 36 figure-sentence(s); 2 of 36 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 36,
-    "total": 36
-   },
-   "label_schema_version": 2,
-   "content_hash": "9a1f3fb759381ff834468191cd7ceb727c3444bb2f81ead8415d26b1b579a757",
-   "evidence_hash": "a9e50122f1a4f97edd1ca4657d0208e4d35000def591284d35c337f9cc4343a4",
-   "label_source": "machine",
-   "rating": "trusted",
-   "mentions": [],
    "publisher_topic": "",
-   "entity_basis": "site"
+   "entity_basis": "unresolved"
   },
   {
    "entity": "",
-   "headline": "Anatomy of an AI Kill Chain",
-   "date": "Thu, 03 Dec 2026",
+   "headline": "Intellectual Debt After Generative AI",
+   "date": "2026-12-03",
    "topic": "",
    "claim_type": "unclassified",
    "denominator_stated": "partial",
    "reviewed": false,
    "sources": [
     {
-     "name": "ai-killchain.airwars.org",
-     "url": "https://ai-killchain.airwars.org",
+     "name": "noemamag.com",
+     "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+     "source_type": "other",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 10,
+    "total": 10
+   },
+   "label_evidence": "model read all 10 figure-sentence(s); 1 of 10 figure-sentence(s) matched a base cue",
+   "content_hash": "e0d7892f284423bcde04404df2a0dd52825686ebbded942e0eb4a53d839f51fa",
+   "evidence_hash": "efad73da2941d48f4c0137ec5602e93a4718f1f98f21baaf7e614fa49bee8c00",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "OpenAI",
+     "count": 1
+    },
+    {
+     "name": "Microsoft",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "",
+   "entity_basis": "unresolved"
+  },
+  {
+   "entity": "OpenAI",
+   "headline": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+   "date": "2026-12-02",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "N",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "futurism.com",
+     "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
      "source_type": "other",
      "source_tier": 3
     }
@@ -1621,131 +1470,20 @@
     "total": 5
    },
    "label_evidence": "model read all 5 figure-sentence(s); 0 of 5 figure-sentence(s) matched a base cue",
-   "content_hash": "0ceae5539282439e49f18eb8f1147c23a62e435c227be44b93a71879f52c58c4",
-   "evidence_hash": "028aa12578fab5b3cd559146880ac3c6a451a985594dc373c4485196cfca5164",
+   "content_hash": "1bf79233061e761d4d93d609258208b057f8a5073cc2c2543f4b09c5cf11c666",
+   "evidence_hash": "fbf70cd964de8241de6a0e8806c6e10e298aa2f91f14e6b0ecf129a5d2f8ce43",
    "label_schema_version": 2,
    "auto_labelled": true,
    "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
    "mentions": [
-    {
-     "name": "Meta",
-     "count": 3
-    }
-   ],
-   "publisher_topic": "",
-   "entity_basis": "unresolved"
-  },
-  {
-   "entity": "",
-   "headline": "Sanders Declares a National Emergency on AI",
-   "date": "Thu, 03 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "?",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "sanders.senate.gov",
-     "url": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/",
-     "source_type": "other",
-     "source_tier": 3
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "unassessed",
-   "evidence_coverage": {
-    "seen": 0,
-    "total": 0
-   },
-   "label_evidence": "article not fetched (http-403)",
-   "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-   "evidence_hash": "bd7f46b6d19ecd022b6a45257a79043e176347e06896ab63a1fda00572b0f4d8",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "label_source": "machine",
-   "mentions": [],
-   "publisher_topic": "",
-   "entity_basis": "unresolved"
-  },
-  {
-   "entity": "",
-   "headline": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-   "date": "Wed, 02 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "N",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "lists.zx2c4.com",
-     "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-     "source_type": "other",
-     "source_tier": 3
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 3,
-    "total": 3
-   },
-   "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
-   "content_hash": "a8d1a289070a8d4a8d13ca9d6126d0aa6d69421cc99007dd94376689cbef31bf",
-   "evidence_hash": "8f3d2bb46913d25a0e2482e9541b343e5fc8e76a22f118dd2540229bd348cd92",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_source": "machine",
-   "mentions": [],
-   "publisher_topic": "",
-   "entity_basis": "unresolved"
-  },
-  {
-   "entity": "Anthropic",
-   "headline": "Anthropic and OpenAI should release their secret internal models",
-   "date": "2026-12-02",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "Y",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "dwarkesh.com",
-     "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-     "source_type": "other",
-     "source_tier": 3
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 11,
-    "total": 11
-   },
-   "label_evidence": "model read all 11 figure-sentence(s); 1 of 11 figure-sentence(s) matched a base cue",
-   "content_hash": "04fc15a46e06814c71da409f0df78321ae29a3524564b69136469e6a9353134d",
-   "evidence_hash": "116019343017ded031e69fd0547171ea47e9c397c398d2e4c0272454bba6eee5",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_source": "machine",
-   "mentions": [
-    {
-     "name": "Anthropic",
-     "count": 12
-    },
     {
      "name": "OpenAI",
-     "count": 6
+     "count": 11
     },
     {
-     "name": "Hugging Face",
-     "count": 2
-    },
-    {
-     "name": "Apple",
-     "count": 1
+     "name": "Anthropic",
+     "count": 5
     }
    ],
    "publisher_topic": "",
@@ -1753,31 +1491,70 @@
   },
   {
    "entity": "",
-   "headline": "SubQSavant: 4M Context Window LLM",
-   "date": "Wed, 02 Dec 2026",
+   "headline": "I quit big tech to build with AI",
+   "date": "2026-12-03",
    "topic": "",
    "claim_type": "unclassified",
-   "denominator_stated": "n/a",
+   "denominator_stated": "N",
    "reviewed": false,
    "sources": [
     {
-     "name": "subq.ai",
-     "url": "https://subq.ai/",
+     "name": "drawsolve.com",
+     "url": "https://drawsolve.com/blog/building-with-ai",
      "source_type": "other",
      "source_tier": 3
     }
    ],
    "rating": "ok",
-   "evidence_method": "rule",
+   "evidence_method": "local-model",
    "evidence_coverage": {
-    "seen": 0,
-    "total": 0
+    "seen": 6,
+    "total": 6
    },
-   "label_evidence": "no figure in 155 chars of article text",
-   "content_hash": "5c99d5f9a19a835ad72ce264b5f4d5700982c64cb0eec55781ef465f694cfa14",
-   "evidence_hash": "643ae3dfa66be16a10beb0f064c192a5a6b83d218aeefa2b18c1d0c1b075036d",
+   "label_evidence": "model read all 6 figure-sentence(s); 1 of 6 figure-sentence(s) matched a base cue",
+   "content_hash": "17184570dcd804342ec5976987c18b434709fe5faab0e6375289937c6ac0b967",
+   "evidence_hash": "93293d357ea68fc8154bda47c85124a662c61c28c13859f80a29c63934d31870",
    "label_schema_version": 2,
    "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "Apple",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "",
+   "entity_basis": "unresolved"
+  },
+  {
+   "entity": "",
+   "headline": "Redmond WA Police secretly implemented AI mass surveillance",
+   "date": "2026-11-10",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "N",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "eastsidewatch.com",
+     "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+     "source_type": "other",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 5,
+    "total": 5
+   },
+   "label_evidence": "model read all 5 figure-sentence(s); 0 of 5 figure-sentence(s) matched a base cue",
+   "content_hash": "afdb9f41d81816531b86af5388da85286a58726310380673484a27cc80333710",
+   "evidence_hash": "71349b72038ad321c3c96a8160fba0897d082ef4de246bba4d3cf4eb1f52fe3f",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
    "mentions": [],
    "publisher_topic": "",
@@ -1785,152 +1562,40 @@
   },
   {
    "entity": "",
-   "headline": "AI 'prepping' for the medium term",
+   "headline": "Goldman Sachs is seeing the first signs of AI taking American jobs",
    "date": "2026-12-02",
    "topic": "",
    "claim_type": "unclassified",
-   "denominator_stated": "N",
+   "denominator_stated": "Y",
    "reviewed": false,
    "sources": [
     {
-     "name": "anil.recoil.org",
-     "url": "https://anil.recoil.org/notes/ai-prepping",
+     "name": "finance.yahoo.com",
+     "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
      "source_type": "other",
      "source_tier": 3
     }
    ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 4 figure-sentence(s); 1 of 4 figure-sentence(s) matched a base cue",
+   "rating": "ok",
    "evidence_method": "local-model",
    "evidence_coverage": {
-    "seen": 4,
-    "total": 4
+    "seen": 8,
+    "total": 8
    },
+   "label_evidence": "model read all 8 figure-sentence(s); 0 of 8 figure-sentence(s) matched a base cue",
+   "content_hash": "4b27583a632603d472a89409dad4f0ea1fc6449b547fc21d89789a24d89b5485",
+   "evidence_hash": "6a908d0959bdb6299f36e7c558a966e02a51f2a22ab3475c78e7b48e3e473884",
    "label_schema_version": 2,
-   "content_hash": "7467c9832a38550d3582558ad8ac258dc96cf3b32098078488bd7ba7fbb1fc7a",
-   "evidence_hash": "6dcab49fdc1fb1574be3ee564233dd7683f457b1d336639383e22c0877a11ead",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
-   "rating": "ok",
    "mentions": [
     {
-     "name": "Google",
-     "count": 3
+     "name": "Meta",
+     "count": 1
     }
    ],
-   "publisher_topic": "selfhosting",
-   "entity_basis": "unresolved"
-  },
-  {
-   "entity": "",
-   "headline": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-   "date": "Wed, 02 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "N",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "gamemaker.io",
-     "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-     "source_type": "other",
-     "source_tier": 3
-    }
-   ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 2 figure-sentence(s); 1 of 2 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 2,
-    "total": 2
-   },
-   "label_schema_version": 2,
-   "content_hash": "ac2cbb5b15b552a3499edda168a176d461895d635e6d30940e50243de26c9e7c",
-   "evidence_hash": "58d5657159cd48fe90834ae398c49aefdbfb05b59de965ffa5e86306b61b26fb",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [],
-   "publisher_topic": "",
-   "entity_basis": "unresolved"
-  },
-  {
-   "entity": "",
-   "headline": "Objections to \"AI\"",
-   "date": "Wed, 02 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "N",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "eugenrochko.com",
-     "url": "https://eugenrochko.com/robots",
-     "source_type": "other",
-     "source_tier": 3
-    }
-   ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 1,
-    "total": 1
-   },
-   "label_schema_version": 2,
-   "content_hash": "73a3359133f7a2471c9cb838b1aecf50a76026e95cb6d841491acb8fa1a9f20a",
-   "evidence_hash": "00d995565714396d9cb79bcb876c4c7d97a3785fea01ebf72db5f9323430f8e9",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [],
-   "publisher_topic": "",
-   "entity_basis": "unresolved"
-  },
-  {
-   "entity": "",
-   "headline": "Code-driven AI illustrations are more useful than images from image models",
-   "date": "2026-11-28",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "N",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "simonwillison.net",
-     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-     "source_type": "other",
-     "source_tier": 3
-    }
-   ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 4 figure-sentence(s); 0 of 4 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 4,
-    "total": 4
-   },
-   "label_schema_version": 2,
-   "content_hash": "266e6d1d9e1943e635316aa4fea86ea89158c9b248f8f1760c2878dccc7681be",
-   "evidence_hash": "0dffbfd3a37af8d10d8ddbe0e5cc3ad99256fce7545c12da0479aad6bfbda200",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [
-    {
-     "name": "Google",
-     "count": 5
-    },
-    {
-     "name": "OpenAI",
-     "count": 4
-    },
-    {
-     "name": "Anthropic",
-     "count": 3
-    }
-   ],
-   "publisher_topic": "",
+   "publisher_topic": "401k",
    "entity_basis": "unresolved"
   },
   {
@@ -2706,6 +2371,82 @@
   },
   {
    "entity": "",
+   "headline": "Could AI be used to predict pregnancy complications?",
+   "date": "Thu, 03 Dec 2026",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "Y",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "news.mit.edu",
+     "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+     "source_type": "press-office",
+     "source_tier": 5
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 2,
+    "total": 2
+   },
+   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
+   "content_hash": "94d52f042df43235f1d050a46775022c515e126e89c2e9625086c7bfbe571507",
+   "evidence_hash": "bcfb8d8a13e8a7da7a58c0d5861359f09dbff6d94d81181072ee29d0a659a64e",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "Meta",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "MIT Jameel Clinic",
+   "entity_basis": "unresolved"
+  },
+  {
+   "entity": "",
+   "headline": "Seeing the future with enterprise AI",
+   "date": "Thu, 03 Dec 2026",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "N",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "news.mit.edu",
+     "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+     "source_type": "press-office",
+     "source_tier": 5
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 4,
+    "total": 4
+   },
+   "label_evidence": "model read all 4 figure-sentence(s); 1 of 4 figure-sentence(s) matched a base cue",
+   "content_hash": "9477587f641bda8527b07a58fe98f437ab9501ffe755659956dc0e012ee00c0c",
+   "evidence_hash": "c09b602c9bf436c97972214bb841c820e50f1c64a099ef01f78395143785b0f2",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "Meta",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "MIT LIDS",
+   "entity_basis": "unresolved"
+  },
+  {
+   "entity": "",
    "headline": "Children, AI, and chatbots",
    "date": "Tue, 01 Dec 2026",
    "topic": "",
@@ -2976,81 +2717,6 @@
     }
    ],
    "publisher_topic": "Yan Xu",
-   "entity_basis": "unresolved"
-  },
-  {
-   "entity": "",
-   "headline": "Q&A: Enabling more human-like interactions and understanding in multimodal foundation models",
-   "date": "Fri, 20 Nov 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "n/a",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "news.mit.edu",
-     "url": "https://news.mit.edu/2026/qa-enabling-more-human-interactions-understanding-multimodal-foundation-models-1120",
-     "source_type": "press-office",
-     "source_tier": 5
-    }
-   ],
-   "auto_labelled": true,
-   "label_evidence": "no figure in 10115 chars of article text",
-   "evidence_method": "rule",
-   "evidence_coverage": {
-    "seen": 0,
-    "total": 0
-   },
-   "label_schema_version": 2,
-   "content_hash": "e32caa1dabb18a3552b52563429dfb2ae85273638be4ead3f84c99d86f6fc31c",
-   "evidence_hash": "c1036058356aa3997682cbf5e564c876c044fbe33ffff802177b33886c49d38f",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [
-    {
-     "name": "Meta",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "MIT-IBM Computing Research Lab",
-   "entity_basis": "unresolved"
-  },
-  {
-   "entity": "",
-   "headline": "New approach enables physically consistent AI models of chaotic systems",
-   "date": "Fri, 20 Nov 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "N",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "news.mit.edu",
-     "url": "https://news.mit.edu/new-approach-enables-physically-consistent-ai-models-chaotic-systems-1120",
-     "source_type": "press-office",
-     "source_tier": 5
-    }
-   ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 1,
-    "total": 1
-   },
-   "label_schema_version": 2,
-   "content_hash": "3c648e0a38982c26b32d96b80f9ce7b47ca520886ca3a098381ad8027a217d9a",
-   "evidence_hash": "9442b4807d3d3d48581efef20e7f632dd1744c036087f02b76f46c08dc0b0302",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [
-    {
-     "name": "Meta",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "MIT AeroAstro",
    "entity_basis": "unresolved"
   },
   {
@@ -3559,18 +3225,18 @@
      "source_tier": 5
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "label_evidence": "no figure in 471 chars of article text",
    "evidence_method": "rule",
    "evidence_coverage": {
     "seen": 0,
     "total": 0
    },
-   "label_evidence": "no figure in 471 chars of article text",
+   "label_schema_version": 2,
    "content_hash": "80a6797694d8a10aca634e49b900457b7f79dfd1c47c486667ee5540f3073ca5",
    "evidence_hash": "5f3a6f0635ab67146299bd4695370e6b34882383ab57539fe2141c245dac2d81",
-   "label_schema_version": 2,
-   "auto_labelled": true,
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "NIST",
@@ -3704,19 +3370,19 @@
      "source_tier": 5
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 1,
     "total": 1
    },
-   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "42a33c3abfd55a1873ed76758303af3445a4c012bf10bcdcf20ced617fb7ef8b",
    "evidence_hash": "b0854a86d2072d867a17e1c7611f0da4885928f29099d737887009eda6e775de",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Perplexity",

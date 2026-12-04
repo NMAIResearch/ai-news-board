@@ -1,12 +1,72 @@
 {
- "generated": "2026-12-03 18:22 UTC",
+ "generated": "2026-12-04 18:21 UTC",
  "window_days": 60,
  "counts": {
-  "total": 84,
+  "total": 86,
   "closed": 30,
-  "open_weights": 54
+  "open_weights": 56
  },
  "releases": [
+  {
+   "lab": "Alibaba (Qwen)",
+   "model": "Qwen: Qwen4 35B A3B",
+   "id": "qwen/qwen4-35b-a3b",
+   "date": "2026-12-04",
+   "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
+   "context_length": 1048576,
+   "evidence": "open-weights",
+   "evidence_note": "weights published at huggingface.co/Qwen/Qwen4-35B-A3B; downloadable and hashable",
+   "hf_id": "Qwen/Qwen4-35B-A3B",
+   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
+  },
+  {
+   "lab": "Microsoft",
+   "model": "Sico-GUI-9B",
+   "id": "microsoft/Sico-GUI-9B",
+   "date": "2026-12-04",
+   "url": "https://huggingface.co/microsoft/Sico-GUI-9B",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "microsoft/Sico-GUI-9B",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
+   "lab": "Microsoft",
+   "model": "Sico-GUI-4B",
+   "id": "microsoft/Sico-GUI-4B",
+   "date": "2026-12-04",
+   "url": "https://huggingface.co/microsoft/Sico-GUI-4B",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "microsoft/Sico-GUI-4B",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
+   "lab": "Microsoft",
+   "model": "Sico-GUI-2B",
+   "id": "microsoft/Sico-GUI-2B",
+   "date": "2026-12-04",
+   "url": "https://huggingface.co/microsoft/Sico-GUI-2B",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "microsoft/Sico-GUI-2B",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
+   "lab": "Microsoft",
+   "model": "Sico-GUI-0.8B",
+   "id": "microsoft/Sico-GUI-0.8B",
+   "date": "2026-12-04",
+   "url": "https://huggingface.co/microsoft/Sico-GUI-0.8B",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "microsoft/Sico-GUI-0.8B",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
   {
    "lab": "Minimax",
    "model": "MiniMax: MiniMax M4",
@@ -18,6 +78,18 @@
    "evidence_note": "served over an API only; no artefact to inspect",
    "hf_id": "",
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
+  },
+  {
+   "lab": "Alibaba (Qwen)",
+   "model": "Qwen4-35B-A3B-FP8",
+   "id": "Qwen/Qwen4-35B-A3B-FP8",
+   "date": "2026-12-03",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "Qwen/Qwen4-35B-A3B-FP8",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
   },
   {
    "lab": "Recursive",
@@ -200,18 +272,6 @@
    "source": "Hugging Face API; date is repo creation, not necessarily release"
   },
   {
-   "lab": "Microsoft",
-   "model": "vermeer-L-CA",
-   "id": "microsoft/vermeer-L-CA",
-   "date": "2026-11-30",
-   "url": "https://huggingface.co/microsoft/vermeer-L-CA",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "microsoft/vermeer-L-CA",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
-  },
-  {
    "lab": "Nvidia",
    "model": "Alpamayo2-Edge-Robotics",
    "id": "nvidia/Alpamayo2-Edge-Robotics",
@@ -234,42 +294,6 @@
    "evidence_note": "weights published at huggingface.co/inclusionAI/LingSante-3.1-air-VL; downloadable and hashable",
    "hf_id": "inclusionAI/LingSante-3.1-air-VL",
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
-  },
-  {
-   "lab": "Microsoft",
-   "model": "CogACT2-RoboDojo",
-   "id": "microsoft/CogACT2-RoboDojo",
-   "date": "2026-11-26",
-   "url": "https://huggingface.co/microsoft/CogACT2-RoboDojo",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "microsoft/CogACT2-RoboDojo",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
-  },
-  {
-   "lab": "Microsoft",
-   "model": "CogACT2-RoboTwin-CleanRandom",
-   "id": "microsoft/CogACT2-RoboTwin-CleanRandom",
-   "date": "2026-11-26",
-   "url": "https://huggingface.co/microsoft/CogACT2-RoboTwin-CleanRandom",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "microsoft/CogACT2-RoboTwin-CleanRandom",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
-  },
-  {
-   "lab": "Microsoft",
-   "model": "CogACT2-RoboTwin-Clean",
-   "id": "microsoft/CogACT2-RoboTwin-Clean",
-   "date": "2026-11-26",
-   "url": "https://huggingface.co/microsoft/CogACT2-RoboTwin-Clean",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "microsoft/CogACT2-RoboTwin-Clean",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
   },
   {
    "lab": "IBM",
@@ -661,7 +685,7 @@
    "id": "ricursiveai/ripple-65b-preview",
    "date": "2026-11-04",
    "url": "https://openrouter.ai/ricursiveai/ripple-65b-preview",
-   "context_length": 1048576,
+   "context_length": 131072,
    "evidence": "open-weights",
    "evidence_note": "weights published at huggingface.co/ricursiveAI/Ripple-65B-Preview; downloadable and hashable",
    "hf_id": "ricursiveAI/Ripple-65B-Preview",
