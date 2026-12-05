@@ -73,73 +73,73 @@
     "54b1b80026c38a18cbc27a2657d9270dca2fb517e6a904f2bf2aee3960aebc45": "2026-09-13T05:01:31.276246+00:00",
     "3f5b18c5361a116e8cda95268bda629c953202b3169b944325053a2129c242c3": "2026-09-13T05:01:31.276250+00:00"
   },
-  "last_run": "2026-12-04T18:02:45.159419+00:00",
+  "last_run": "2026-12-05T18:01:26.739021+00:00",
   "source_states": {
     "us_fed_reg_ai": {
-      "checked_at": "2026-12-04T18:00:00.657861+00:00",
+      "checked_at": "2026-12-05T18:00:07.394863+00:00",
       "status": "ok",
       "name": "US Federal Register (AI Rules & Notices)",
       "entries": 40,
-      "queued": 24,
+      "queued": 25,
       "window_days": 30,
-      "last_success": "2026-12-04T18:00:00.657861+00:00"
+      "last_success": "2026-12-05T18:00:07.394863+00:00"
     },
     "us_fed_reg_eo": {
-      "checked_at": "2026-12-04T18:00:02.624632+00:00",
+      "checked_at": "2026-12-05T18:00:08.070660+00:00",
       "status": "ok",
       "name": "US Federal Register (Executive Orders)",
       "entries": 20,
       "queued": 18,
       "window_days": 30,
-      "last_success": "2026-12-04T18:00:02.624632+00:00"
+      "last_success": "2026-12-05T18:00:08.070660+00:00"
     },
     "eu_ai_office": {
-      "checked_at": "2026-12-04T18:00:03.859029+00:00",
+      "checked_at": "2026-12-05T18:00:08.321754+00:00",
       "status": "ok",
       "name": "EU AI Office & Digital Strategy",
       "entries": 10,
       "queued": 6,
       "window_days": null,
-      "last_success": "2026-12-04T18:00:03.859029+00:00"
+      "last_success": "2026-12-05T18:00:08.321754+00:00"
     },
     "uk_cma_news": {
-      "checked_at": "2026-12-04T18:00:23.923273+00:00",
+      "checked_at": "2026-12-05T18:00:08.381016+00:00",
       "status": "ok",
       "name": "UK Competition and Markets Authority (AI Mergers & Foundation Models)",
       "entries": 20,
       "queued": 0,
       "window_days": null,
-      "last_success": "2026-12-04T18:00:23.923273+00:00"
+      "last_success": "2026-12-05T18:00:08.381016+00:00"
     },
     "uk_ofgem_queue": {
-      "checked_at": "2026-12-04T18:00:24.060456+00:00",
+      "checked_at": "2026-12-05T18:00:08.435292+00:00",
       "status": "ok",
       "name": "UK Ofgem (Grid Queue & Regulatory Reform)",
       "entries": 20,
       "queued": 1,
       "window_days": null,
-      "last_success": "2026-12-04T18:00:24.060456+00:00"
+      "last_success": "2026-12-05T18:00:08.435292+00:00"
     },
     "nist_ai_notices": {
-      "checked_at": "2026-12-04T18:00:24.099118+00:00",
+      "checked_at": "2026-12-05T18:00:08.564527+00:00",
       "status": "ok",
       "name": "NIST AI Safety Institute & Risk Framework",
       "entries": 40,
       "queued": 5,
       "window_days": null,
-      "last_success": "2026-12-04T18:00:24.099118+00:00"
+      "last_success": "2026-12-05T18:00:08.564527+00:00"
     },
     "sec_press_releases": {
-      "checked_at": "2026-12-04T18:00:24.449883+00:00",
+      "checked_at": "2026-12-05T18:00:08.853712+00:00",
       "status": "ok",
       "name": "US SEC (Enforcement & Regulatory Actions)",
       "entries": 25,
       "queued": 0,
       "window_days": null,
-      "last_success": "2026-12-04T18:00:24.449883+00:00"
+      "last_success": "2026-12-05T18:00:08.853712+00:00"
     },
     "ftc_press_releases": {
-      "checked_at": "2026-12-04T18:00:24.529100+00:00",
+      "checked_at": "2026-12-05T18:00:09.013575+00:00",
       "status": "limited",
       "name": "US FTC (Consumer Protection & AI Claims)",
       "entries": 0,
@@ -2718,7 +2718,7 @@
         "priority_base": 1
       },
       "active": false,
-      "checked_at": "2026-11-29T05:48:31.994758+00:00",
+      "checked_at": "2026-12-05T18:01:01.787764+00:00",
       "source_sha256": "bb9c90378e11423ff231d1326880b038c8264c00eb6439e728cb26ff4bad5d25",
       "source_text_sha256": "5b6fa7f6ca6e3a94d15e5866c7a635601cba12361d95ff84769438a18b52a904",
       "error": "no AI keyword match",
@@ -2738,15 +2738,15 @@
         "text_sha256": "5b6fa7f6ca6e3a94d15e5866c7a635601cba12361d95ff84769438a18b52a904",
         "failure_kind": "no AI keyword match",
         "runs": [
-          10,
           17,
-          24
+          24,
+          31
         ]
       },
       "end_state": {
         "reason": "no AI keyword match",
-        "checked_run": 24,
-        "next_check_run": 31,
+        "checked_run": 31,
+        "next_check_run": 38,
         "text_sha256": "5b6fa7f6ca6e3a94d15e5866c7a635601cba12361d95ff84769438a18b52a904"
       }
     },
@@ -2994,8 +2994,8 @@
         "priority_base": 2
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:38.637738+00:00",
-      "source_sha256": "f9add6caa73e41ce29427df7f1636b532ba06634ae9f204e12cf2ef26392d781",
+      "checked_at": "2026-12-05T18:01:11.772792+00:00",
+      "source_sha256": "572862532b45e9663d4aeaeb59357311b67402ec8670c65ddacdea247b7afe95",
       "source_text_sha256": "94da250a739775f3e5f4412cf9a1e7ce1c89f71e250d14ce746601f87924b7a4",
       "evaluated_text_sha256": "94da250a739775f3e5f4412cf9a1e7ce1c89f71e250d14ce746601f87924b7a4",
       "processing_attempts": 0,
@@ -3052,8 +3052,8 @@
         "priority_base": 2
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:34.814422+00:00",
-      "source_sha256": "9224e9ec882281efacef3e6a037eedf4519aede7d767e44fa92fa6c9a9869dc3",
+      "checked_at": "2026-12-05T18:01:07.586571+00:00",
+      "source_sha256": "b79cc0820d1de67918fa15913dfe407b981805d68af2d34f2e8b7895bd0d8370",
       "source_text_sha256": "cba1385083a62a2bd2e2665d3f466965e69ae8d55a9ab0d6686ef8db24e8f3b8",
       "evaluated_text_sha256": "cba1385083a62a2bd2e2665d3f466965e69ae8d55a9ab0d6686ef8db24e8f3b8",
       "processing_attempts": 0,
@@ -3110,8 +3110,8 @@
         "priority_base": 2
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:34.337575+00:00",
-      "source_sha256": "6f2ba6113100f059a1c44a93b1a6af666cb59654978d82dd0290cfb1e5959ff4",
+      "checked_at": "2026-12-05T18:01:06.586959+00:00",
+      "source_sha256": "1728e064fb665d6549bd2584a9c0c9260c93a6e96484222bf1acc4933343c68f",
       "source_text_sha256": "9f5209bb5022a7ade0ee335d941b2f1bdbbd332099198cec85b94c4b0fb0dc06",
       "evaluated_text_sha256": "9f5209bb5022a7ade0ee335d941b2f1bdbbd332099198cec85b94c4b0fb0dc06",
       "processing_attempts": 0,
@@ -3168,8 +3168,8 @@
         "priority_base": 2
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:43.783990+00:00",
-      "source_sha256": "e934b226160bc7eb6e1f783b9856d690044e5265b6f73e972e9588075ec58c5a",
+      "checked_at": "2026-12-05T18:01:23.103307+00:00",
+      "source_sha256": "659e4614eb3109f3cea55986f74219af811aa51542f329a393ad6681ef44cbdf",
       "source_text_sha256": "8fd3bac4cecab122bcb316b08d8de0338c9d501efdbe55c47282462dda6976ab",
       "evaluated_text_sha256": "8fd3bac4cecab122bcb316b08d8de0338c9d501efdbe55c47282462dda6976ab",
       "processing_attempts": 0
@@ -3194,8 +3194,8 @@
         "priority_base": 2
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:44.256601+00:00",
-      "source_sha256": "00c14f66ce426fdb801e4ad9ab8b5465e84d44f7537884deeb1b191c23688516",
+      "checked_at": "2026-12-05T18:01:24.317171+00:00",
+      "source_sha256": "4d8b9dc5383ce7297cf0aad23f42888a908463b54c1353072efd7bd50dabde9d",
       "source_text_sha256": "ebdcfae71eb2eb5aa3ff4fe22424cf1975b352501abde31af58d71aa7ebca37c",
       "evaluated_text_sha256": "ebdcfae71eb2eb5aa3ff4fe22424cf1975b352501abde31af58d71aa7ebca37c",
       "processing_attempts": 0
@@ -3220,8 +3220,8 @@
         "priority_base": 2
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:44.697145+00:00",
-      "source_sha256": "04e3d4e2ce98359b62bac7a365459824abb4617fd4576b3e027b09c2e27ca851",
+      "checked_at": "2026-12-05T18:01:25.494617+00:00",
+      "source_sha256": "a9d39299ec635d047d63eeb1d0289fbedb6ff17ad25ab3e3d5207c9fcd5346d5",
       "source_text_sha256": "259e64ccfbd3d3bc4059cc2d52db2379dcf1abd2ddb090b6713851dd3fc3ee1e",
       "evaluated_text_sha256": "259e64ccfbd3d3bc4059cc2d52db2379dcf1abd2ddb090b6713851dd3fc3ee1e",
       "processing_attempts": 0
@@ -3405,23 +3405,23 @@
         "priority_base": 2
       },
       "active": false,
-      "checked_at": "2026-11-29T05:48:32.472451+00:00",
+      "checked_at": "2026-12-05T18:01:02.255389+00:00",
       "error": "source HTTP status 403",
-      "processing_attempts": 6,
+      "processing_attempts": 7,
       "failure_history": {
         "reason": "source HTTP status 403",
         "text_sha256": null,
         "failure_kind": "HTTPError",
         "runs": [
-          10,
           17,
-          24
+          24,
+          31
         ]
       },
       "end_state": {
         "reason": "source HTTP status 403",
-        "checked_run": 24,
-        "next_check_run": 31
+        "checked_run": 31,
+        "next_check_run": 38
       }
     },
     "00cc6142a1a6b1f6fa6e64da6688ffe5d560d7950cb671e860069f6e0e9948b9": {
@@ -3451,7 +3451,7 @@
     },
     "57802728c75064e9f68588b60fe2c2bf09f101b79b66a45341e62957e183f068": {
       "status": "not_evaluated",
-      "attempts": 4,
+      "attempts": 5,
       "item": {
         "title": "Rescission of the Greenhouse Gas Findings for Fossil Fuel-Fired Power Plants and Repeal of Regulations for Power Plant Greenhouse Gas Emissions Under Clean Air Act Section 111",
         "summary": "In this action, the U.S. Environmental Protection Agency (EPA) is supplementing its proposal to repeal all greenhouse gas (GHG) emission standards for fossil fuel-fired electric generating units (EGUs) to effectuate the best reading of Clean Air Act (CAA) section 111. We propose that CAA section 111 does not authorize the EPA to regulate emissions from power plants in response to global climate change concerns. For the multiple and independent reasons described herein, this additional rationale would also require rescinding the Administrator's contrary findings and determinations in 2015 and repealing all associated 2015 and 2024 GHG standards for the fossil fuel-fired EGU source category. In a separate action published concurrently with this supplemental notice, the EPA is finalizing the repeal of certain 2024 GHG standards for the fossil fuel-fired EGU source category on distinct legal and technical grounds. We are not reopening that final rule. Nor are we soliciting further comment on those issues through this supplemental notice, except to the extent that commenters believe the final rule bears on the distinct questions of statutory authority addressed herein.",
@@ -3468,11 +3468,11 @@
         "priority_base": 1
       },
       "active": false,
-      "checked_at": "2026-11-29T05:47:53.968861+00:00",
+      "checked_at": "2026-12-05T18:00:53.001043+00:00",
       "error": "model assessment unsuccessful",
       "source_sha256": "b70ce6902f017fb5eb692bd231eacc1bcf3d10fdbc8bd1cc4452e5123f57e908",
       "source_text_sha256": "ff66563395804c1324b38d0237102a91ff2652c8c9d1bb6d56f423cff601a87a",
-      "processing_attempts": 4,
+      "processing_attempts": 5,
       "assessment_coverage": {
         "scope": "unassessed",
         "selection_status": "not assessed",
@@ -3489,15 +3489,15 @@
         "text_sha256": "ff66563395804c1324b38d0237102a91ff2652c8c9d1bb6d56f423cff601a87a",
         "failure_kind": "model assessment unsuccessful",
         "runs": [
-          12,
           17,
-          24
+          24,
+          31
         ]
       },
       "end_state": {
         "reason": "model assessment unsuccessful",
-        "checked_run": 24,
-        "next_check_run": 31,
+        "checked_run": 31,
+        "next_check_run": 38,
         "text_sha256": "ff66563395804c1324b38d0237102a91ff2652c8c9d1bb6d56f423cff601a87a"
       }
     },
@@ -4590,7 +4590,7 @@
         "priority_base": 1
       },
       "active": false,
-      "checked_at": "2026-11-29T05:48:31.740201+00:00",
+      "checked_at": "2026-12-05T18:01:01.511974+00:00",
       "source_sha256": "19d7414eb9185234aac641d5477a120f5b1bbd298866c740acef103e33a51f5f",
       "source_text_sha256": "42b2a605ec6030eff66b91501bfafb930aded7c79002d3c37346d051858ab21a",
       "error": "no AI keyword match",
@@ -4610,15 +4610,15 @@
         "text_sha256": "42b2a605ec6030eff66b91501bfafb930aded7c79002d3c37346d051858ab21a",
         "failure_kind": "no AI keyword match",
         "runs": [
-          10,
           17,
-          24
+          24,
+          31
         ]
       },
       "end_state": {
         "reason": "no AI keyword match",
-        "checked_run": 24,
-        "next_check_run": 31,
+        "checked_run": 31,
+        "next_check_run": 38,
         "text_sha256": "42b2a605ec6030eff66b91501bfafb930aded7c79002d3c37346d051858ab21a"
       }
     },
@@ -8767,27 +8767,27 @@
         "priority_base": 1
       },
       "active": false,
-      "checked_at": "2026-11-29T05:48:32.260546+00:00",
+      "checked_at": "2026-12-05T18:01:02.048915+00:00",
       "error": "insufficient source text",
-      "processing_attempts": 6,
+      "processing_attempts": 7,
       "failure_history": {
         "reason": "insufficient source text",
         "text_sha256": null,
         "failure_kind": "ValueError",
         "runs": [
-          10,
           17,
-          24
+          24,
+          31
         ]
       },
       "end_state": {
         "reason": "insufficient source text",
-        "checked_run": 24,
-        "next_check_run": 31
+        "checked_run": 31,
+        "next_check_run": 38
       }
     },
     "893dd3b089e5079bbe38fbde3588679a932eede4a0cc864c8abea7871eaf8292": {
-      "status": "pending",
+      "status": "evaluated",
       "attempts": 2,
       "item": {
         "title": "Web Summit 2026",
@@ -8806,11 +8806,11 @@
         "priority_base": 1
       },
       "active": false,
-      "checked_at": "2026-12-04T18:01:24.497136+00:00",
-      "source_sha256": "7b9a689fdf1bbb540fca9ca3c21fbb8b28af5d37f9d963d9319d7a323b0bf352",
+      "checked_at": "2026-12-05T18:00:52.031123+00:00",
+      "source_sha256": "1914d0ca6ce524cfb7b380e7a80bd60c7f8c59b7e07c122d2223918723cb0ddc",
       "source_text_sha256": "52ac9abcd830386ac6c1e3158be9f05398f4e53b02e1ef0a70d230b3459928ed",
       "evaluated_text_sha256": "52ac9abcd830386ac6c1e3158be9f05398f4e53b02e1ef0a70d230b3459928ed",
-      "processing_attempts": 4,
+      "processing_attempts": 0,
       "evaluated_coverage": {
         "scope": "extracted text",
         "selection_status": "selected",
@@ -8827,18 +8827,25 @@
         "passages_left": 0,
         "selected_text_sha256": "52ac9abcd830386ac6c1e3158be9f05398f4e53b02e1ef0a70d230b3459928ed"
       },
-      "error": "source HTTP status 503",
-      "failure_history": {
-        "reason": "source HTTP status 503",
-        "text_sha256": null,
-        "failure_kind": "HTTPError",
-        "runs": [
-          30
-        ]
+      "assessment_coverage": {
+        "scope": "extracted text",
+        "selection_status": "selected",
+        "selector": "full-text",
+        "text_chars": 3754,
+        "ranges": [
+          [
+            0,
+            3754
+          ]
+        ],
+        "passages_total": 1,
+        "passages_read": 1,
+        "passages_left": 0,
+        "selected_text_sha256": "52ac9abcd830386ac6c1e3158be9f05398f4e53b02e1ef0a70d230b3459928ed"
       }
     },
     "b4aabd54716c71bb97151a026d1b5e1d6e69ff1fa68eeb7b9db5c55dee833e27": {
-      "status": "evaluated",
+      "status": "pending",
       "attempts": 1,
       "item": {
         "title": "Independent study on the impact of age assurance on fundamental rights and costs for businesses",
@@ -8857,10 +8864,10 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:13.193959+00:00",
+      "checked_at": "2026-12-05T18:01:03.340378+00:00",
       "source_sha256": "c8e1d9775184f8d860dcc6460ed2566a548592a4ba25fb95c83d8b3572a044c1",
       "source_text_sha256": "be6cf9ec33c91804f1ad605351749e0eb6cbeac68821363a67efef1249626c47",
-      "processing_attempts": 0,
+      "processing_attempts": 1,
       "evaluated_text_sha256": "be6cf9ec33c91804f1ad605351749e0eb6cbeac68821363a67efef1249626c47",
       "evaluated_coverage": {
         "scope": "extracted text",
@@ -8878,21 +8885,14 @@
         "passages_left": 0,
         "selected_text_sha256": "be6cf9ec33c91804f1ad605351749e0eb6cbeac68821363a67efef1249626c47"
       },
-      "assessment_coverage": {
-        "scope": "extracted text",
-        "selection_status": "selected",
-        "selector": "full-text",
-        "text_chars": 3309,
-        "ranges": [
-          [
-            0,
-            3309
-          ]
-        ],
-        "passages_total": 1,
-        "passages_read": 1,
-        "passages_left": 0,
-        "selected_text_sha256": "be6cf9ec33c91804f1ad605351749e0eb6cbeac68821363a67efef1249626c47"
+      "error": "source HTTP status 429",
+      "failure_history": {
+        "reason": "source HTTP status 429",
+        "text_sha256": null,
+        "failure_kind": "HTTPError",
+        "runs": [
+          31
+        ]
       }
     },
     "b1694c94405407d57eb05888e487cef9b3964edf6a38c36f0ae8ff169a62d0cf": {
@@ -8972,7 +8972,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:42.012512+00:00",
+      "checked_at": "2026-12-05T18:01:15.595642+00:00",
       "source_sha256": "5bdb5cb3e03eb0b3fd5d08aa5b667ecb373efa2fc02cc4c034a5f3b50f2d1c86",
       "source_text_sha256": "a80511bc3ecbd15ae184f465f0892b4ab6a05ac966e9df84056ace6880997b21",
       "processing_attempts": 0,
@@ -9101,7 +9101,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:43.124438+00:00",
+      "checked_at": "2026-12-05T18:01:20.087293+00:00",
       "source_sha256": "617d5b2df3d2a0ffd32e187bc7bb7d1cc4680385baaf49c5d62cc7a43f840ad1",
       "source_text_sha256": "8cfea84de9600ca5a0dcf55c3822645621450dbb24d712baedd2e8f3304c9e3b",
       "processing_attempts": 0,
@@ -9222,7 +9222,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:42.628408+00:00",
+      "checked_at": "2026-12-05T18:01:16.217881+00:00",
       "source_sha256": "b30ed4fb7c1f14475e5e8f0d2869ea6b4ec5eb58fe7e912cf8eb86b9d7a28dec",
       "source_text_sha256": "82b55e522b5d9f3a6babbd347cd6a7754fcfea28a57132467920af19bcbe58a8",
       "processing_attempts": 0,
@@ -9279,7 +9279,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:43.381445+00:00",
+      "checked_at": "2026-12-05T18:01:20.363831+00:00",
       "source_sha256": "8f6ff80145e78ffe917e5b0baac87d5ac477def6e3bf77cfc27ba3d058653121",
       "source_text_sha256": "b9ce5f89eed517ce53a2e64b46e90fe76462dd5f92387c618dc58dbba32be880",
       "processing_attempts": 0,
@@ -9336,7 +9336,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:42.375954+00:00",
+      "checked_at": "2026-12-05T18:01:15.960028+00:00",
       "source_sha256": "f3fad33ed22f3f361ced1222b5a0bd98ba3e8b82f2806c10581d9b71a7d47e81",
       "source_text_sha256": "a8f87359bd2f7e471ca1a8f5729d63c67afc1cc886db91ae4261502bd8995362",
       "processing_attempts": 0,
@@ -9393,7 +9393,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:42.873388+00:00",
+      "checked_at": "2026-12-05T18:01:17.077692+00:00",
       "source_sha256": "fe1d3b258140a45a2e08d83506826d82002c803ca1c3f52794152ef451317001",
       "source_text_sha256": "bf694e8273195bd65134cb41d1249f71be3bcf4cba8cc346a1133e2d928f1e18",
       "processing_attempts": 0,
@@ -9450,7 +9450,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:40.847559+00:00",
+      "checked_at": "2026-12-05T18:01:14.387385+00:00",
       "source_sha256": "ad394d1b177eb061d98dc2b573e6bc05b1dbea5cded6a549d09b4e19ebb7c387",
       "source_text_sha256": "8aa15bf71f8da37791b077292c1687f3ebf03c7fd10cb8ff207731078a36f3b4",
       "processing_attempts": 0,
@@ -9579,7 +9579,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:40.297912+00:00",
+      "checked_at": "2026-12-05T18:01:13.448992+00:00",
       "source_sha256": "e32ff505973a28f9610bcc70b94ced71ac60dbde43426ac53c901a6b9ab13df8",
       "source_text_sha256": "9464ea97ff403944008f0f3ff5dc88362fe6793c49b8fc503f0a9c6253a0178c",
       "processing_attempts": 0,
@@ -9708,7 +9708,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:40.054688+00:00",
+      "checked_at": "2026-12-05T18:01:13.204517+00:00",
       "source_sha256": "b002622c294194da67f316eca81cb0143581cfe3dceef1617c0aeadd1e8abe77",
       "source_text_sha256": "24fb98dcd66490c031d02be932ef527288b55ae2fc24b6ce3460030b8d2da3e8",
       "processing_attempts": 0,
@@ -9765,7 +9765,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:41.750376+00:00",
+      "checked_at": "2026-12-05T18:01:15.333721+00:00",
       "source_sha256": "8d3fe29c42e60e0a45fd620c1c94e99b301a5a1b9cb76cc6cd501b7cca02607a",
       "source_text_sha256": "ba81a43f837eabd2103cf97d43be30ee4cb1f159ca471476434d0c1a8ecafd3e",
       "processing_attempts": 0,
@@ -9804,7 +9804,7 @@
       }
     },
     "1f563aec488591ddf8ceb35be94a79efca4469d6969abb7303f8f2d9ceb76e72": {
-      "status": "pending",
+      "status": "evaluated",
       "attempts": 2,
       "item": {
         "title": "Commission preliminarily finds TikTok’s ‘For You’ feed in breach of Digital Services Act for harmful ‘rabbit holes’ effect",
@@ -9823,10 +9823,10 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:13.566093+00:00",
-      "source_sha256": "1fea7480de98b4ecb4230b65c7fa51e37f246f8e07cfe43a0b024113d31b848d",
+      "checked_at": "2026-12-05T18:00:50.811535+00:00",
+      "source_sha256": "52a330f523fb5aa18a9f30e42634d461674f9467f1dffdb45dc8be698a7331b7",
       "source_text_sha256": "9d50bdd4f2a0cebd9caa5080dd36cf4d70fe4190e19de0dba82a71507c2417ef",
-      "processing_attempts": 1,
+      "processing_attempts": 0,
       "evaluated_text_sha256": "9d50bdd4f2a0cebd9caa5080dd36cf4d70fe4190e19de0dba82a71507c2417ef",
       "evaluated_coverage": {
         "scope": "extracted text",
@@ -9844,14 +9844,21 @@
         "passages_left": 0,
         "selected_text_sha256": "9d50bdd4f2a0cebd9caa5080dd36cf4d70fe4190e19de0dba82a71507c2417ef"
       },
-      "error": "source HTTP status 503",
-      "failure_history": {
-        "reason": "source HTTP status 503",
-        "text_sha256": null,
-        "failure_kind": "HTTPError",
-        "runs": [
-          30
-        ]
+      "assessment_coverage": {
+        "scope": "extracted text",
+        "selection_status": "selected",
+        "selector": "full-text",
+        "text_chars": 1178,
+        "ranges": [
+          [
+            0,
+            1178
+          ]
+        ],
+        "passages_total": 1,
+        "passages_read": 1,
+        "passages_left": 0,
+        "selected_text_sha256": "9d50bdd4f2a0cebd9caa5080dd36cf4d70fe4190e19de0dba82a71507c2417ef"
       }
     },
     "0fe2ccd7b11029a21993a93311e5bbd7122fcc311d010190cbf53b8cb916c177": {
@@ -9873,7 +9880,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:39.793719+00:00",
+      "checked_at": "2026-12-05T18:01:12.941826+00:00",
       "source_sha256": "0aa776ca0201b7aace9e7bf3b0c33907c6cb573b9f70ca43ae7d766429e64fe4",
       "source_text_sha256": "c6ccf83ff3f5fe3d68c3ae0f666033375378084ec2471fae55a8ff9c30b4ae55",
       "processing_attempts": 0,
@@ -10019,7 +10026,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:38.375631+00:00",
+      "checked_at": "2026-12-05T18:01:11.508168+00:00",
       "source_sha256": "fd2e3052ce2bf2e7f8db1ffd2439fe8f7f02a44d4496da88a36d39c34f496d97",
       "source_text_sha256": "89bace38d611e09a5db545b64ad755b4be69db6c717de632a8bf3824ff2e9fc8",
       "processing_attempts": 0,
@@ -10076,7 +10083,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:39.531254+00:00",
+      "checked_at": "2026-12-05T18:01:12.684598+00:00",
       "source_sha256": "6f2bc598bb820aa68bb492f6966ee17203fedeefc98717797e8850c3de3437fb",
       "source_text_sha256": "4548609d4712d25381d8d0ee92a0865a0f1fdf9d499e36080b7e948f398d8b17",
       "processing_attempts": 0,
@@ -10133,7 +10140,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:39.281264+00:00",
+      "checked_at": "2026-12-05T18:01:12.429410+00:00",
       "source_sha256": "0ea7556b005173cd608c3a21b5cd7070f8e2b127518bfb809b69f82d008f8a27",
       "source_text_sha256": "8c337cbdb91fdbc3dfb47e1f803a2aa17fcdca9498cc43f6a6e43c5bfb8f0990",
       "processing_attempts": 0,
@@ -10190,7 +10197,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:39.023746+00:00",
+      "checked_at": "2026-12-05T18:01:12.177026+00:00",
       "source_sha256": "3f3b29a4c1c7a52be965d99944eeceb26c704a85c98c047bc3e9d0e95c3efb08",
       "source_text_sha256": "48b6a04f6146611c452c18ce5567da9bb8986c1914549f61c22c81f59a7aa9d9",
       "processing_attempts": 0,
@@ -10247,7 +10254,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:38.765947+00:00",
+      "checked_at": "2026-12-05T18:01:11.911873+00:00",
       "source_sha256": "a9d747d5225b7e9ec02e369dc693ab008e22f42ef675e8b367587d6a98b8028b",
       "source_text_sha256": "c44c74c241193181d2473e7211af9e4ee62b40e33b3a4780e8610600ba0a8a51",
       "processing_attempts": 0,
@@ -10357,10 +10364,10 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:13.607297+00:00",
+      "checked_at": "2026-12-05T18:00:51.910484+00:00",
       "source_sha256": "c82182a0d277ec1585e017dfdf27b30c4bd6f5a56d686e53aadc6d4e2eb44da7",
       "source_text_sha256": "8afc1ea47cc65cca27d87dea3f133b34da0035f11dcb711ba1be29ff9ba650e1",
-      "processing_attempts": 1,
+      "processing_attempts": 2,
       "evaluated_text_sha256": "8afc1ea47cc65cca27d87dea3f133b34da0035f11dcb711ba1be29ff9ba650e1",
       "evaluated_coverage": {
         "scope": "extracted text",
@@ -10378,13 +10385,13 @@
         "passages_left": 0,
         "selected_text_sha256": "8afc1ea47cc65cca27d87dea3f133b34da0035f11dcb711ba1be29ff9ba650e1"
       },
-      "error": "source HTTP status 503",
+      "error": "source HTTP status 429",
       "failure_history": {
-        "reason": "source HTTP status 503",
+        "reason": "source HTTP status 429",
         "text_sha256": null,
         "failure_kind": "HTTPError",
         "runs": [
-          30
+          31
         ]
       }
     },
@@ -10407,7 +10414,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:38.112141+00:00",
+      "checked_at": "2026-12-05T18:01:11.243120+00:00",
       "source_sha256": "78a79420ea01c9f86a79b6d654108dc41e407822e4570d131c6b2899c5c50ab5",
       "source_text_sha256": "6cbb3b9a7a462d640276625d6c57f1a93d37640bce06c02b3b19bfeee64953f4",
       "processing_attempts": 0,
@@ -10464,7 +10471,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:37.360999+00:00",
+      "checked_at": "2026-12-05T18:01:10.489305+00:00",
       "source_sha256": "63b97b942b8d38fbdecfbf77dfef479f22ce8aedc76e63779fb036d742d4c22c",
       "source_text_sha256": "e8f085000717bfdf86bd965d9819e3f0e7d9b635d59c51b109ba2541c12bba40",
       "processing_attempts": 0,
@@ -10601,7 +10608,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:37.725850+00:00",
+      "checked_at": "2026-12-05T18:01:10.854019+00:00",
       "source_sha256": "7e4bc955a2b7741de1cf4aa6881840e1032b49f2294e33f92174a908dc68b42e",
       "source_text_sha256": "a8b82190b56ab34b27e4373dc9c0b5b5bd31d1559bc04979b4f5a94381178a02",
       "processing_attempts": 0,
@@ -10738,7 +10745,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:36.388558+00:00",
+      "checked_at": "2026-12-05T18:01:09.526485+00:00",
       "source_sha256": "1c173b6ff60e1b403293d4a0c13c50d646a36ff0705fc7a92fbf018608725b18",
       "source_text_sha256": "2b6d14a57556f1fcd6147ac99784064d10b8ee2e1938b7cbd9255df32ad29674",
       "processing_attempts": 0,
@@ -10875,7 +10882,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:37.092561+00:00",
+      "checked_at": "2026-12-05T18:01:10.236174+00:00",
       "source_sha256": "6c376cda7d1df037ae0afd8fb51c8ef045e788568a6258cc80c9bec4a576d6b1",
       "source_text_sha256": "391c34ea3dd67bd745dc23e0be5a95097a0a3facf67b38eafb2134b9ae83457e",
       "processing_attempts": 0,
@@ -10988,7 +10995,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:35.956685+00:00",
+      "checked_at": "2026-12-05T18:01:09.083818+00:00",
       "source_sha256": "ee937bbf34d00f91ba7075c223c9875cf023e4fae83149709708d987f86c6d02",
       "source_text_sha256": "60d23bec65b85cff58e2248dad166f75fd74b1c8d41fff629454892b977928cc",
       "processing_attempts": 0,
@@ -11279,7 +11286,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:35.364990+00:00",
+      "checked_at": "2026-12-05T18:01:08.508345+00:00",
       "source_sha256": "b813ddc249fba43c9525545db055694e91543e159f7a0c5228eec22d2db20c46",
       "source_text_sha256": "df2d4f2bfcf258b878504ba20e5791e772d0c61c73bb42654a8c2b12cc98a3c5",
       "processing_attempts": 0,
@@ -11460,7 +11467,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:33.285641+00:00",
+      "checked_at": "2026-12-05T18:01:05.476390+00:00",
       "source_sha256": "13f0fbbdaf90596fdd6842ff88e5525fc06e90ea65b277beae45287caa238f1d",
       "source_text_sha256": "a27826071ed6a2c0dd92fbb225e551969cee4e383fead01c8e772c374e9a0c3b",
       "processing_attempts": 0,
@@ -11589,7 +11596,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:33.026296+00:00",
+      "checked_at": "2026-12-05T18:01:05.225261+00:00",
       "source_sha256": "f37b2f1bd6c3d9f5ef900fb5cbf914f96bdd390d098b926591dd7a43b13fe0e5",
       "source_text_sha256": "54d163203def4a52e984186eb8a829195d41faf9de419f7858cf5a417268a72e",
       "processing_attempts": 0,
@@ -11646,7 +11653,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:34.086179+00:00",
+      "checked_at": "2026-12-05T18:01:06.325667+00:00",
       "source_sha256": "547142662545881de8db6c7f18f09f860cd87770a35b43aca92f9aa6407e8741",
       "source_text_sha256": "a8da645122c3686f41df7085aab29f45b54a499030a962ca92e4e01324c59724",
       "processing_attempts": 0,
@@ -11703,7 +11710,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:32.769835+00:00",
+      "checked_at": "2026-12-05T18:01:04.964571+00:00",
       "source_sha256": "6e2a9e68d8eadd4788f5d6cb480ea8cc4afa796d42fb54a41c45bb4d64292a96",
       "source_text_sha256": "340f0355e248c7fcdaa2b1ade8a102932daabd83f907767ef69819a6cee61889",
       "processing_attempts": 0,
@@ -11784,7 +11791,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:32.512988+00:00",
+      "checked_at": "2026-12-05T18:01:04.705265+00:00",
       "source_sha256": "0250bb209e12eff99736f34971c39d6290f0060db6125da2f29f9b57a005943d",
       "source_text_sha256": "d065e93f119bd7c0f3263af579030a05ba07b265586e3c0ab13c9dc50b485e57",
       "processing_attempts": 0,
@@ -11841,7 +11848,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:32.258635+00:00",
+      "checked_at": "2026-12-05T18:01:04.448225+00:00",
       "source_sha256": "43e55516b26546c1cfd7815cb9dc2f191df492b6046eceaede9482fd5bda07c8",
       "source_text_sha256": "7bbc713d0edeb2173c086c6489ffd4c03f90fce08e25d542320f0d00771e90d3",
       "processing_attempts": 0,
@@ -11898,7 +11905,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:31.994845+00:00",
+      "checked_at": "2026-12-05T18:01:04.178633+00:00",
       "source_sha256": "06ee4b28e6c16a061b0c1236ad8cb1fd165228df3d631b15185dcd6ef6c8a25b",
       "source_text_sha256": "2c540593ca3fecb83160b2206d129306b1ba5599a312953b3bb0605a66b99e77",
       "processing_attempts": 0,
@@ -11979,7 +11986,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:31.239834+00:00",
+      "checked_at": "2026-12-05T18:01:03.386553+00:00",
       "source_sha256": "b7f760d07a31c181cb09e17957196a2f3f6cd98e38ab4438e1ecebf6af5a2e6d",
       "source_text_sha256": "d8a9bb020ccdc7cc7d2281b79d553eb37aeadae28e1c41209f9ab3c8f02807dd",
       "processing_attempts": 0,
@@ -12036,7 +12043,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:31.753524+00:00",
+      "checked_at": "2026-12-05T18:01:03.923961+00:00",
       "source_sha256": "0446cab3679c85497e3ad53c764589a34e310ae8f8ca52bc4c01690cd0cf669c",
       "source_text_sha256": "1ad5e8bd0ae2220f311e7af2dd93cd9002142713718f56b63fa9639f743943d4",
       "processing_attempts": 0,
@@ -12093,7 +12100,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:02:31.492068+00:00",
+      "checked_at": "2026-12-05T18:01:03.646882+00:00",
       "source_sha256": "6962e895fca550d38997ca95507d4709729823ac7783a2469fa95257a28cb00f",
       "source_text_sha256": "bae9cbf41722297a1f0906dc2f61685bff6195fac15f90d102636b13857824b3",
       "processing_attempts": 0,
@@ -12151,29 +12158,17 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:01:11.392517+00:00",
-      "processing_attempts": 3,
-      "error": "statutory reference is not a specific reference",
+      "checked_at": "2026-12-05T18:00:51.971367+00:00",
+      "processing_attempts": 4,
+      "error": "source HTTP status 429",
       "source_sha256": "6e94c35a01526bddb89d2846f6fd18d560ed267e35c74cc71f1677dbf409d4e0",
       "source_text_sha256": "b1b5d269156c013db1726a863a27e1ac0f00111fe4529249c8090167a1656bfb",
-      "assessment_coverage": {
-        "scope": "unassessed",
-        "selection_status": "not assessed",
-        "selector": "full-text",
-        "text_chars": 2374,
-        "ranges": [],
-        "passages_total": 1,
-        "passages_read": 0,
-        "passages_left": 1,
-        "selected_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-      },
       "failure_history": {
-        "reason": "model assessment unsuccessful",
-        "text_sha256": "b1b5d269156c013db1726a863a27e1ac0f00111fe4529249c8090167a1656bfb",
-        "failure_kind": "model assessment unsuccessful",
+        "reason": "source HTTP status 429",
+        "text_sha256": null,
+        "failure_kind": "HTTPError",
         "runs": [
-          29,
-          30
+          31
         ]
       }
     },
@@ -12197,9 +12192,9 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:01:50.956397+00:00",
+      "checked_at": "2026-12-05T18:01:03.260565+00:00",
       "processing_attempts": 0,
-      "source_sha256": "c25326826c35d893ac3a3686adeb22be175145df501bde5919165417b88d0c2e",
+      "source_sha256": "8391149781ea91b7a22e9e084a2be04ed1ed2fe78807fe1e83538d0416e8c113",
       "source_text_sha256": "dd50555651de87af548e61817574fcd63a495f019f2148cd83392c59b4416b68",
       "assessment_coverage": {
         "scope": "extracted text",
@@ -12254,7 +12249,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:01:50.456908+00:00",
+      "checked_at": "2026-12-05T18:01:02.743405+00:00",
       "source_sha256": "69d8a20a1561f7a7eba02a4f621ee68be90679753ea9c58897f6ccf09869a5d6",
       "source_text_sha256": "f2d4b5a60cb402dcbe79c7b2b6efbc2d9039364728b3b52059aef088dd747de2",
       "processing_attempts": 0,
@@ -12311,7 +12306,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:01:50.707574+00:00",
+      "checked_at": "2026-12-05T18:01:03.002047+00:00",
       "source_sha256": "92c4bb09fa478932dd561b2e1a0bed0dffa0f25a77fa2a60db09446732237d34",
       "source_text_sha256": "5bc43f8c083b2ce95481311822fce1663cd3043ea3daa4d0a9d7e83078e21e08",
       "processing_attempts": 0,
@@ -12368,7 +12363,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-04T18:00:24.646987+00:00",
+      "checked_at": "2026-12-05T18:01:02.355954+00:00",
       "source_sha256": "efc38864e5fd906fbc029a28196d85f8703e01ca5cf61116494ddb0189c45837",
       "source_text_sha256": "09e8ed8c99c14554043b039fd37b8095fa447873b8f3105901ce0cd33f500085",
       "processing_attempts": 0,
@@ -12421,13 +12416,142 @@
         "passages_left": 0,
         "selected_text_sha256": "bfb9a838dd53f918005a1914f2bbfd60c49497a56ce5bc749d3ebf4601a899ea"
       }
+    },
+    "61cd7dd4a61f6eec535ec2af2ccfc9560798139d2678281e470cba47617b0956": {
+      "status": "evaluated",
+      "attempts": 1,
+      "item": {
+        "title": "Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Systems",
+        "summary": "Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Systems",
+        "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change",
+        "publication_date": "2026-12-07"
+      },
+      "target": {
+        "id": "us_fed_reg_ai",
+        "name": "US Federal Register (AI Rules & Notices)",
+        "jurisdiction": "United States",
+        "type": "regulatory_gazette",
+        "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=artificial+intelligence&order=newest",
+        "format": "json_fedreg",
+        "priority_base": 1
+      },
+      "active": true,
+      "checked_at": "2026-12-05T18:00:09.090940+00:00",
+      "source_sha256": "7a43d6df5e4498d1c2f5d13b7901dff4b8aa3d6452d83707de9d439804961f32",
+      "source_text_sha256": "99d1d681a1d35250e79a04ce0d865a7a0c24bb2c33314ccea9085ef9faf545e4",
+      "processing_attempts": 0,
+      "assessment_coverage": {
+        "scope": "passages only",
+        "selection_status": "selected",
+        "selector": "ai-keywords-v2",
+        "text_chars": 149735,
+        "ranges": [
+          [
+            0,
+            602
+          ],
+          [
+            11199,
+            12433
+          ],
+          [
+            21316,
+            22035
+          ],
+          [
+            23479,
+            24801
+          ],
+          [
+            24801,
+            26257
+          ],
+          [
+            33951,
+            35388
+          ],
+          [
+            41333,
+            42549
+          ],
+          [
+            65512,
+            66962
+          ],
+          [
+            85549,
+            86832
+          ],
+          [
+            90408,
+            92456
+          ]
+        ],
+        "passages_total": 91,
+        "passages_read": 10,
+        "passages_left": 81,
+        "selected_text_sha256": "9b61e4ad3080b965937b9d9eaeaca61f9b8142b1240fdef94d0f67c7b7942149"
+      },
+      "evaluated_text_sha256": "99d1d681a1d35250e79a04ce0d865a7a0c24bb2c33314ccea9085ef9faf545e4",
+      "evaluated_coverage": {
+        "scope": "passages only",
+        "selection_status": "selected",
+        "selector": "ai-keywords-v2",
+        "text_chars": 149735,
+        "ranges": [
+          [
+            0,
+            602
+          ],
+          [
+            11199,
+            12433
+          ],
+          [
+            21316,
+            22035
+          ],
+          [
+            23479,
+            24801
+          ],
+          [
+            24801,
+            26257
+          ],
+          [
+            33951,
+            35388
+          ],
+          [
+            41333,
+            42549
+          ],
+          [
+            65512,
+            66962
+          ],
+          [
+            85549,
+            86832
+          ],
+          [
+            90408,
+            92456
+          ]
+        ],
+        "passages_total": 91,
+        "passages_read": 10,
+        "passages_left": 81,
+        "selected_text_sha256": "9b61e4ad3080b965937b9d9eaeaca61f9b8142b1240fdef94d0f67c7b7942149"
+      }
     }
   },
   "last_pass": {
-    "documents_checked": 50,
+    "documents_checked": 54,
     "documents_deferred": 0,
-    "model_attempts": 4,
-    "pending_evaluations": 4,
+    "model_attempts": 2,
+    "pending_evaluations": 3,
     "manual_review_required": 0,
     "not_evaluated_by_reason": {
       "no AI keyword match": 3,
@@ -12437,9 +12561,9 @@
       "source response exceeds byte limit": 1,
       "source HTTP status 429": 1
     },
-    "passages_read": 514,
-    "passages_left": 518,
-    "passages_only_documents": 63,
+    "passages_read": 525,
+    "passages_left": 598,
+    "passages_only_documents": 64,
     "documents_with_passages_left": 39,
     "coverage_not_recorded": 109,
     "unhealthy_sources": [
@@ -12455,5 +12579,5 @@
   },
   "pending_notifications": [],
   "last_run_status": "incomplete",
-  "pass_number": 30
+  "pass_number": 31
 }

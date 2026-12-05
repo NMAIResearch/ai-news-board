@@ -1,5 +1,85 @@
 [
   {
+    "id": "alert_aa18394705abe07f91575528",
+    "timestamp": "2026-12-05T18:00:50.811471+00:00",
+    "alert_schema_version": 2,
+    "source": "US Federal Register (AI Rules & Notices)",
+    "jurisdiction": "United States",
+    "title": "Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Systems",
+    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change",
+    "source_queue_priority": 1,
+    "substantive_priority": 2,
+    "is_operator_duty_shift": false,
+    "duty_type": "none",
+    "statutory_reference": null,
+    "summary": "The document is a proposed rule change by the Long-Term Stock Exchange (LTSE) to create a voluntary listing segment for AI companies. It outlines proposed disclosure and policy requirements but is not a current binding obligation.",
+    "denominator_disclosed": "no",
+    "actionable_trigger": "Monitor the SEC's review of SR-LTSE-2026-33 for potential adoption of the proposed Long TAIL Segment listing standards.",
+    "evaluation_method": "local-model",
+    "model": "qwen3.8:latest",
+    "reviewed": false,
+    "source_sha256": "7a43d6df5e4498d1c2f5d13b7901dff4b8aa3d6452d83707de9d439804961f32",
+    "source_text_sha256": "99d1d681a1d35250e79a04ce0d865a7a0c24bb2c33314ccea9085ef9faf545e4",
+    "assessment_version": 4,
+    "assessment_coverage": {
+      "scope": "passages only",
+      "selection_status": "selected",
+      "selector": "ai-keywords-v2",
+      "text_chars": 149735,
+      "ranges": [
+        [
+          0,
+          602
+        ],
+        [
+          11199,
+          12433
+        ],
+        [
+          21316,
+          22035
+        ],
+        [
+          23479,
+          24801
+        ],
+        [
+          24801,
+          26257
+        ],
+        [
+          33951,
+          35388
+        ],
+        [
+          41333,
+          42549
+        ],
+        [
+          65512,
+          66962
+        ],
+        [
+          85549,
+          86832
+        ],
+        [
+          90408,
+          92456
+        ]
+      ],
+      "passages_total": 91,
+      "passages_read": 10,
+      "passages_left": 81,
+      "selected_text_sha256": "9b61e4ad3080b965937b9d9eaeaca61f9b8142b1240fdef94d0f67c7b7942149"
+    },
+    "source_capture_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/07/2026-24702.html",
+    "document_status": "proposed",
+    "ai_relevance": "relevant",
+    "evidence_quote": "Proposed Rule 14.430(b)(1)(D) would require the Segment Company to maintain a current Segment Register identifying its Covered AI Systems and the activities covered by its Framework.",
+    "assessment_error": null
+  },
+  {
     "id": "alert_19e7f2cca961276ce4676265",
     "timestamp": "2026-12-04T18:01:24.497095+00:00",
     "alert_schema_version": 2,
