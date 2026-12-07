@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-06 18:21 UTC",
+ "generated": "2026-12-07 18:21 UTC",
  "window_days": 60,
  "counts": {
-  "total": 89,
-  "closed": 34,
-  "open_weights": 55
+  "total": 93,
+  "closed": 33,
+  "open_weights": 60
  },
  "releases": [
   {
@@ -77,6 +77,54 @@
    "evidence": "open-weights",
    "evidence_note": "weights on Hugging Face; downloadable and hashable",
    "hf_id": "microsoft/Sico-GUI-0.8B",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
+   "lab": "Cohere",
+   "model": "cohere-transcribe-2.0-nano-vllm",
+   "id": "CohereLabs/cohere-transcribe-2.0-nano-vllm",
+   "date": "2026-12-04",
+   "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano-vllm",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "CohereLabs/cohere-transcribe-2.0-nano-vllm",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
+   "lab": "Cohere",
+   "model": "cohere-transcribe-2.0-vllm",
+   "id": "CohereLabs/cohere-transcribe-2.0-vllm",
+   "date": "2026-12-04",
+   "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-vllm",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "CohereLabs/cohere-transcribe-2.0-vllm",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
+   "lab": "Cohere",
+   "model": "cohere-transcribe-2.0-nano",
+   "id": "CohereLabs/cohere-transcribe-2.0-nano",
+   "date": "2026-12-04",
+   "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "CohereLabs/cohere-transcribe-2.0-nano",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
+   "lab": "Cohere",
+   "model": "cohere-transcribe-2.0",
+   "id": "CohereLabs/cohere-transcribe-2.0",
+   "date": "2026-12-04",
+   "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "CohereLabs/cohere-transcribe-2.0",
    "source": "Hugging Face API; date is repo creation, not necessarily release"
   },
   {
@@ -560,6 +608,18 @@
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
   },
   {
+   "lab": "Inclusionai",
+   "model": "inclusionAI: Ling 3.2 Flash",
+   "id": "inclusionai/ling-3.2-flash",
+   "date": "2026-11-13",
+   "url": "https://openrouter.ai/inclusionai/ling-3.2-flash",
+   "context_length": 262144,
+   "evidence": "open-weights",
+   "evidence_note": "weights published at huggingface.co/inclusionAI/Ling-3.2-flash; downloadable and hashable",
+   "hf_id": "inclusionAI/Ling-3.2-flash",
+   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
+  },
+  {
    "lab": "Google",
    "model": "Google: Gemini 4 Hydrogen",
    "id": "google/gemini-4-hydrogen",
@@ -573,7 +633,7 @@
   },
   {
    "lab": "Baidu",
-   "model": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+   "model": "Baidu: ERNIE-5.5-Flash-Preview",
    "id": "baidu/ernie-5.5-flash-preview",
    "date": "2026-11-10",
    "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview",
@@ -1062,18 +1122,6 @@
    "evidence_note": "weights on Hugging Face; downloadable and hashable",
    "hf_id": "Qwen/Qwen-Image-2.1-Turbo",
    "source": "Hugging Face API; date is repo creation, not necessarily release"
-  },
-  {
-   "lab": "Anthropic",
-   "model": "Anthropic: Claude Haiku 5.5",
-   "id": "anthropic/claude-haiku-5.5",
-   "date": "2026-10-07",
-   "url": "https://openrouter.ai/anthropic/claude-haiku-5.5",
-   "context_length": 1000000,
-   "evidence": "closed",
-   "evidence_note": "served over an API only; no artefact to inspect",
-   "hf_id": "",
-   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
   }
  ],
  "av_window_days": 180,

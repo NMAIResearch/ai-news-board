@@ -1,5 +1,89 @@
 [
   {
+    "id": "alert_f6587d74ea56ad80b98f3751",
+    "timestamp": "2026-12-07T18:00:28.708325+00:00",
+    "alert_schema_version": 2,
+    "source": "US Federal Register (AI Rules & Notices)",
+    "jurisdiction": "United States",
+    "title": "Self-Regulatory Organizations; 24X National Exchange LLC; Notice of Filing of a Proposed Rule Change To Adopt Rules To Govern the Trading of Options on the Exchange",
+    "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23748/self-regulatory-organizations-24x-national-exchange-llc-notice-of-filing-of-a-proposed-rule-change",
+    "source_queue_priority": 1,
+    "substantive_priority": 5,
+    "is_operator_duty_shift": false,
+    "duty_type": "none",
+    "statutory_reference": null,
+    "summary": "This is a proposed rule change filed by 24X National Exchange LLC with the SEC to adopt rules governing the listing and trading of binary KPI (Key Performance Indicator) options on specific financial metrics of publicly listed companies. The document contains no binding obligations for AI operators. It is a securities market structure proposal focused on options trading, not AI regulation. While some KPIs reference AI-related revenue lines (e.g., Intel's DCAI segment, Microsoft Cloud), the document itself does not impose any AI governance, transparency, or operational duty.",
+    "denominator_disclosed": "n/a",
+    "actionable_trigger": "No action required for AI compliance purposes. This is a securities exchange rulemaking proposal unrelated to AI operator obligations.",
+    "evaluation_method": "local-model",
+    "model": "qwen4:35b-a3b-q4_K_M",
+    "reviewed": false,
+    "source_sha256": "75f8d42be252bce5e4b45253cfdcbe30c507bc0d6f8cd72f3ef17d87bb1d2ade",
+    "source_text_sha256": "3cc657b2ecd6d78575784f61edb29b7cba8b25624840e4df36b6378d5bb9caec",
+    "assessment_version": 4,
+    "assessment_coverage": {
+      "scope": "passages only",
+      "selection_status": "selected",
+      "selector": "ai-keywords-v2",
+      "text_chars": 202025,
+      "ranges": [
+        [
+          0,
+          602
+        ],
+        [
+          85569,
+          86699
+        ],
+        [
+          86760,
+          87970
+        ],
+        [
+          87970,
+          88753
+        ],
+        [
+          123944,
+          125191
+        ],
+        [
+          136630,
+          137835
+        ],
+        [
+          143925,
+          145216
+        ],
+        [
+          172085,
+          173315
+        ],
+        [
+          173929,
+          175308
+        ],
+        [
+          175845,
+          177191
+        ],
+        [
+          178248,
+          179364
+        ]
+      ],
+      "passages_total": 12,
+      "passages_read": 11,
+      "passages_left": 1,
+      "selected_text_sha256": "ef93883f299731a1b03514c5d3b585ff28d9325225318ad07cb40013c4c76c69"
+    },
+    "source_capture_url": "https://www.federalregister.gov/documents/full_text/html/2026/11/23/2026-23748.html",
+    "document_status": "proposed",
+    "ai_relevance": "not_relevant",
+    "evidence_quote": "The Exchange believes the proposed rule change will facilitate transactions in securities, remove impediments to and perfect the mechanism of a free and open market and a national market system, and, in general, protect investors and the public interest, because it will provide investors with a securities exchange-listed investment choice for these instruments, offering price transparency and the regulatory protections of a national securities exchange.",
+    "assessment_error": null
+  },
+  {
     "id": "alert_425355c9e1fba09d62b88aa7",
     "timestamp": "2026-12-06T18:01:01.661749+00:00",
     "alert_schema_version": 2,
@@ -1549,45 +1633,6 @@
     "ai_relevance": "not_relevant",
     "evidence_quote": "In this rule, the Department uses the terms “SI” and “Super Intelligence” instead of “AI” and “Artificial Intelligence,” as required by section 2 of Executive Order 14434 of September 29, 2026.",
     "assessment_error": null
-  },
-  {
-    "id": "alert_f6587d74ea56ad80b98f3751",
-    "timestamp": "2026-11-22T06:00:42.846479+00:00",
-    "alert_schema_version": 2,
-    "source": "US Federal Register (AI Rules & Notices)",
-    "jurisdiction": "United States",
-    "title": "Self-Regulatory Organizations; 24X National Exchange LLC; Notice of Filing of a Proposed Rule Change To Adopt Rules To Govern the Trading of Options on the Exchange",
-    "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23748/self-regulatory-organizations-24x-national-exchange-llc-notice-of-filing-of-a-proposed-rule-change",
-    "source_queue_priority": 1,
-    "substantive_priority": null,
-    "is_operator_duty_shift": false,
-    "duty_type": "none",
-    "statutory_reference": null,
-    "summary": "Unassessed capture from US Federal Register (AI Rules & Notices): Self-Regulatory Organizations; 24X National Exchange LLC; Notice of Filing of a Proposed Rule Change To Adopt Rules To Govern the Trading of Options on the Exchange",
-    "denominator_disclosed": "unassessed",
-    "actionable_trigger": "Review the captured primary document.",
-    "evaluation_method": "unassessed",
-    "model": "qwen3.8:latest",
-    "reviewed": false,
-    "source_sha256": "75f8d42be252bce5e4b45253cfdcbe30c507bc0d6f8cd72f3ef17d87bb1d2ade",
-    "source_text_sha256": "3cc657b2ecd6d78575784f61edb29b7cba8b25624840e4df36b6378d5bb9caec",
-    "assessment_version": 4,
-    "assessment_coverage": {
-      "scope": "unassessed",
-      "selection_status": "not assessed",
-      "selector": "ai-keywords-v2",
-      "text_chars": 202025,
-      "ranges": [],
-      "passages_total": 12,
-      "passages_read": 0,
-      "passages_left": 12,
-      "selected_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    "source_capture_url": "https://www.federalregister.gov/documents/full_text/html/2026/11/23/2026-23748.html",
-    "document_status": "unassessed",
-    "ai_relevance": "unassessed",
-    "evidence_quote": null,
-    "assessment_error": "supporting quote is absent from the selected source ranges"
   },
   {
     "id": "alert_eb871d15d2ecfd4e17b27b2c",
