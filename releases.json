@@ -1,18 +1,30 @@
 {
- "generated": "2026-12-07 18:21 UTC",
+ "generated": "2026-12-08 18:23 UTC",
  "window_days": 60,
  "counts": {
-  "total": 93,
-  "closed": 33,
-  "open_weights": 60
+  "total": 97,
+  "closed": 34,
+  "open_weights": 63
  },
  "releases": [
   {
-   "lab": "Stealth",
-   "model": "Tinsel Alpha",
-   "id": "stealth/tinsel-alpha",
-   "date": "2026-12-04",
-   "url": "https://openrouter.ai/stealth/tinsel-alpha",
+   "lab": "Google",
+   "model": "Google: Nano Banana 3",
+   "id": "google/gemini-nano-banana-3",
+   "date": "2026-12-08",
+   "url": "https://openrouter.ai/google/gemini-nano-banana-3",
+   "context_length": 131072,
+   "evidence": "closed",
+   "evidence_note": "served over an API only; no artefact to inspect",
+   "hf_id": "",
+   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
+  },
+  {
+   "lab": "Meta",
+   "model": "Meta: Muse Ember 1.1 (free)",
+   "id": "meta/muse-ember-1.1",
+   "date": "2026-12-08",
+   "url": "https://openrouter.ai/meta/muse-ember-1.1",
    "context_length": 1048576,
    "evidence": "closed",
    "evidence_note": "served over an API only; no artefact to inspect",
@@ -20,11 +32,35 @@
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
   },
   {
+   "lab": "Google",
+   "model": "magenta-realtime-3",
+   "id": "google/magenta-realtime-3",
+   "date": "2026-12-07",
+   "url": "https://huggingface.co/google/magenta-realtime-3",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "google/magenta-realtime-3",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
    "lab": "Alibaba (Qwen)",
    "model": "Qwen: Qwen4 35B A3B",
    "id": "qwen/qwen4-35b-a3b",
    "date": "2026-12-04",
    "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
+   "context_length": 1048576,
+   "evidence": "open-weights",
+   "evidence_note": "weights published at huggingface.co/Qwen/Qwen4-35B-A3B; downloadable and hashable",
+   "hf_id": "Qwen/Qwen4-35B-A3B",
+   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
+  },
+  {
+   "lab": "Alibaba (Qwen)",
+   "model": "Qwen: Qwen4 35B A3B (TEE)",
+   "id": "qwen/qwen4-35b-a3b:tee",
+   "date": "2026-12-04",
+   "url": "https://openrouter.ai/qwen/qwen4-35b-a3b:tee",
    "context_length": 1048576,
    "evidence": "open-weights",
    "evidence_note": "weights published at huggingface.co/Qwen/Qwen4-35B-A3B; downloadable and hashable",
@@ -229,6 +265,18 @@
    "id": "amazon/ergo-1.0",
    "date": "2026-12-01",
    "url": "https://openrouter.ai/amazon/ergo-1.0",
+   "context_length": 1048576,
+   "evidence": "open-weights",
+   "evidence_note": "weights published at huggingface.co/Amazon-FMR/Ergo; downloadable and hashable",
+   "hf_id": "Amazon-FMR/Ergo",
+   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
+  },
+  {
+   "lab": "Amazon",
+   "model": "Amazon Ergo (TEE)",
+   "id": "amazon/ergo-1.0:tee",
+   "date": "2026-12-01",
+   "url": "https://openrouter.ai/amazon/ergo-1.0:tee",
    "context_length": 1048576,
    "evidence": "open-weights",
    "evidence_note": "weights published at huggingface.co/Amazon-FMR/Ergo; downloadable and hashable",
@@ -482,6 +530,18 @@
    "date": "2026-11-21",
    "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
    "context_length": 1048576,
+   "evidence": "open-weights",
+   "evidence_note": "weights published at huggingface.co/thinkingmachines/Inkling-2-Mini; downloadable and hashable",
+   "hf_id": "thinkingmachines/Inkling-2-Mini",
+   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
+  },
+  {
+   "lab": "Thinking Machines",
+   "model": "Thinking Machines: Inkling 2 Mini (TEE)",
+   "id": "thinkingmachines/inkling-2-mini:tee",
+   "date": "2026-11-21",
+   "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini:tee",
+   "context_length": 262144,
    "evidence": "open-weights",
    "evidence_note": "weights published at huggingface.co/thinkingmachines/Inkling-2-Mini; downloadable and hashable",
    "hf_id": "thinkingmachines/Inkling-2-Mini",
@@ -1110,18 +1170,6 @@
    "evidence_note": "served over an API only; no artefact to inspect",
    "hf_id": "",
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
-  },
-  {
-   "lab": "Alibaba (Qwen)",
-   "model": "Qwen-Image-2.1-Turbo",
-   "id": "Qwen/Qwen-Image-2.1-Turbo",
-   "date": "2026-10-09",
-   "url": "https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "Qwen/Qwen-Image-2.1-Turbo",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
   }
  ],
  "av_window_days": 180,
