@@ -1,7 +1,7 @@
 [
   {
     "id": "alert_19e7f2cca961276ce4676265",
-    "timestamp": "2026-12-08T18:01:53.104700+00:00",
+    "timestamp": "2026-12-09T18:00:58.250833+00:00",
     "alert_schema_version": 2,
     "source": "EU AI Office & Digital Strategy",
     "jurisdiction": "European Union",
@@ -18,7 +18,7 @@
     "evaluation_method": "unassessed",
     "model": "qwen4:35b-a3b-q4_K_M",
     "reviewed": false,
-    "source_sha256": "9055f41e10b183a9be09b4eefbad71b4f26b3d3efba8beb4df9e768c2f4a087c",
+    "source_sha256": "e7735e27d9658b04e47b1f6b3fa6e261468703ac2a383db054b8e3aa377b55db",
     "source_text_sha256": "b1b5d269156c013db1726a863a27e1ac0f00111fe4529249c8090167a1656bfb",
     "assessment_version": 4,
     "assessment_coverage": {
@@ -37,6 +37,260 @@
     "ai_relevance": "unassessed",
     "evidence_quote": null,
     "assessment_error": "supporting quote is absent from the selected source ranges"
+  },
+  {
+    "id": "alert_c51eedbab66ba8c5f5d28406",
+    "timestamp": "2026-12-09T18:00:51.398837+00:00",
+    "alert_schema_version": 2,
+    "source": "NIST AI Safety Institute & Risk Framework",
+    "jurisdiction": "United States",
+    "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
+    "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+    "source_queue_priority": 2,
+    "substantive_priority": null,
+    "is_operator_duty_shift": false,
+    "duty_type": "none",
+    "statutory_reference": null,
+    "summary": "Unassessed capture from NIST AI Safety Institute & Risk Framework: NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
+    "denominator_disclosed": "unassessed",
+    "actionable_trigger": "Review the captured primary document.",
+    "evaluation_method": "unassessed",
+    "model": "qwen4:35b-a3b-q4_K_M",
+    "reviewed": false,
+    "source_sha256": "1a369fb23ffd24f21b4b4ec3526a966b7bedd3ae332e7b8413413d97064f49ce",
+    "source_text_sha256": "65a4c998b22a184fc97a7633d13e9594781e34ec01a3b211b674fa06135c7571",
+    "assessment_version": 4,
+    "assessment_coverage": {
+      "scope": "unassessed",
+      "selection_status": "not assessed",
+      "selector": "full-text",
+      "text_chars": 4445,
+      "ranges": [],
+      "passages_total": 1,
+      "passages_read": 0,
+      "passages_left": 1,
+      "selected_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "source_capture_url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+    "document_status": "unassessed",
+    "ai_relevance": "unassessed",
+    "evidence_quote": null,
+    "assessment_error": "supporting quote is absent from the selected source ranges"
+  },
+  {
+    "id": "alert_b7516e66450ab59ec395c629",
+    "timestamp": "2026-12-09T18:00:44.622918+00:00",
+    "alert_schema_version": 2,
+    "source": "US Federal Register (AI Rules & Notices)",
+    "jurisdiction": "United States",
+    "title": "Prediction Markets; Public Interest Determinations",
+    "url": "https://www.federalregister.gov/documents/2026/12/09/2026-25000/prediction-markets-public-interest-determinations",
+    "source_queue_priority": 1,
+    "substantive_priority": 5,
+    "is_operator_duty_shift": false,
+    "duty_type": "none",
+    "statutory_reference": null,
+    "summary": "This document is a CFTC final rulemaking on prediction markets and public interest determinations for event contracts under 17 CFR Part 40. It addresses the regulatory treatment of event contracts (including those involving gaming, contests, political elections, and various underlying events) and discusses oversight capacity, surveillance infrastructure, and commenters' positions. While AI and machine learning are referenced in the context of surveillance capabilities and algorithmic judging, no binding obligation is imposed on AI system operators. The document is primarily concerned with financial derivatives regulation and does not create duties relevant to AI governance frameworks such as the EU AI Act.",
+    "denominator_disclosed": "n/a",
+    "actionable_trigger": "No action required for AI operator compliance. Document concerns CFTC prediction market regulation, not AI system obligations.",
+    "evaluation_method": "local-model",
+    "model": "qwen4:35b-a3b-q4_K_M",
+    "reviewed": false,
+    "source_sha256": "39665eab28cc6f0ced4b0d784db06c42dcdccd440b4909a23dc3f246ff8b6403",
+    "source_text_sha256": "a9c6a76b5b4b58ec70b95e736a4dbec000ae950ca440daa13c7a242acdfbf5d2",
+    "assessment_version": 4,
+    "assessment_coverage": {
+      "scope": "passages only",
+      "selection_status": "selected",
+      "selector": "ai-keywords-v2",
+      "text_chars": 1039512,
+      "ranges": [
+        [
+          0,
+          633
+        ],
+        [
+          12324,
+          13970
+        ],
+        [
+          518318,
+          519642
+        ],
+        [
+          732902,
+          734185
+        ],
+        [
+          873829,
+          875131
+        ],
+        [
+          878882,
+          880221
+        ],
+        [
+          888063,
+          889368
+        ],
+        [
+          923253,
+          924627
+        ],
+        [
+          966408,
+          967450
+        ],
+        [
+          1008654,
+          1009717
+        ]
+      ],
+      "passages_total": 26,
+      "passages_read": 10,
+      "passages_left": 16,
+      "selected_text_sha256": "5c5291e4edb9759a4d9e1a4550111ec059676a846d0da2a3746581d94266e446"
+    },
+    "source_capture_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/09/2026-25000.html",
+    "document_status": "binding",
+    "ai_relevance": "not_relevant",
+    "evidence_quote": "SI-driven surveillance systems are capable of processing the high volumes and fast pace of event contract trading at a scale that would be difficult to match with traditional manual review, enabling both prediction markets and the Commission to detect potential manipulation, spoofing, and other abusive trading patterns more efficiently and at lower marginal cost per contract monitored.",
+    "assessment_error": null
+  },
+  {
+    "id": "alert_64ce720d150f3459800a26d2",
+    "timestamp": "2026-12-09T18:00:35.191663+00:00",
+    "alert_schema_version": 2,
+    "source": "US Federal Register (AI Rules & Notices)",
+    "jurisdiction": "United States",
+    "title": "Uniform Financial Institutions Rating System",
+    "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24969/uniform-financial-institutions-rating-system",
+    "source_queue_priority": 1,
+    "substantive_priority": null,
+    "is_operator_duty_shift": false,
+    "duty_type": "none",
+    "statutory_reference": null,
+    "summary": "Unassessed capture from US Federal Register (AI Rules & Notices): Uniform Financial Institutions Rating System",
+    "denominator_disclosed": "unassessed",
+    "actionable_trigger": "Review the captured primary document.",
+    "evaluation_method": "unassessed",
+    "model": "qwen4:35b-a3b-q4_K_M",
+    "reviewed": false,
+    "source_sha256": "16f4b5cdcf082b3898cdcfdf6e31ca8ebae679ea12aac80785ea9cb20152ba35",
+    "source_text_sha256": "824bf82e3ff1b20dd9a93f4639fb9bab9211ac7a1d018f938dfb2e10534f4d1c",
+    "assessment_version": 4,
+    "assessment_coverage": {
+      "scope": "unassessed",
+      "selection_status": "not assessed",
+      "selector": "ai-keywords-v2",
+      "text_chars": 110968,
+      "ranges": [],
+      "passages_total": 11,
+      "passages_read": 0,
+      "passages_left": 11,
+      "selected_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "source_capture_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/09/2026-24969.html",
+    "document_status": "unassessed",
+    "ai_relevance": "unassessed",
+    "evidence_quote": null,
+    "assessment_error": "supporting quote is absent from the selected source ranges"
+  },
+  {
+    "id": "alert_a394cead8211678ca1ccb3ac",
+    "timestamp": "2026-12-09T18:00:27.546657+00:00",
+    "alert_schema_version": 2,
+    "source": "US Federal Register (AI Rules & Notices)",
+    "jurisdiction": "United States",
+    "title": "Phasedown of Hydrofluorocarbons: Excluding Road and Intermodal Container Transport Refrigeration Units From the Hydrofluorocarbon Leak Repair Requirements",
+    "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24939/phasedown-of-hydrofluorocarbons-excluding-road-and-intermodal-container-transport-refrigeration",
+    "source_queue_priority": 1,
+    "substantive_priority": 5,
+    "is_operator_duty_shift": false,
+    "duty_type": "none",
+    "statutory_reference": null,
+    "summary": "This EPA rulemaking concerns the phasedown of hydrofluorocarbons (HFCs) and excludes road and intermodal container transport refrigeration units from leak repair requirements. It is entirely unrelated to AI regulation or operator duties. The only AI-adjacent content is a commenter's request for disclosure of AI tool use in rule development, to which EPA responded that no 'Super Intelligence' tools were used, citing Executive Order 14434. This EO reference is noted but does not impose any AI operator obligation within this document.",
+    "denominator_disclosed": "n/a",
+    "actionable_trigger": "No action required. The document falls outside AI regulatory scope. The citation to Executive Order 14434 (61 FR 63129, October 2, 2026) regarding terminology ('Super Intelligence' replacing 'Artificial Intelligence') may warrant separate monitoring if that EO contains substantive AI provisions.",
+    "evaluation_method": "local-model",
+    "model": "qwen4:35b-a3b-q4_K_M",
+    "reviewed": false,
+    "source_sha256": "82f43d5ad10599900c5f358544045baa6e66bdf87e3a9c7eb89c2d423335ce2d",
+    "source_text_sha256": "c7a009fc7718a8541413d20211f789282595a3940a56a4dac7c877ecab0e03a4",
+    "assessment_version": 4,
+    "assessment_coverage": {
+      "scope": "passages only",
+      "selection_status": "selected",
+      "selector": "ai-keywords-v2",
+      "text_chars": 73780,
+      "ranges": [
+        [
+          0,
+          648
+        ],
+        [
+          61770,
+          62873
+        ],
+        [
+          73043,
+          73780
+        ]
+      ],
+      "passages_total": 3,
+      "passages_read": 3,
+      "passages_left": 0,
+      "selected_text_sha256": "62ddcef17ac2d07a88c8ecfa7ea5a8582e08241cafc412529e130361d4491782"
+    },
+    "source_capture_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/09/2026-24939.html",
+    "document_status": "binding",
+    "ai_relevance": "not_relevant",
+    "evidence_quote": "No Super Intelligence [ 34 ] tools were used in the development of the 2026 proposal.",
+    "assessment_error": null
+  },
+  {
+    "id": "alert_f86440233496dd28e33b91e1",
+    "timestamp": "2026-12-09T18:00:21.025262+00:00",
+    "alert_schema_version": 2,
+    "source": "UK Competition and Markets Authority (AI Mergers & Foundation Models)",
+    "jurisdiction": "United Kingdom",
+    "title": "CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp",
+    "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+    "source_queue_priority": 2,
+    "substantive_priority": 2,
+    "is_operator_duty_shift": false,
+    "duty_type": "merger_control",
+    "statutory_reference": "The relevant legislation is the Competition Act 1998. The Chapter II prohibition prohibits conduct by one or more undertakings that amounts to an abuse of a dominant position in a market and may affect trade within the United Kingdom.",
+    "summary": "The CMA has launched a competition law investigation into whether Meta abused its dominant position by restricting rival AI agents from accessing WhatsApp while promoting its own agent, Muse. The CMA is minded to impose interim measures but no binding obligation has yet been confirmed. This is an enforcement action, not a new regulatory duty on AI operators.",
+    "denominator_disclosed": "n/a",
+    "actionable_trigger": "Monitor CMA case page for final decision on interim measures; if imposed, Meta would be required to restore prior access terms for third-party AI agents on WhatsApp.",
+    "evaluation_method": "local-model",
+    "model": "qwen4:35b-a3b-q4_K_M",
+    "reviewed": false,
+    "source_sha256": "e92cecfb881d78fafd83a30a53cfe01fc2f6e8d7134ced97891d9b6fa77c720d",
+    "source_text_sha256": "795fbd20aa4bd7526a4f01ca94b06ee3e6a8966b59cd6670c1dc46ffb5d69f80",
+    "assessment_version": 4,
+    "assessment_coverage": {
+      "scope": "extracted text",
+      "selection_status": "selected",
+      "selector": "full-text",
+      "text_chars": 6133,
+      "ranges": [
+        [
+          0,
+          6133
+        ]
+      ],
+      "passages_total": 1,
+      "passages_read": 1,
+      "passages_left": 0,
+      "selected_text_sha256": "795fbd20aa4bd7526a4f01ca94b06ee3e6a8966b59cd6670c1dc46ffb5d69f80"
+    },
+    "source_capture_url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+    "document_status": "proposed",
+    "ai_relevance": "relevant",
+    "evidence_quote": "The CMA is concerned that Meta is abusing its dominant position by preventing third-party AI agents from engaging with their users through WhatsApp (including withdrawing previously available access for some agents), thereby hampering the roll-out of those agents, while at the same time making its own AI agent, Muse, readily accessible and prominently placed on WhatsApp.",
+    "assessment_error": null
   },
   {
     "id": "alert_a8d237697b94a72f8eca2634",

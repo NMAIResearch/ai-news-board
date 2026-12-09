@@ -73,73 +73,74 @@
     "54b1b80026c38a18cbc27a2657d9270dca2fb517e6a904f2bf2aee3960aebc45": "2026-09-13T05:01:31.276246+00:00",
     "3f5b18c5361a116e8cda95268bda629c953202b3169b944325053a2129c242c3": "2026-09-13T05:01:31.276250+00:00"
   },
-  "last_run": "2026-12-08T18:02:11.592726+00:00",
+  "last_run": "2026-12-09T18:01:17.393328+00:00",
   "source_states": {
     "us_fed_reg_ai": {
-      "checked_at": "2026-12-08T18:00:05.535855+00:00",
+      "checked_at": "2026-12-09T18:00:03.375900+00:00",
       "status": "ok",
       "name": "US Federal Register (AI Rules & Notices)",
       "entries": 40,
-      "queued": 21,
+      "queued": 24,
       "window_days": 30,
-      "last_success": "2026-12-08T18:00:05.535855+00:00"
+      "last_success": "2026-12-09T18:00:03.375900+00:00"
     },
     "us_fed_reg_eo": {
-      "checked_at": "2026-12-08T18:00:06.630859+00:00",
-      "status": "ok",
+      "checked_at": "2026-12-09T18:00:04.423500+00:00",
+      "status": "failed",
       "name": "US Federal Register (Executive Orders)",
-      "entries": 20,
-      "queued": 14,
+      "entries": 0,
+      "queued": 0,
       "window_days": 30,
-      "last_success": "2026-12-08T18:00:06.630859+00:00"
+      "last_success": "2026-12-08T18:00:06.630859+00:00",
+      "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable"
     },
     "eu_ai_office": {
-      "checked_at": "2026-12-08T18:00:06.890368+00:00",
+      "checked_at": "2026-12-09T18:00:05.083205+00:00",
       "status": "ok",
       "name": "EU AI Office & Digital Strategy",
       "entries": 10,
       "queued": 6,
       "window_days": null,
-      "last_success": "2026-12-08T18:00:06.890368+00:00"
+      "last_success": "2026-12-09T18:00:05.083205+00:00"
     },
     "uk_cma_news": {
-      "checked_at": "2026-12-08T18:00:06.971872+00:00",
+      "checked_at": "2026-12-09T18:00:05.158551+00:00",
       "status": "ok",
       "name": "UK Competition and Markets Authority (AI Mergers & Foundation Models)",
       "entries": 20,
-      "queued": 0,
+      "queued": 1,
       "window_days": null,
-      "last_success": "2026-12-08T18:00:06.971872+00:00"
+      "last_success": "2026-12-09T18:00:05.158551+00:00"
     },
     "uk_ofgem_queue": {
-      "checked_at": "2026-12-08T18:00:07.018932+00:00",
+      "checked_at": "2026-12-09T18:00:05.200669+00:00",
       "status": "ok",
       "name": "UK Ofgem (Grid Queue & Regulatory Reform)",
       "entries": 20,
       "queued": 1,
       "window_days": null,
-      "last_success": "2026-12-08T18:00:07.018932+00:00"
+      "last_success": "2026-12-09T18:00:05.200669+00:00"
     },
     "nist_ai_notices": {
-      "checked_at": "2026-12-08T18:00:07.159530+00:00",
+      "checked_at": "2026-12-09T18:00:05.239805+00:00",
       "status": "ok",
       "name": "NIST AI Safety Institute & Risk Framework",
       "entries": 40,
       "queued": 5,
       "window_days": null,
-      "last_success": "2026-12-08T18:00:07.159530+00:00"
+      "last_success": "2026-12-09T18:00:05.239805+00:00"
     },
     "sec_press_releases": {
-      "checked_at": "2026-12-08T18:00:07.471664+00:00",
+      "checked_at": "2026-12-09T18:00:05.536710+00:00",
       "status": "ok",
       "name": "US SEC (Enforcement & Regulatory Actions)",
       "entries": 25,
       "queued": 0,
       "window_days": null,
-      "last_success": "2026-12-08T18:00:07.471664+00:00"
+      "last_success": "2026-12-09T18:00:05.536710+00:00"
     },
     "ftc_press_releases": {
-      "checked_at": "2026-12-08T18:00:07.614739+00:00",
+      "checked_at": "2026-12-09T18:00:05.634885+00:00",
       "status": "limited",
       "name": "US FTC (Consumer Protection & AI Claims)",
       "entries": 0,
@@ -2994,8 +2995,8 @@
         "priority_base": 2
       },
       "active": true,
-      "checked_at": "2026-12-08T18:02:08.201205+00:00",
-      "source_sha256": "d4ec3d44fed4d6961207e2cf8b2e14f2050c5d53a7a98ab73facd6e8b0c3ca61",
+      "checked_at": "2026-12-09T18:01:11.926133+00:00",
+      "source_sha256": "00b13b470d297e28c4ac5e7f4fb3e8c69576f23d214c6ff0b73908042689c365",
       "source_text_sha256": "94da250a739775f3e5f4412cf9a1e7ce1c89f71e250d14ce746601f87924b7a4",
       "evaluated_text_sha256": "94da250a739775f3e5f4412cf9a1e7ce1c89f71e250d14ce746601f87924b7a4",
       "processing_attempts": 0,
@@ -3052,8 +3053,8 @@
         "priority_base": 2
       },
       "active": true,
-      "checked_at": "2026-12-08T18:02:03.513485+00:00",
-      "source_sha256": "8adbceada1fa28c405f9591323b5425e54d12c72f1ec8a50af7f5d39e208ef8e",
+      "checked_at": "2026-12-09T18:01:07.140369+00:00",
+      "source_sha256": "2abf6b58ac6bd6157652a9f088daaa4cc3101e488c93ea8f093fdbd365aa8aeb",
       "source_text_sha256": "cba1385083a62a2bd2e2665d3f466965e69ae8d55a9ab0d6686ef8db24e8f3b8",
       "evaluated_text_sha256": "cba1385083a62a2bd2e2665d3f466965e69ae8d55a9ab0d6686ef8db24e8f3b8",
       "processing_attempts": 0,
@@ -3110,8 +3111,8 @@
         "priority_base": 2
       },
       "active": true,
-      "checked_at": "2026-12-08T18:02:02.048275+00:00",
-      "source_sha256": "8e7374f07e333f6203a6cb1c6f601dddc06f1a68a7c7702fe3c7e84b672ac7f3",
+      "checked_at": "2026-12-09T18:01:05.249158+00:00",
+      "source_sha256": "4c278d8ab8a1d5fbefe7706e7527dcd48349aa8532144dea5ef4f49789dd85bf",
       "source_text_sha256": "9f5209bb5022a7ade0ee335d941b2f1bdbbd332099198cec85b94c4b0fb0dc06",
       "evaluated_text_sha256": "9f5209bb5022a7ade0ee335d941b2f1bdbbd332099198cec85b94c4b0fb0dc06",
       "processing_attempts": 0,
@@ -3168,8 +3169,8 @@
         "priority_base": 2
       },
       "active": true,
-      "checked_at": "2026-12-08T18:02:09.703032+00:00",
-      "source_sha256": "4e7380d6b188648036e56895d0ccbce5c5a9483e0668046758a9a0137a730d2b",
+      "checked_at": "2026-12-09T18:01:13.359879+00:00",
+      "source_sha256": "61796e20baff547f1d9b831b09bd8a40914de515a8639edd6c85739b00968f5b",
       "source_text_sha256": "8fd3bac4cecab122bcb316b08d8de0338c9d501efdbe55c47282462dda6976ab",
       "evaluated_text_sha256": "8fd3bac4cecab122bcb316b08d8de0338c9d501efdbe55c47282462dda6976ab",
       "processing_attempts": 0
@@ -3194,8 +3195,8 @@
         "priority_base": 2
       },
       "active": true,
-      "checked_at": "2026-12-08T18:02:10.133101+00:00",
-      "source_sha256": "c2c274ef783e7a226133ff3707cbb8a37909caa6628eb5d5045be3409fa4590e",
+      "checked_at": "2026-12-09T18:01:15.296212+00:00",
+      "source_sha256": "113a17d651c3deccdb181909acc2584e6b64d7f4bbd8a08e238463abf404aa0d",
       "source_text_sha256": "ebdcfae71eb2eb5aa3ff4fe22424cf1975b352501abde31af58d71aa7ebca37c",
       "evaluated_text_sha256": "ebdcfae71eb2eb5aa3ff4fe22424cf1975b352501abde31af58d71aa7ebca37c",
       "processing_attempts": 0
@@ -3219,7 +3220,7 @@
         "filter_ai": true,
         "priority_base": 2
       },
-      "active": true,
+      "active": false,
       "checked_at": "2026-12-08T18:02:11.205501+00:00",
       "source_sha256": "302b283537e537287cf76b27e85703fd12efecce71fb1a22658540665627a616",
       "source_text_sha256": "259e64ccfbd3d3bc4059cc2d52db2379dcf1abd2ddb090b6713851dd3fc3ee1e",
@@ -9830,8 +9831,8 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:01:45.497590+00:00",
-      "source_sha256": "6477c2523ac73a6f360b19b038f977fa3d67d3ba98bcee25b9bf7ce13b7cbfa2",
+      "checked_at": "2026-12-09T18:00:58.806587+00:00",
+      "source_sha256": "ab1df451ae44c820bf772715ca6ba4df125d83745a653df2636b16140cf9177a",
       "source_text_sha256": "9d50bdd4f2a0cebd9caa5080dd36cf4d70fe4190e19de0dba82a71507c2417ef",
       "processing_attempts": 0,
       "evaluated_text_sha256": "9d50bdd4f2a0cebd9caa5080dd36cf4d70fe4190e19de0dba82a71507c2417ef",
@@ -9887,7 +9888,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:02:09.443209+00:00",
+      "checked_at": "2026-12-09T18:01:13.101022+00:00",
       "source_sha256": "0aa776ca0201b7aace9e7bf3b0c33907c6cb573b9f70ca43ae7d766429e64fe4",
       "source_text_sha256": "c6ccf83ff3f5fe3d68c3ae0f666033375378084ec2471fae55a8ff9c30b4ae55",
       "processing_attempts": 0,
@@ -10033,7 +10034,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:02:07.934684+00:00",
+      "checked_at": "2026-12-09T18:01:11.662946+00:00",
       "source_sha256": "fd2e3052ce2bf2e7f8db1ffd2439fe8f7f02a44d4496da88a36d39c34f496d97",
       "source_text_sha256": "89bace38d611e09a5db545b64ad755b4be69db6c717de632a8bf3824ff2e9fc8",
       "processing_attempts": 0,
@@ -10090,7 +10091,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:02:09.105431+00:00",
+      "checked_at": "2026-12-09T18:01:12.836171+00:00",
       "source_sha256": "6f2bc598bb820aa68bb492f6966ee17203fedeefc98717797e8850c3de3437fb",
       "source_text_sha256": "4548609d4712d25381d8d0ee92a0865a0f1fdf9d499e36080b7e948f398d8b17",
       "processing_attempts": 0,
@@ -10147,7 +10148,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:02:08.851729+00:00",
+      "checked_at": "2026-12-09T18:01:12.585087+00:00",
       "source_sha256": "0ea7556b005173cd608c3a21b5cd7070f8e2b127518bfb809b69f82d008f8a27",
       "source_text_sha256": "8c337cbdb91fdbc3dfb47e1f803a2aa17fcdca9498cc43f6a6e43c5bfb8f0990",
       "processing_attempts": 0,
@@ -10204,7 +10205,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:02:08.590947+00:00",
+      "checked_at": "2026-12-09T18:01:12.328890+00:00",
       "source_sha256": "3f3b29a4c1c7a52be965d99944eeceb26c704a85c98c047bc3e9d0e95c3efb08",
       "source_text_sha256": "48b6a04f6146611c452c18ce5567da9bb8986c1914549f61c22c81f59a7aa9d9",
       "processing_attempts": 0,
@@ -10261,7 +10262,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:02:08.330618+00:00",
+      "checked_at": "2026-12-09T18:01:12.077525+00:00",
       "source_sha256": "a9d747d5225b7e9ec02e369dc693ab008e22f42ef675e8b367587d6a98b8028b",
       "source_text_sha256": "c44c74c241193181d2473e7211af9e4ee62b40e33b3a4780e8610600ba0a8a51",
       "processing_attempts": 0,
@@ -10371,8 +10372,8 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:01:56.382889+00:00",
-      "source_sha256": "8c7f818f2f9c79ffd959edc50c8123025a40d65d11b28d695e641f4f6a7c44d5",
+      "checked_at": "2026-12-09T18:00:59.684013+00:00",
+      "source_sha256": "dbf55a0139d85e8a5b280d3cddfa25b0c745cf619cc6d967c45416f4cd944ca8",
       "source_text_sha256": "8afc1ea47cc65cca27d87dea3f133b34da0035f11dcb711ba1be29ff9ba650e1",
       "processing_attempts": 0,
       "evaluated_text_sha256": "8afc1ea47cc65cca27d87dea3f133b34da0035f11dcb711ba1be29ff9ba650e1",
@@ -10428,7 +10429,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:02:07.663808+00:00",
+      "checked_at": "2026-12-09T18:01:11.403138+00:00",
       "source_sha256": "78a79420ea01c9f86a79b6d654108dc41e407822e4570d131c6b2899c5c50ab5",
       "source_text_sha256": "6cbb3b9a7a462d640276625d6c57f1a93d37640bce06c02b3b19bfeee64953f4",
       "processing_attempts": 0,
@@ -10485,7 +10486,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:02:06.362211+00:00",
+      "checked_at": "2026-12-09T18:01:10.677207+00:00",
       "source_sha256": "63b97b942b8d38fbdecfbf77dfef479f22ce8aedc76e63779fb036d742d4c22c",
       "source_text_sha256": "e8f085000717bfdf86bd965d9819e3f0e7d9b635d59c51b109ba2541c12bba40",
       "processing_attempts": 0,
@@ -10622,7 +10623,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:02:07.057523+00:00",
+      "checked_at": "2026-12-09T18:01:11.036798+00:00",
       "source_sha256": "7e4bc955a2b7741de1cf4aa6881840e1032b49f2294e33f92174a908dc68b42e",
       "source_text_sha256": "a8b82190b56ab34b27e4373dc9c0b5b5bd31d1559bc04979b4f5a94381178a02",
       "processing_attempts": 0,
@@ -10759,7 +10760,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:02:05.096066+00:00",
+      "checked_at": "2026-12-09T18:01:09.679445+00:00",
       "source_sha256": "1c173b6ff60e1b403293d4a0c13c50d646a36ff0705fc7a92fbf018608725b18",
       "source_text_sha256": "2b6d14a57556f1fcd6147ac99784064d10b8ee2e1938b7cbd9255df32ad29674",
       "processing_attempts": 0,
@@ -10896,7 +10897,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:02:06.101403+00:00",
+      "checked_at": "2026-12-09T18:01:10.413523+00:00",
       "source_sha256": "6c376cda7d1df037ae0afd8fb51c8ef045e788568a6258cc80c9bec4a576d6b1",
       "source_text_sha256": "391c34ea3dd67bd745dc23e0be5a95097a0a3facf67b38eafb2134b9ae83457e",
       "processing_attempts": 0,
@@ -11009,7 +11010,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:02:04.653292+00:00",
+      "checked_at": "2026-12-09T18:01:09.220402+00:00",
       "source_sha256": "ee937bbf34d00f91ba7075c223c9875cf023e4fae83149709708d987f86c6d02",
       "source_text_sha256": "60d23bec65b85cff58e2248dad166f75fd74b1c8d41fff629454892b977928cc",
       "processing_attempts": 0,
@@ -11138,7 +11139,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:01:56.439502+00:00",
+      "checked_at": "2026-12-09T18:01:00.119621+00:00",
       "source_sha256": "d93d5889643ce10f0e38785ac51565391357a5a2942b1f4b214ef2173fa78b35",
       "source_text_sha256": "8e0514cb4f44dd0073ca8b1b00fc33774cd5e7d72f1671c6ece66e5d5aabb57f",
       "processing_attempts": 0,
@@ -11267,7 +11268,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:01:56.859391+00:00",
+      "checked_at": "2026-12-09T18:01:00.547356+00:00",
       "source_sha256": "f6565db834e9d8b960175ad8ec44fec9d2d8972f98cc9c8810dd4d5b210b17ba",
       "source_text_sha256": "88dd0b822e65ffafa9282b0ac598842cd8b46b776f8ebe5b1104dfd2a55ff3d2",
       "processing_attempts": 0,
@@ -11462,7 +11463,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:02:04.027662+00:00",
+      "checked_at": "2026-12-09T18:01:08.640329+00:00",
       "source_sha256": "b813ddc249fba43c9525545db055694e91543e159f7a0c5228eec22d2db20c46",
       "source_text_sha256": "df2d4f2bfcf258b878504ba20e5791e772d0c61c73bb42654a8c2b12cc98a3c5",
       "processing_attempts": 0,
@@ -11591,7 +11592,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:01:55.932903+00:00",
+      "checked_at": "2026-12-09T18:00:59.238754+00:00",
       "source_sha256": "75f8d42be252bce5e4b45253cfdcbe30c507bc0d6f8cd72f3ef17d87bb1d2ade",
       "source_text_sha256": "3cc657b2ecd6d78575784f61edb29b7cba8b25624840e4df36b6378d5bb9caec",
       "processing_attempts": 0,
@@ -11728,7 +11729,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:02:00.947696+00:00",
+      "checked_at": "2026-12-09T18:01:04.235233+00:00",
       "source_sha256": "13f0fbbdaf90596fdd6842ff88e5525fc06e90ea65b277beae45287caa238f1d",
       "source_text_sha256": "a27826071ed6a2c0dd92fbb225e551969cee4e383fead01c8e772c374e9a0c3b",
       "processing_attempts": 0,
@@ -11857,7 +11858,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:02:00.694853+00:00",
+      "checked_at": "2026-12-09T18:01:03.980962+00:00",
       "source_sha256": "f37b2f1bd6c3d9f5ef900fb5cbf914f96bdd390d098b926591dd7a43b13fe0e5",
       "source_text_sha256": "54d163203def4a52e984186eb8a829195d41faf9de419f7858cf5a417268a72e",
       "processing_attempts": 0,
@@ -11914,7 +11915,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:02:01.789793+00:00",
+      "checked_at": "2026-12-09T18:01:04.996620+00:00",
       "source_sha256": "547142662545881de8db6c7f18f09f860cd87770a35b43aca92f9aa6407e8741",
       "source_text_sha256": "a8da645122c3686f41df7085aab29f45b54a499030a962ca92e4e01324c59724",
       "processing_attempts": 0,
@@ -11971,7 +11972,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:02:00.353152+00:00",
+      "checked_at": "2026-12-09T18:01:03.712973+00:00",
       "source_sha256": "6e2a9e68d8eadd4788f5d6cb480ea8cc4afa796d42fb54a41c45bb4d64292a96",
       "source_text_sha256": "340f0355e248c7fcdaa2b1ade8a102932daabd83f907767ef69819a6cee61889",
       "processing_attempts": 0,
@@ -12052,7 +12053,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:02:00.089344+00:00",
+      "checked_at": "2026-12-09T18:01:03.448859+00:00",
       "source_sha256": "0250bb209e12eff99736f34971c39d6290f0060db6125da2f29f9b57a005943d",
       "source_text_sha256": "d065e93f119bd7c0f3263af579030a05ba07b265586e3c0ab13c9dc50b485e57",
       "processing_attempts": 0,
@@ -12109,7 +12110,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:01:59.821598+00:00",
+      "checked_at": "2026-12-09T18:01:03.181077+00:00",
       "source_sha256": "43e55516b26546c1cfd7815cb9dc2f191df492b6046eceaede9482fd5bda07c8",
       "source_text_sha256": "7bbc713d0edeb2173c086c6489ffd4c03f90fce08e25d542320f0d00771e90d3",
       "processing_attempts": 0,
@@ -12166,7 +12167,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:01:59.545447+00:00",
+      "checked_at": "2026-12-09T18:01:02.914010+00:00",
       "source_sha256": "06ee4b28e6c16a061b0c1236ad8cb1fd165228df3d631b15185dcd6ef6c8a25b",
       "source_text_sha256": "2c540593ca3fecb83160b2206d129306b1ba5599a312953b3bb0605a66b99e77",
       "processing_attempts": 0,
@@ -12247,7 +12248,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:01:58.676729+00:00",
+      "checked_at": "2026-12-09T18:01:02.143959+00:00",
       "source_sha256": "b7f760d07a31c181cb09e17957196a2f3f6cd98e38ab4438e1ecebf6af5a2e6d",
       "source_text_sha256": "d8a9bb020ccdc7cc7d2281b79d553eb37aeadae28e1c41209f9ab3c8f02807dd",
       "processing_attempts": 0,
@@ -12304,7 +12305,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:01:59.290372+00:00",
+      "checked_at": "2026-12-09T18:01:02.658098+00:00",
       "source_sha256": "0446cab3679c85497e3ad53c764589a34e310ae8f8ca52bc4c01690cd0cf669c",
       "source_text_sha256": "1ad5e8bd0ae2220f311e7af2dd93cd9002142713718f56b63fa9639f743943d4",
       "processing_attempts": 0,
@@ -12361,7 +12362,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:01:58.941870+00:00",
+      "checked_at": "2026-12-09T18:01:02.395351+00:00",
       "source_sha256": "6962e895fca550d38997ca95507d4709729823ac7783a2469fa95257a28cb00f",
       "source_text_sha256": "bae9cbf41722297a1f0906dc2f61685bff6195fac15f90d102636b13857824b3",
       "processing_attempts": 0,
@@ -12401,7 +12402,7 @@
     },
     "78e081df22d31bcfe3841d03104e6623b779ec00d09866647a7f3206cca43963": {
       "status": "pending",
-      "attempts": 4,
+      "attempts": 5,
       "item": {
         "title": "EU ban on AI ‘nudification' apps starts to apply",
         "summary": "<span>EU ban on AI ‘nudification' apps starts to apply</span>\n<span><span>Anonymous (not verified)</span></span>\n<span><time datetime=\"2026-12-02T09:58:00+01:00\" title=\"Wednesday, December 2, 2026 - 09:58\">Wed, 12/02/2026 - 09:58</time>\n</span>\n\n<div>\n  <div class=\"cnt-thumbnail-media ecl-u-type-m cnt-content-wrapper\">\n        \n              <div class=\"cnt-teaser ecl-u-type-m ecl-u-mb-xl\">\n                                <p class=\"ecl-page-header-standardised__description\">From 2 December 2026, the EU's Artificial Intelligence (AI) Act applies to AI systems that generate non-consensual sexually explicit and intimate content, including ‘nudification' apps, and child sexual abuse material.</p>\n\n  \n              </div>\n      <div class=\"cnt-image cnt-media\">\n                     \n            <div>\n\n\n\n\n\n          \n    \n    \n      <div class=\"ecl-media-container\"><figure class=\"ecl-media-container__figure\"><picture class=\"ecl-picture ecl-media-container__picture\"><source><img class=\"ecl-media-container__media\" src=\"https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/AI_cards_4Sandboxes_y7XIHwNaFc3gDdj658cJAT28_2336281_ENB6VDWjHBTHRBXrJI3HBZ6FMJo_254293.jpg?itok=a_j5pgON\" alt=\"A person next to a smartphone with a robot emerging from it, pointing toward chat bubbles. Scales and books gears on a purple background.\"></picture></figure></div>  </div>\n      \n  \n      </div>\n    \n    <div class=\"cnt-main-body ecl-u-type-m\">\n                          <div class=\"ecl\"><p>Such AI systems cannot be placed on the market of the European Union, put into service, or used in the EU.</p>\n<p>From day one, the European Commission is also acting under the <a href=\"https://digital-strategy.ec.europa.eu/en/policies/digital-services-act\">Digital Services Act</a>. It has sent requests for information to Google Play, the Apple App Store, Google Search and Meta about the potential availability and dissemination of ‘nudification' apps on their services and how they have ensured that effective mitigating measures have been taken to prevent such dissemination.</p>\n<p>App stores are often the main way users access these apps, while search engines are another route. The Commission has asked whether these services have properly assessed the risks of potentially fuelling gender-based violence, what they are doing to stop users, including minors, from downloading illegal apps, and how they are addressing related risks on their services.</p>\n<p>Under the AI Act, these bans will be <a href=\"https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act\">enforced</a> by Member States' national authorities and the AI Office. Individuals and organisations can submit a complaint to the competent authorities or enforce them directly in court. A dedicated <a href=\"https://ai-act-complaints.integrityline.app/\">complaint tool</a> is available for AI systems that fall within the AI Office's remit. Violations can be sanctioned with fines of up to €35 million or, for an undertaking, up to 7% of its total worldwide annual turnover.</p>\n<blockquote>\n<p>Henna <strong>Virkkunen</strong>, Executive Vice-President for Tech Sovereignty, Security and Democracy, said:</p>\n<p>“Non-consensual deepfake nudes are a form of gender-based violence, mainly targeting women and girls. Removing content after the harm is done, or being transparent about it, is not nearly enough. The AI Act bans tools behind this abuse and strengthens the protection of women and children. If providers are not doing enough, the Commission will not hesitate to hold them to account.”</p>\n</blockquote>\n<p>To support implementation, the Commission has also published <a href=\"https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate\">draft guidelines for stakeholder feedback</a> until 8 January 2027. The guidelines explain how the bans apply and complement the existing <a href=\"https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-prohibited-artificial-intelligence-ai-practices-defined-ai-act\">Commission guidelines on prohibited AI practices</a>.</p></div>\n\n  \n          </div>\n    <div class=\"cnt-aside ecl-u-type-m\">\n      <aside class=\"ecl-u-height-100\">\n                              <h3>Related topics</h3>\n  <a href=\"https://digital-strategy.ec.europa.eu/en/related-content?topic=154\" class=\"ecl-tag ecl-u-mb-xs\">Child safety online</a>\n  <a href=\"https://digital-strategy.ec.europa.eu/en/related-content?topic=153\" class=\"ecl-tag ecl-u-mb-xs\">Trust and security</a>\n  <a href=\"https://digital-strategy.ec.europa.eu/en/related-content?topic=119\" class=\"ecl-tag ecl-u-mb-xs\">Artificial intelligence</a>\n\n  \n              </aside>\n    </div>\n\n        <div class=\"cnt-bottom ecl-u-pv-xl\">\n      <div class=\"ecl-u-mb-3xl\">\n                  \n                      </div>\n    </div>\n  </div>\n</div>\n  <div class=\"layout layout--onecol\">\n    <div class=\"layout__region layout__region--content\">\n      <div class=\"cnt-last-update-block\">\n  \n    \n      \n\n  </div>\n<div class=\"cnt-print-pdf-block\">\n  \n    \n      \n  \n  </div>\n\n    </div>\n  </div>\n<div class=\"node_view\"></div>",
@@ -12419,10 +12420,10 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:01:46.139093+00:00",
-      "processing_attempts": 7,
+      "checked_at": "2026-12-09T18:00:51.398866+00:00",
+      "processing_attempts": 8,
       "error": "supporting quote is absent from the selected source ranges",
-      "source_sha256": "9055f41e10b183a9be09b4eefbad71b4f26b3d3efba8beb4df9e768c2f4a087c",
+      "source_sha256": "e7735e27d9658b04e47b1f6b3fa6e261468703ac2a383db054b8e3aa377b55db",
       "source_text_sha256": "b1b5d269156c013db1726a863a27e1ac0f00111fe4529249c8090167a1656bfb",
       "assessment_coverage": {
         "scope": "unassessed",
@@ -12440,7 +12441,8 @@
         "text_sha256": "b1b5d269156c013db1726a863a27e1ac0f00111fe4529249c8090167a1656bfb",
         "failure_kind": "model assessment unsuccessful",
         "runs": [
-          34
+          34,
+          35
         ]
       }
     },
@@ -12464,9 +12466,9 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:01:54.412157+00:00",
+      "checked_at": "2026-12-09T18:00:59.159635+00:00",
       "processing_attempts": 0,
-      "source_sha256": "5af3c5f9a34688308269d90496f1d59254305765e98541de92a453bce270e22c",
+      "source_sha256": "7a0822f8ac27e9acb55d389b92add40b73dd2473ac23972c60bf729a9d98c58f",
       "source_text_sha256": "dd50555651de87af548e61817574fcd63a495f019f2148cd83392c59b4416b68",
       "evaluated_text_sha256": "dd50555651de87af548e61817574fcd63a495f019f2148cd83392c59b4416b68",
       "evaluated_coverage": {
@@ -12521,7 +12523,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:01:58.169612+00:00",
+      "checked_at": "2026-12-09T18:01:01.629419+00:00",
       "source_sha256": "69d8a20a1561f7a7eba02a4f621ee68be90679753ea9c58897f6ccf09869a5d6",
       "source_text_sha256": "f2d4b5a60cb402dcbe79c7b2b6efbc2d9039364728b3b52059aef088dd747de2",
       "processing_attempts": 0,
@@ -12578,7 +12580,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:01:58.421327+00:00",
+      "checked_at": "2026-12-09T18:01:01.885534+00:00",
       "source_sha256": "92c4bb09fa478932dd561b2e1a0bed0dffa0f25a77fa2a60db09446732237d34",
       "source_text_sha256": "5bc43f8c083b2ce95481311822fce1663cd3043ea3daa4d0a9d7e83078e21e08",
       "processing_attempts": 0,
@@ -12635,7 +12637,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:01:57.827986+00:00",
+      "checked_at": "2026-12-09T18:01:01.271387+00:00",
       "source_sha256": "efc38864e5fd906fbc029a28196d85f8703e01ca5cf61116494ddb0189c45837",
       "source_text_sha256": "09e8ed8c99c14554043b039fd37b8095fa447873b8f3105901ce0cd33f500085",
       "processing_attempts": 0,
@@ -12708,7 +12710,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:01:57.459145+00:00",
+      "checked_at": "2026-12-09T18:01:00.903453+00:00",
       "source_sha256": "7a43d6df5e4498d1c2f5d13b7901dff4b8aa3d6452d83707de9d439804961f32",
       "source_text_sha256": "99d1d681a1d35250e79a04ce0d865a7a0c24bb2c33314ccea9085ef9faf545e4",
       "processing_attempts": 0,
@@ -12837,7 +12839,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:01:34.195568+00:00",
+      "checked_at": "2026-12-09T18:00:58.495029+00:00",
       "source_sha256": "20e04e16a6c35ffa892fad5ee821a70b8aeed13aefc8d41a181be65d7bccfb5c",
       "source_text_sha256": "764fe122de8256f91e1c85dfbd136035b66caa4dfd756e1a986eb04e5ad6a994",
       "processing_attempts": 0,
@@ -12894,7 +12896,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:00:07.686517+00:00",
+      "checked_at": "2026-12-09T18:00:58.250864+00:00",
       "source_sha256": "9945260ef93d36f774c46b25dae46fd39c5835d7dc7e77e662d4d13df0b8278d",
       "source_text_sha256": "d162a7fcffe721356a9f0bcf1bae42129a91717d454e21be9fa7a790120a37bd",
       "processing_attempts": 0,
@@ -12952,8 +12954,8 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-08T18:01:39.561077+00:00",
-      "source_sha256": "5e8ee75bbe0b5dfa6d60c9d779c070e96b4e48b4afa5ef164d724657a0aa241c",
+      "checked_at": "2026-12-09T18:00:58.748117+00:00",
+      "source_sha256": "b9e49f720f5ee2d087d61a59cf0924dec548b591fd81640faaa25f4e1458550f",
       "source_text_sha256": "b6c6ccf4b75cf7b091c1634f5c7d605afc216b5bdcab36ce546f9436cdc82e88",
       "processing_attempts": 0,
       "assessment_coverage": {
@@ -12989,13 +12991,362 @@
         "passages_left": 0,
         "selected_text_sha256": "b6c6ccf4b75cf7b091c1634f5c7d605afc216b5bdcab36ce546f9436cdc82e88"
       }
+    },
+    "b61d376b222ed346249c30912c9fd6f636e360a980b96b314ef2825a651e41e2": {
+      "status": "evaluated",
+      "attempts": 1,
+      "item": {
+        "title": "Prediction Markets; Public Interest Determinations",
+        "summary": "The Commodity Futures Trading Commission (\"Commission\" or \"CFTC\") is amending its rules concerning event contract derivatives. The markets for these event contracts are commonly referred to as \"prediction markets.\" In particular, the Commission is adopting amendments to further specify the types of event contracts that may be subject to a determination that they are contrary to the public interest, such that they may not be listed for trading or accepted for clearing on or through a CFTC-registered entity, as provided in the Commodity Exchange Act (\"CEA\" or \"Act\"). The amendments set out factors the Commission would apply in that determination and conform the process for that determination to the CEA. The Commission also is adopting amendments to the procedure for the Commission's determination to enhance clarity and organization, as well as a definition of the term \"gaming\" and a rule regarding when event contracts \"involve\" an underlying activity.",
+        "url": "https://www.federalregister.gov/documents/2026/12/09/2026-25000/prediction-markets-public-interest-determinations",
+        "publication_date": "2026-12-09"
+      },
+      "target": {
+        "id": "us_fed_reg_ai",
+        "name": "US Federal Register (AI Rules & Notices)",
+        "jurisdiction": "United States",
+        "type": "regulatory_gazette",
+        "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=artificial+intelligence&order=newest",
+        "format": "json_fedreg",
+        "priority_base": 1
+      },
+      "active": true,
+      "checked_at": "2026-12-09T18:00:35.191695+00:00",
+      "source_sha256": "39665eab28cc6f0ced4b0d784db06c42dcdccd440b4909a23dc3f246ff8b6403",
+      "source_text_sha256": "a9c6a76b5b4b58ec70b95e736a4dbec000ae950ca440daa13c7a242acdfbf5d2",
+      "processing_attempts": 0,
+      "assessment_coverage": {
+        "scope": "passages only",
+        "selection_status": "selected",
+        "selector": "ai-keywords-v2",
+        "text_chars": 1039512,
+        "ranges": [
+          [
+            0,
+            633
+          ],
+          [
+            12324,
+            13970
+          ],
+          [
+            518318,
+            519642
+          ],
+          [
+            732902,
+            734185
+          ],
+          [
+            873829,
+            875131
+          ],
+          [
+            878882,
+            880221
+          ],
+          [
+            888063,
+            889368
+          ],
+          [
+            923253,
+            924627
+          ],
+          [
+            966408,
+            967450
+          ],
+          [
+            1008654,
+            1009717
+          ]
+        ],
+        "passages_total": 26,
+        "passages_read": 10,
+        "passages_left": 16,
+        "selected_text_sha256": "5c5291e4edb9759a4d9e1a4550111ec059676a846d0da2a3746581d94266e446"
+      },
+      "evaluated_text_sha256": "a9c6a76b5b4b58ec70b95e736a4dbec000ae950ca440daa13c7a242acdfbf5d2",
+      "evaluated_coverage": {
+        "scope": "passages only",
+        "selection_status": "selected",
+        "selector": "ai-keywords-v2",
+        "text_chars": 1039512,
+        "ranges": [
+          [
+            0,
+            633
+          ],
+          [
+            12324,
+            13970
+          ],
+          [
+            518318,
+            519642
+          ],
+          [
+            732902,
+            734185
+          ],
+          [
+            873829,
+            875131
+          ],
+          [
+            878882,
+            880221
+          ],
+          [
+            888063,
+            889368
+          ],
+          [
+            923253,
+            924627
+          ],
+          [
+            966408,
+            967450
+          ],
+          [
+            1008654,
+            1009717
+          ]
+        ],
+        "passages_total": 26,
+        "passages_read": 10,
+        "passages_left": 16,
+        "selected_text_sha256": "5c5291e4edb9759a4d9e1a4550111ec059676a846d0da2a3746581d94266e446"
+      }
+    },
+    "ace458beb724f4abe0090a9cc68df662a8e75bc49bb31434a96bd9a9ddf54263": {
+      "status": "pending",
+      "attempts": 1,
+      "item": {
+        "title": "Uniform Financial Institutions Rating System",
+        "summary": "The Federal Financial Institutions Examination Council (FFIEC) is revising the Uniform Financial Institutions Rating System (UFIRS), commonly referred to as the CAMELS rating system. The revised framework will strengthen the link between CAMELS ratings and a financial institution's safety and soundness by focusing component and composite ratings on factors that materially affect an institution's financial condition and risk profile, and by improving the transparency of CAMELS ratings. The revised UFIRS is being published after consideration of comments received from the public.",
+        "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24969/uniform-financial-institutions-rating-system",
+        "publication_date": "2026-12-09"
+      },
+      "target": {
+        "id": "us_fed_reg_ai",
+        "name": "US Federal Register (AI Rules & Notices)",
+        "jurisdiction": "United States",
+        "type": "regulatory_gazette",
+        "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=artificial+intelligence&order=newest",
+        "format": "json_fedreg",
+        "priority_base": 1
+      },
+      "active": true,
+      "checked_at": "2026-12-09T18:00:27.546703+00:00",
+      "source_sha256": "16f4b5cdcf082b3898cdcfdf6e31ca8ebae679ea12aac80785ea9cb20152ba35",
+      "source_text_sha256": "824bf82e3ff1b20dd9a93f4639fb9bab9211ac7a1d018f938dfb2e10534f4d1c",
+      "error": "supporting quote is absent from the selected source ranges",
+      "processing_attempts": 1,
+      "assessment_coverage": {
+        "scope": "unassessed",
+        "selection_status": "not assessed",
+        "selector": "ai-keywords-v2",
+        "text_chars": 110968,
+        "ranges": [],
+        "passages_total": 11,
+        "passages_read": 0,
+        "passages_left": 11,
+        "selected_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "failure_history": {
+        "reason": "model assessment unsuccessful",
+        "text_sha256": "824bf82e3ff1b20dd9a93f4639fb9bab9211ac7a1d018f938dfb2e10534f4d1c",
+        "failure_kind": "model assessment unsuccessful",
+        "runs": [
+          35
+        ]
+      }
+    },
+    "a4efe1ba67384dc1c13b744b49894cb8b6bd32788224b3e7229b4acdde76fd35": {
+      "status": "evaluated",
+      "attempts": 1,
+      "item": {
+        "title": "Phasedown of Hydrofluorocarbons: Excluding Road and Intermodal Container Transport Refrigeration Units From the Hydrofluorocarbon Leak Repair Requirements",
+        "summary": "The U.S. Environmental Protection Agency (EPA) is finalizing an exemption for road and intermodal container transport refrigeration units (TRUs) from the leak repair requirements established under the American Innovation and Manufacturing (AIM) Act. In the final rule \"Phasedown of Hydrofluorocarbons: Management of Certain Hydrofluorocarbons and Substitutes Under the American Innovation and Manufacturing Act of 2020,\" the EPA unintentionally established, among other provisions, leak repair requirements for refrigerant-containing appliances with a charge size of 15 pounds or more that contain a hydrofluorocarbon (HFC) or certain substitutes for HFCs. This final rule addresses an administrative petition and input received from industry and other interested parties relevant to the exemption. The EPA did not intend to subject road and intermodal container TRUs to the leak repair requirements and is issuing this final rule to address the applicability of these requirements.",
+        "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24939/phasedown-of-hydrofluorocarbons-excluding-road-and-intermodal-container-transport-refrigeration",
+        "publication_date": "2026-12-09"
+      },
+      "target": {
+        "id": "us_fed_reg_ai",
+        "name": "US Federal Register (AI Rules & Notices)",
+        "jurisdiction": "United States",
+        "type": "regulatory_gazette",
+        "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=artificial+intelligence&order=newest",
+        "format": "json_fedreg",
+        "priority_base": 1
+      },
+      "active": true,
+      "checked_at": "2026-12-09T18:00:21.025303+00:00",
+      "source_sha256": "82f43d5ad10599900c5f358544045baa6e66bdf87e3a9c7eb89c2d423335ce2d",
+      "source_text_sha256": "c7a009fc7718a8541413d20211f789282595a3940a56a4dac7c877ecab0e03a4",
+      "processing_attempts": 0,
+      "assessment_coverage": {
+        "scope": "passages only",
+        "selection_status": "selected",
+        "selector": "ai-keywords-v2",
+        "text_chars": 73780,
+        "ranges": [
+          [
+            0,
+            648
+          ],
+          [
+            61770,
+            62873
+          ],
+          [
+            73043,
+            73780
+          ]
+        ],
+        "passages_total": 3,
+        "passages_read": 3,
+        "passages_left": 0,
+        "selected_text_sha256": "62ddcef17ac2d07a88c8ecfa7ea5a8582e08241cafc412529e130361d4491782"
+      },
+      "evaluated_text_sha256": "c7a009fc7718a8541413d20211f789282595a3940a56a4dac7c877ecab0e03a4",
+      "evaluated_coverage": {
+        "scope": "passages only",
+        "selection_status": "selected",
+        "selector": "ai-keywords-v2",
+        "text_chars": 73780,
+        "ranges": [
+          [
+            0,
+            648
+          ],
+          [
+            61770,
+            62873
+          ],
+          [
+            73043,
+            73780
+          ]
+        ],
+        "passages_total": 3,
+        "passages_read": 3,
+        "passages_left": 0,
+        "selected_text_sha256": "62ddcef17ac2d07a88c8ecfa7ea5a8582e08241cafc412529e130361d4491782"
+      }
+    },
+    "129504534b4255dfffaf3e7c00a92987d72e421a70fdfef4818ba914607f2018": {
+      "status": "evaluated",
+      "attempts": 1,
+      "item": {
+        "title": "CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp",
+        "summary": "Investigation will assess whether Meta has broken UK competition law.",
+        "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+        "publication_date": "2026-12-09T15:13:07+00:00"
+      },
+      "target": {
+        "id": "uk_cma_news",
+        "name": "UK Competition and Markets Authority (AI Mergers & Foundation Models)",
+        "jurisdiction": "United Kingdom",
+        "type": "regulator_feed",
+        "url": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=competition-and-markets-authority",
+        "format": "atom",
+        "filter_ai": true,
+        "priority_base": 2
+      },
+      "active": true,
+      "checked_at": "2026-12-09T18:00:05.699300+00:00",
+      "source_sha256": "e92cecfb881d78fafd83a30a53cfe01fc2f6e8d7134ced97891d9b6fa77c720d",
+      "source_text_sha256": "795fbd20aa4bd7526a4f01ca94b06ee3e6a8966b59cd6670c1dc46ffb5d69f80",
+      "processing_attempts": 0,
+      "assessment_coverage": {
+        "scope": "extracted text",
+        "selection_status": "selected",
+        "selector": "full-text",
+        "text_chars": 6133,
+        "ranges": [
+          [
+            0,
+            6133
+          ]
+        ],
+        "passages_total": 1,
+        "passages_read": 1,
+        "passages_left": 0,
+        "selected_text_sha256": "795fbd20aa4bd7526a4f01ca94b06ee3e6a8966b59cd6670c1dc46ffb5d69f80"
+      },
+      "evaluated_text_sha256": "795fbd20aa4bd7526a4f01ca94b06ee3e6a8966b59cd6670c1dc46ffb5d69f80",
+      "evaluated_coverage": {
+        "scope": "extracted text",
+        "selection_status": "selected",
+        "selector": "full-text",
+        "text_chars": 6133,
+        "ranges": [
+          [
+            0,
+            6133
+          ]
+        ],
+        "passages_total": 1,
+        "passages_read": 1,
+        "passages_left": 0,
+        "selected_text_sha256": "795fbd20aa4bd7526a4f01ca94b06ee3e6a8966b59cd6670c1dc46ffb5d69f80"
+      }
+    },
+    "f4299c4c8ccd85bf137c8e99f9508b2027bb5808a62cc1d3efdd3f9bc4f39d32": {
+      "status": "pending",
+      "attempts": 1,
+      "item": {
+        "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
+        "summary": "  NIST has released a draft of its SI Risk Management Framework 2.0, the successor to the AI Risk Management Framework 1.0.\n\n",
+        "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+        "publication_date": "Wed, 09 Dec 2026 12:00:00 +0000"
+      },
+      "target": {
+        "id": "nist_ai_notices",
+        "name": "NIST AI Safety Institute & Risk Framework",
+        "jurisdiction": "United States",
+        "type": "standard_body",
+        "url": "https://www.nist.gov/news-events/news/rss.xml",
+        "format": "rss",
+        "filter_ai": true,
+        "priority_base": 2
+      },
+      "active": true,
+      "checked_at": "2026-12-09T18:00:44.622949+00:00",
+      "source_sha256": "1a369fb23ffd24f21b4b4ec3526a966b7bedd3ae332e7b8413413d97064f49ce",
+      "source_text_sha256": "65a4c998b22a184fc97a7633d13e9594781e34ec01a3b211b674fa06135c7571",
+      "error": "supporting quote is absent from the selected source ranges",
+      "processing_attempts": 1,
+      "assessment_coverage": {
+        "scope": "unassessed",
+        "selection_status": "not assessed",
+        "selector": "full-text",
+        "text_chars": 4445,
+        "ranges": [],
+        "passages_total": 1,
+        "passages_read": 0,
+        "passages_left": 1,
+        "selected_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "failure_history": {
+        "reason": "model assessment unsuccessful",
+        "text_sha256": "65a4c998b22a184fc97a7633d13e9594781e34ec01a3b211b674fa06135c7571",
+        "failure_kind": "model assessment unsuccessful",
+        "runs": [
+          35
+        ]
+      }
     }
   },
   "last_pass": {
-    "documents_checked": 44,
+    "documents_checked": 47,
     "documents_deferred": 0,
-    "model_attempts": 4,
-    "pending_evaluations": 1,
+    "model_attempts": 6,
+    "pending_evaluations": 3,
     "manual_review_required": 0,
     "not_evaluated_by_reason": {
       "no AI keyword match": 3,
@@ -13005,12 +13356,13 @@
       "source response exceeds byte limit": 1,
       "source HTTP status 429": 1
     },
-    "passages_read": 562,
-    "passages_left": 567,
-    "passages_only_documents": 67,
-    "documents_with_passages_left": 38,
+    "passages_read": 576,
+    "passages_left": 595,
+    "passages_only_documents": 69,
+    "documents_with_passages_left": 41,
     "coverage_not_recorded": 109,
     "unhealthy_sources": [
+      "us_fed_reg_eo",
       "ftc_press_releases"
     ],
     "pending_notifications": 0
@@ -13023,5 +13375,5 @@
   },
   "pending_notifications": [],
   "last_run_status": "incomplete",
-  "pass_number": 34
+  "pass_number": 35
 }
