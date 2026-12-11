@@ -1,5 +1,167 @@
 [
   {
+    "id": "alert_c51eedbab66ba8c5f5d28406",
+    "timestamp": "2026-12-11T18:01:02.959279+00:00",
+    "alert_schema_version": 2,
+    "source": "NIST AI Safety Institute & Risk Framework",
+    "jurisdiction": "United States",
+    "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
+    "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+    "source_queue_priority": 2,
+    "substantive_priority": null,
+    "is_operator_duty_shift": false,
+    "duty_type": "none",
+    "statutory_reference": null,
+    "summary": "Unassessed capture from NIST AI Safety Institute & Risk Framework: NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
+    "denominator_disclosed": "unassessed",
+    "actionable_trigger": "Review the captured primary document.",
+    "evaluation_method": "unassessed",
+    "model": "qwen4:35b-a3b-q4_K_M",
+    "reviewed": false,
+    "source_sha256": "d83f25dc441732cb5fca6804a63cfa0dbd30915848822ee2dd9c0aa7bd662caf",
+    "source_text_sha256": "65a4c998b22a184fc97a7633d13e9594781e34ec01a3b211b674fa06135c7571",
+    "assessment_version": 4,
+    "assessment_coverage": {
+      "scope": "unassessed",
+      "selection_status": "not assessed",
+      "selector": "full-text",
+      "text_chars": 4445,
+      "ranges": [],
+      "passages_total": 1,
+      "passages_read": 0,
+      "passages_left": 1,
+      "selected_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "source_capture_url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+    "document_status": "unassessed",
+    "ai_relevance": "unassessed",
+    "evidence_quote": null,
+    "assessment_error": "supporting quote is absent from the selected source ranges"
+  },
+  {
+    "id": "alert_aa0b2f33aca655c497d1c396",
+    "timestamp": "2026-12-11T18:00:37.773293+00:00",
+    "alert_schema_version": 2,
+    "source": "US Federal Register (AI Rules & Notices)",
+    "jurisdiction": "United States",
+    "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
+    "source_queue_priority": 1,
+    "substantive_priority": null,
+    "is_operator_duty_shift": false,
+    "duty_type": "none",
+    "statutory_reference": null,
+    "summary": "Unassessed capture from US Federal Register (AI Rules & Notices): Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+    "denominator_disclosed": "unassessed",
+    "actionable_trigger": "Review the captured primary document.",
+    "evaluation_method": "unassessed",
+    "model": "qwen4:35b-a3b-q4_K_M",
+    "reviewed": false,
+    "source_sha256": "115dfb5879128a6eb9fe64e3f1d772eb464ef030232b996ed41bf726e90f75d5",
+    "source_text_sha256": "aeb00e0252b119c73610608d39ecce1450a3eb5a4debf45933d63c7097fcd8a7",
+    "assessment_version": 4,
+    "assessment_coverage": {
+      "scope": "unassessed",
+      "selection_status": "not assessed",
+      "selector": "ai-keywords-v2",
+      "text_chars": 434038,
+      "ranges": [],
+      "passages_total": 21,
+      "passages_read": 0,
+      "passages_left": 21,
+      "selected_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "source_capture_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/11/2026-25225.html",
+    "document_status": "unassessed",
+    "ai_relevance": "unassessed",
+    "evidence_quote": null,
+    "assessment_error": "supporting quote is absent from the selected source ranges"
+  },
+  {
+    "id": "alert_b911111a69add7076beea220",
+    "timestamp": "2026-12-11T18:00:23.743060+00:00",
+    "alert_schema_version": 2,
+    "source": "US Federal Register (AI Rules & Notices)",
+    "jurisdiction": "United States",
+    "title": "Reducing Federal Burden for Head Start Programs",
+    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs",
+    "source_queue_priority": 1,
+    "substantive_priority": 5,
+    "is_operator_duty_shift": false,
+    "duty_type": "none",
+    "statutory_reference": null,
+    "summary": "This is a US final rule reducing regulatory burden for Head Start early childhood programmes. It references AI in two contexts: (1) HHS used an AI tool to assist with organising and analysing approximately 40,000 public comments, and (2) a commenter suggested prohibiting AI for child instruction, which HHS declined to do, instead stating that programmes remain responsible for ensuring any instructional methods or technologies comply with applicable requirements. No new binding obligation is imposed on AI operators, developers, or deployers. The rule is directed at Head Start grant recipients, not technology providers.",
+    "denominator_disclosed": "yes",
+    "actionable_trigger": "No action required for AI operators. HHS declined to establish a federal prohibition on AI in Head Start instruction; programmes bear responsibility for ensuring any technology used complies with existing law.",
+    "evaluation_method": "local-model",
+    "model": "qwen4:35b-a3b-q4_K_M",
+    "reviewed": false,
+    "source_sha256": "06daf47d1660b967885f465a39dc497973745398c6e6cae635b1069421a44787",
+    "source_text_sha256": "aeafbf9aa122d4daacc271280a5664d559f738e88e2b1e13f6f69a9d70913ebc",
+    "assessment_version": 4,
+    "assessment_coverage": {
+      "scope": "passages only",
+      "selection_status": "selected",
+      "selector": "ai-keywords-v2",
+      "text_chars": 2168607,
+      "ranges": [
+        [
+          0,
+          793
+        ],
+        [
+          22734,
+          23964
+        ],
+        [
+          24619,
+          25634
+        ],
+        [
+          44169,
+          45425
+        ],
+        [
+          45425,
+          46756
+        ],
+        [
+          57846,
+          59065
+        ],
+        [
+          757446,
+          758809
+        ],
+        [
+          759260,
+          760619
+        ],
+        [
+          774015,
+          774858
+        ],
+        [
+          1191234,
+          1192550
+        ],
+        [
+          1196176,
+          1197510
+        ]
+      ],
+      "passages_total": 29,
+      "passages_read": 11,
+      "passages_left": 18,
+      "selected_text_sha256": "6bec29473b941c8b9e07010f9cd46e169329a01cfe6cb89638ebbd0b28f5ef37"
+    },
+    "source_capture_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/11/2026-25172.html",
+    "document_status": "binding",
+    "ai_relevance": "not_relevant",
+    "evidence_quote": "HHS declines to establish a specific Federal prohibition on the use of artificial intelligence in this final rule. Programs remain responsible for ensuring that any instructional methods or technologies they use comply with the Act, the final rule, and other applicable requirements, including requirements concerning educational quality, child safety, privacy, and developmentally appropriate practice.",
+    "assessment_error": null
+  },
+  {
     "id": "alert_7573db464bbfc71622680742",
     "timestamp": "2026-12-10T18:00:48.870532+00:00",
     "alert_schema_version": 2,
@@ -72,45 +234,6 @@
       "selected_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "source_capture_url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
-    "document_status": "unassessed",
-    "ai_relevance": "unassessed",
-    "evidence_quote": null,
-    "assessment_error": "supporting quote is absent from the selected source ranges"
-  },
-  {
-    "id": "alert_c51eedbab66ba8c5f5d28406",
-    "timestamp": "2026-12-10T18:00:39.649447+00:00",
-    "alert_schema_version": 2,
-    "source": "NIST AI Safety Institute & Risk Framework",
-    "jurisdiction": "United States",
-    "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
-    "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
-    "source_queue_priority": 2,
-    "substantive_priority": null,
-    "is_operator_duty_shift": false,
-    "duty_type": "none",
-    "statutory_reference": null,
-    "summary": "Unassessed capture from NIST AI Safety Institute & Risk Framework: NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
-    "denominator_disclosed": "unassessed",
-    "actionable_trigger": "Review the captured primary document.",
-    "evaluation_method": "unassessed",
-    "model": "qwen4:35b-a3b-q4_K_M",
-    "reviewed": false,
-    "source_sha256": "bda10a0fa88601f14680dc6c3314216d37a68b106b00a34b4dab673579270e12",
-    "source_text_sha256": "65a4c998b22a184fc97a7633d13e9594781e34ec01a3b211b674fa06135c7571",
-    "assessment_version": 4,
-    "assessment_coverage": {
-      "scope": "unassessed",
-      "selection_status": "not assessed",
-      "selector": "full-text",
-      "text_chars": 4445,
-      "ranges": [],
-      "passages_total": 1,
-      "passages_read": 0,
-      "passages_left": 1,
-      "selected_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    "source_capture_url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
     "document_status": "unassessed",
     "ai_relevance": "unassessed",
     "evidence_quote": null,
