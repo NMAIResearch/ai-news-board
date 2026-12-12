@@ -1,12 +1,24 @@
 {
- "generated": "2026-12-11 18:21 UTC",
+ "generated": "2026-12-12 18:21 UTC",
  "window_days": 60,
  "counts": {
-  "total": 96,
-  "closed": 33,
+  "total": 94,
+  "closed": 31,
   "open_weights": 63
  },
  "releases": [
+  {
+   "lab": "OpenAI",
+   "model": "OpenAI: GPT-6.3 Astra",
+   "id": "openai/gpt-6.3-astra",
+   "date": "2026-12-11",
+   "url": "https://openrouter.ai/openai/gpt-6.3-astra",
+   "context_length": 1050000,
+   "evidence": "closed",
+   "evidence_note": "served over an API only; no artefact to inspect",
+   "hf_id": "",
+   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
+  },
   {
    "lab": "Microsoft",
    "model": "moge-2-vitb-normal",
@@ -65,6 +77,42 @@
    "evidence": "open-weights",
    "evidence_note": "weights on Hugging Face; downloadable and hashable",
    "hf_id": "microsoft/moge-3-vitg",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
+   "lab": "Nvidia",
+   "model": "EgoHand-v2-EA",
+   "id": "nvidia/EgoHand-v2-EA",
+   "date": "2026-12-11",
+   "url": "https://huggingface.co/nvidia/EgoHand-v2-EA",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "nvidia/EgoHand-v2-EA",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
+   "lab": "Nvidia",
+   "model": "NV-KERMT-70M-v2-1",
+   "id": "nvidia/NV-KERMT-70M-v2-1",
+   "date": "2026-12-11",
+   "url": "https://huggingface.co/nvidia/NV-KERMT-70M-v2-1",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "nvidia/NV-KERMT-70M-v2-1",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
+   "lab": "Cohere",
+   "model": "North-Mini-Code-1.0-dspark",
+   "id": "CohereLabs/North-Mini-Code-1.0-dspark",
+   "date": "2026-12-10",
+   "url": "https://huggingface.co/CohereLabs/North-Mini-Code-1.0-dspark",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "CohereLabs/North-Mini-Code-1.0-dspark",
    "source": "Hugging Face API; date is repo creation, not necessarily release"
   },
   {
@@ -450,30 +498,6 @@
    "evidence_note": "weights published at huggingface.co/inclusionAI/Ling-3.2-air; downloadable and hashable",
    "hf_id": "inclusionAI/Ling-3.2-air",
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
-  },
-  {
-   "lab": "Nvidia",
-   "model": "MiniMax-H3-FP8",
-   "id": "nvidia/MiniMax-H3-FP8",
-   "date": "2026-11-25",
-   "url": "https://huggingface.co/nvidia/MiniMax-H3-FP8",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "nvidia/MiniMax-H3-FP8",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
-  },
-  {
-   "lab": "Nvidia",
-   "model": "MiniMax-H3-NVFP4",
-   "id": "nvidia/MiniMax-H3-NVFP4",
-   "date": "2026-11-25",
-   "url": "https://huggingface.co/nvidia/MiniMax-H3-NVFP4",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "nvidia/MiniMax-H3-NVFP4",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
   },
   {
    "lab": "Upstage",
@@ -1110,54 +1134,6 @@
    "evidence_note": "weights on Hugging Face; downloadable and hashable",
    "hf_id": "mistralai/Timestral-5M",
    "source": "Hugging Face API; date is repo creation, not necessarily release"
-  },
-  {
-   "lab": "Liquid",
-   "model": "LiquidAI: LFM2.5-24B-A2B",
-   "id": "liquid/lfm-2.5-24b-a2b",
-   "date": "2026-10-13",
-   "url": "https://openrouter.ai/liquid/lfm-2.5-24b-a2b",
-   "context_length": 128000,
-   "evidence": "open-weights",
-   "evidence_note": "weights published at huggingface.co/LiquidAI/LFM2.5-24B-A2B; downloadable and hashable",
-   "hf_id": "LiquidAI/LFM2.5-24B-A2B",
-   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
-  },
-  {
-   "lab": "Google",
-   "model": "Google: Gemini 4 Argon",
-   "id": "google/gemini-4-argon",
-   "date": "2026-10-13",
-   "url": "https://openrouter.ai/google/gemini-4-argon",
-   "context_length": 1048576,
-   "evidence": "closed",
-   "evidence_note": "served over an API only; no artefact to inspect",
-   "hf_id": "",
-   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
-  },
-  {
-   "lab": "Scaledown",
-   "model": "ScaleDown: Summarize",
-   "id": "scaledown/summarize",
-   "date": "2026-10-13",
-   "url": "https://openrouter.ai/scaledown/summarize",
-   "context_length": 1000000,
-   "evidence": "closed",
-   "evidence_note": "served over an API only; no artefact to inspect",
-   "hf_id": "",
-   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
-  },
-  {
-   "lab": "Scaledown",
-   "model": "ScaleDown: Extract",
-   "id": "scaledown/extract",
-   "date": "2026-10-13",
-   "url": "https://openrouter.ai/scaledown/extract",
-   "context_length": 1000000,
-   "evidence": "closed",
-   "evidence_note": "served over an API only; no artefact to inspect",
-   "hf_id": "",
-   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
   }
  ],
  "av_window_days": 180,
