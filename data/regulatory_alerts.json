@@ -1,5 +1,376 @@
 [
   {
+    "id": "alert_09670cd3c458d8e52bcffd9d",
+    "timestamp": "2026-12-13T18:01:10.410187+00:00",
+    "alert_schema_version": 2,
+    "source": "US Federal Register (AI Rules & Notices)",
+    "jurisdiction": "United States",
+    "title": "Self-Regulatory Organizations; NYSE American LLC; Notice of Filing of a Proposed Rule Change To Permit the Listing of Binary KPI Options",
+    "url": "https://www.federalregister.gov/documents/2026/09/18/2026-19132/self-regulatory-organizations-nyse-american-llc-notice-of-filing-of-a-proposed-rule-change-to-permit",
+    "source_queue_priority": 1,
+    "substantive_priority": 5,
+    "is_operator_duty_shift": false,
+    "duty_type": "none",
+    "statutory_reference": null,
+    "summary": "This is a proposed rule change filed by NYSE American LLC with the SEC to permit the listing and trading of binary KPI (Key Performance Indicator) options on specific financial and operating metrics of named issuers. The document contains no obligations relevant to AI operators. It is a securities market product proposal with no AI governance, transparency, or monitoring implications.",
+    "denominator_disclosed": "n/a",
+    "actionable_trigger": "No action required. This document concerns the listing of binary options on corporate financial KPIs and falls entirely outside the scope of AI regulatory obligations.",
+    "evaluation_method": "local-model",
+    "model": "qwen4:35b-a3b-q4_K_M",
+    "reviewed": false,
+    "source_sha256": "817c2c9d496192d8816227283231a95c243b5d5675b9e6490f77ceb2c15a2ca2",
+    "source_text_sha256": "0aff3662a1b0579999225fdf011dec3b1e833d68b29867bafe107acd1ce289d4",
+    "assessment_version": 4,
+    "assessment_coverage": {
+      "scope": "passages only",
+      "selection_status": "selected",
+      "selector": "ai-keywords-v2",
+      "text_chars": 122462,
+      "ranges": [
+        [
+          0,
+          630
+        ],
+        [
+          9002,
+          10124
+        ],
+        [
+          10185,
+          11395
+        ],
+        [
+          11395,
+          12177
+        ],
+        [
+          47971,
+          49206
+        ],
+        [
+          68921,
+          70126
+        ],
+        [
+          76107,
+          77397
+        ],
+        [
+          103990,
+          105198
+        ],
+        [
+          105812,
+          107213
+        ],
+        [
+          107750,
+          109103
+        ],
+        [
+          111299,
+          112489
+        ]
+      ],
+      "passages_total": 11,
+      "passages_read": 11,
+      "passages_left": 0,
+      "selected_text_sha256": "69517694095c2ebfa3338653a36fb8267e18502d261fe1ebd901f584d4f91140"
+    },
+    "source_capture_url": "https://www.federalregister.gov/documents/full_text/html/2026/09/18/2026-19132.html",
+    "document_status": "proposed",
+    "ai_relevance": "not_relevant",
+    "evidence_quote": "The Exchange believes offering investors an additional investment tool on a national securities exchange related to some of the most actively traded stocks and options will perfect the mechanism of a free and open market and benefit investors by allowing them to further refine their investment strategies, including using these options to hedge idiosyncratic, even-specific risk embedded in the specific KPIs",
+    "assessment_error": null
+  },
+  {
+    "id": "alert_ae04e4ef9641d170b36ae265",
+    "timestamp": "2026-12-13T18:01:02.542020+00:00",
+    "alert_schema_version": 2,
+    "source": "US Federal Register (AI Rules & Notices)",
+    "jurisdiction": "United States",
+    "title": "Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Immigrant Visa Program",
+    "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23370/modernizing-the-labor-market-test-and-improving-protections-for-us-workers-in-the-perm-immigrant",
+    "source_queue_priority": 1,
+    "substantive_priority": null,
+    "is_operator_duty_shift": false,
+    "duty_type": "none",
+    "statutory_reference": null,
+    "summary": "Unassessed capture from US Federal Register (AI Rules & Notices): Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Immigrant Visa Program",
+    "denominator_disclosed": "unassessed",
+    "actionable_trigger": "Review the captured primary document.",
+    "evaluation_method": "unassessed",
+    "model": "qwen4:35b-a3b-q4_K_M",
+    "reviewed": false,
+    "source_sha256": "cf2c5b44c182429ac30e1181e413d6018ad47a53163f784d9db3a9ee520521af",
+    "source_text_sha256": "d134cefcac07d00b40390a842c54e2f6fb6ac3ff602d4702eb443846baa20719",
+    "assessment_version": 4,
+    "assessment_coverage": {
+      "scope": "unassessed",
+      "selection_status": "not assessed",
+      "selector": "ai-keywords-v2",
+      "text_chars": 713503,
+      "ranges": [],
+      "passages_total": 25,
+      "passages_read": 0,
+      "passages_left": 25,
+      "selected_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "source_capture_url": "https://www.federalregister.gov/documents/full_text/html/2026/11/17/2026-23370.html",
+    "document_status": "unassessed",
+    "ai_relevance": "unassessed",
+    "evidence_quote": null,
+    "assessment_error": "supporting quote is absent from the selected source ranges"
+  },
+  {
+    "id": "alert_aa0b2f33aca655c497d1c396",
+    "timestamp": "2026-12-13T18:00:53.110180+00:00",
+    "alert_schema_version": 2,
+    "source": "US Federal Register (AI Rules & Notices)",
+    "jurisdiction": "United States",
+    "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
+    "source_queue_priority": 1,
+    "substantive_priority": 4,
+    "is_operator_duty_shift": false,
+    "duty_type": "none",
+    "statutory_reference": "8 U.S.C. 1182(p)(4)",
+    "summary": "This is a US Department of Labor final rule revising prevailing wage methodology for H-1B and related employment-based visa programmes (20 CFR Parts 655 and 656). It imposes wage obligations on US employers sponsoring foreign workers but creates no direct compliance duty for AI operators as such. The rule is tangentially relevant to AI workforce dynamics — commenters raised concerns about offshoring, competition in AI and semiconductor sectors, and impacts on small AI startups — but the operative obligations concern employer wage levels, not AI system governance, transparency, or safety. No new binding duty is imposed on entities operating AI systems in the UK or elsewhere.",
+    "denominator_disclosed": "partial",
+    "actionable_trigger": "No direct action required. Monitor for any downstream effects on AI talent mobility or wage benchmarks that could affect UK AI labour market analysis.",
+    "evaluation_method": "local-model",
+    "model": "qwen4:35b-a3b-q4_K_M",
+    "reviewed": false,
+    "source_sha256": "115dfb5879128a6eb9fe64e3f1d772eb464ef030232b996ed41bf726e90f75d5",
+    "source_text_sha256": "aeb00e0252b119c73610608d39ecce1450a3eb5a4debf45933d63c7097fcd8a7",
+    "assessment_version": 4,
+    "assessment_coverage": {
+      "scope": "passages only",
+      "selection_status": "selected",
+      "selector": "ai-keywords-v2",
+      "text_chars": 434038,
+      "ranges": [
+        [
+          0,
+          719
+        ],
+        [
+          71109,
+          72404
+        ],
+        [
+          74547,
+          75630
+        ],
+        [
+          170100,
+          171278
+        ],
+        [
+          259243,
+          260574
+        ],
+        [
+          303136,
+          304507
+        ],
+        [
+          381661,
+          383332
+        ],
+        [
+          383332,
+          384864
+        ],
+        [
+          388432,
+          389910
+        ],
+        [
+          393156,
+          394410
+        ]
+      ],
+      "passages_total": 21,
+      "passages_read": 10,
+      "passages_left": 11,
+      "selected_text_sha256": "4be95a369708dc96897a44b83e765d3200a88a2b699c327b9ace876f8b5e8240"
+    },
+    "source_capture_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/11/2026-25225.html",
+    "document_status": "binding",
+    "ai_relevance": "not_relevant",
+    "evidence_quote": "They argued that reducing employers' access to high-skilled alien workers could weaken U.S. competitiveness in semiconductors, artificial intelligence, biotechnology, engineering, and other innovation-intensive sectors and could cause highly skilled workers, research, and investment to move to competing countries.",
+    "assessment_error": null
+  },
+  {
+    "id": "alert_aea51560bda23b70ea00d3b1",
+    "timestamp": "2026-12-13T18:00:38.757228+00:00",
+    "alert_schema_version": 2,
+    "source": "US Federal Register (Executive Orders)",
+    "jurisdiction": "United States",
+    "title": "Providing an Order of Succession Within the Department of Justice",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25444/providing-an-order-of-succession-within-the-department-of-justice",
+    "source_queue_priority": 1,
+    "substantive_priority": 5,
+    "is_operator_duty_shift": false,
+    "duty_type": "none",
+    "statutory_reference": "Federal Vacancies Reform Act of 1998, 5 U.S.C. 3345 et seq.",
+    "summary": "Executive Order 14441 establishes a presidential order of succession for the office of Attorney General within the Department of Justice. It is an internal governmental continuity measure with no bearing on AI regulatory obligations, operator duties, or technology governance. No AI-relevant provisions are present.",
+    "denominator_disclosed": "n/a",
+    "actionable_trigger": "No action required. This order concerns DOJ succession planning only and imposes no obligations on AI operators or technology deployers.",
+    "evaluation_method": "local-model",
+    "model": "qwen4:35b-a3b-q4_K_M",
+    "reviewed": false,
+    "source_sha256": "1a134420267883ae490f2a1792318bfa469eaaa47a07559042226f5342483471",
+    "source_text_sha256": "7fc4e2fa74e18255a8949fe51c6704d04a92ffcdfdc426a4414c1b455f005e4b",
+    "assessment_version": 4,
+    "assessment_coverage": {
+      "scope": "extracted text",
+      "selection_status": "selected",
+      "selector": "full-text",
+      "text_chars": 3409,
+      "ranges": [
+        [
+          0,
+          3409
+        ]
+      ],
+      "passages_total": 1,
+      "passages_read": 1,
+      "passages_left": 0,
+      "selected_text_sha256": "7fc4e2fa74e18255a8949fe51c6704d04a92ffcdfdc426a4414c1b455f005e4b"
+    },
+    "source_capture_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/14/2026-25444.html",
+    "document_status": "binding",
+    "ai_relevance": "not_relevant",
+    "evidence_quote": "the following officials of the Department of Justice, in the order listed, shall act as and perform the functions and duties of the office of Attorney General during any period in which the Attorney General has died, resigned, or otherwise become unable to perform the functions and duties of the office of Attorney General",
+    "assessment_error": null
+  },
+  {
+    "id": "alert_c5914ad8db9634c0bfc1e073",
+    "timestamp": "2026-12-13T18:00:32.848005+00:00",
+    "alert_schema_version": 2,
+    "source": "US Federal Register (AI Rules & Notices)",
+    "jurisdiction": "United States",
+    "title": "Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major Security-Based Swap Participants, Municipal Advisors, and Nationally Recognized Statistical Rating Organizations; Investment Adviser Recordkeeping Rule",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25395/off-channel-communications-safe-harbor-for-investment-advisers-broker-dealers-security-based-swap",
+    "source_queue_priority": 1,
+    "substantive_priority": 2,
+    "is_operator_duty_shift": false,
+    "duty_type": "none",
+    "statutory_reference": "17 CFR Parts 240 and 275 [Release Nos. 34-107098; IA-7044; File No. S7-2026-42] RIN 3235-AN66",
+    "summary": "This is a proposed SEC rulemaking (December 2026) addressing off-channel communications safe harbour and investment adviser recordkeeping in the context of AI/SI-generated communications, robo-advisers, and chatbots. The document requests comment on how existing written communications records provisions apply to technology-mediated interactions and SI-generated content. It does not impose any current binding obligation on AI operators; it is a consultation/proposed measure seeking industry input on recordkeeping scope for AI-mediated communications.",
+    "denominator_disclosed": "partial",
+    "actionable_trigger": "Monitor for final rule adoption; assess whether AI-generated communications (chatbot outputs, robo-adviser recommendations, SI-generated content) will constitute required records under amended adviser written communications provisions, and prepare recordkeeping infrastructure accordingly.",
+    "evaluation_method": "local-model",
+    "model": "qwen4:35b-a3b-q4_K_M",
+    "reviewed": false,
+    "source_sha256": "42ccdbdf31bf8a70492b702a3e8db09ede63689814fc74e13107eabf355abe40",
+    "source_text_sha256": "8223eea0ed94cf3ee8c52ec9aa0d77727e69937a5e6af36cef18b06b89806d42",
+    "assessment_version": 4,
+    "assessment_coverage": {
+      "scope": "passages only",
+      "selection_status": "selected",
+      "selector": "ai-keywords-v2",
+      "text_chars": 615013,
+      "ranges": [
+        [
+          0,
+          694
+        ],
+        [
+          96827,
+          98263
+        ],
+        [
+          186007,
+          187225
+        ],
+        [
+          187225,
+          188593
+        ],
+        [
+          188593,
+          189870
+        ],
+        [
+          190453,
+          191662
+        ],
+        [
+          325253,
+          326600
+        ],
+        [
+          533885,
+          535399
+        ],
+        [
+          535399,
+          536641
+        ],
+        [
+          559220,
+          560262
+        ]
+      ],
+      "passages_total": 13,
+      "passages_read": 10,
+      "passages_left": 3,
+      "selected_text_sha256": "56ac042285d1dbe54811d793a46ae9308bf7113e42e5f5d816672eb7ed82609c"
+    },
+    "source_capture_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/14/2026-25395.html",
+    "document_status": "proposed",
+    "ai_relevance": "relevant",
+    "evidence_quote": "How do advisers interpret the requirements under the current written communications records provision to make and keep records of written communications that are SI-generated or otherwise make use of SI in developing the written communication? Are advisers today unclear about the application of the adviser written communications records provision to any current uses of SI in connection with written communications that the adviser sends or receives?",
+    "assessment_error": null
+  },
+  {
+    "id": "alert_a010e0200b29ba6ea0820f6e",
+    "timestamp": "2026-12-13T18:00:22.303010+00:00",
+    "alert_schema_version": 2,
+    "source": "US Federal Register (AI Rules & Notices)",
+    "jurisdiction": "United States",
+    "title": "NextEra Energy Duane Arnold, LLC; Duane Arnold Energy Center; Environmental Assessment and Finding of No Significant Impact",
+    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25385/nextera-energy-duane-arnold-llc-duane-arnold-energy-center-environmental-assessment-and-finding-of",
+    "source_queue_priority": 1,
+    "substantive_priority": 5,
+    "is_operator_duty_shift": false,
+    "duty_type": "none",
+    "statutory_reference": null,
+    "summary": "The NRC has issued an environmental assessment and finding of no significant impact regarding NextEra Energy's request to restart the Duane Arnold Energy Center nuclear reactor for power generation through 2034. The restart is motivated by a 25-year power purchase agreement with Google to supply carbon-free energy to its cloud and AI infrastructure in Iowa. This document contains no regulatory obligations for AI operators; it is a nuclear licensing and environmental review action that is incidentally connected to AI through the energy supply arrangement.",
+    "denominator_disclosed": "n/a",
+    "actionable_trigger": "None for AI operators. The document is a nuclear regulatory environmental finding with no direct obligations on AI system operators.",
+    "evaluation_method": "local-model",
+    "model": "qwen4:35b-a3b-q4_K_M",
+    "reviewed": false,
+    "source_sha256": "2ec0e08fb6c502e1231953c930aebd777b840c3906637afae6dc6f91d24d94fa",
+    "source_text_sha256": "d66caf91ddf6617a811c9022aa8e5f2b354070b81813b6050f4119b48349f785",
+    "assessment_version": 4,
+    "assessment_coverage": {
+      "scope": "extracted text",
+      "selection_status": "selected",
+      "selector": "full-text",
+      "text_chars": 12550,
+      "ranges": [
+        [
+          0,
+          12550
+        ]
+      ],
+      "passages_total": 1,
+      "passages_read": 1,
+      "passages_left": 0,
+      "selected_text_sha256": "d66caf91ddf6617a811c9022aa8e5f2b354070b81813b6050f4119b48349f785"
+    },
+    "source_capture_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/14/2026-25385.html",
+    "document_status": "binding",
+    "ai_relevance": "not_relevant",
+    "evidence_quote": "NEDA cites a 25-year power purchase agreement signed in 2025 with Google to supply carbon-free energy from DAEC to Google's cloud and artificial intelligence infrastructure in Iowa.",
+    "assessment_error": null
+  },
+  {
     "id": "alert_41eb4e01a867b879ac522d90",
     "timestamp": "2026-12-12T18:00:59.811850+00:00",
     "alert_schema_version": 2,
@@ -115,162 +486,6 @@
     "ai_relevance": "unassessed",
     "evidence_quote": null,
     "assessment_error": "model content is not a JSON object"
-  },
-  {
-    "id": "alert_aa0b2f33aca655c497d1c396",
-    "timestamp": "2026-12-12T18:00:25.250301+00:00",
-    "alert_schema_version": 2,
-    "source": "US Federal Register (AI Rules & Notices)",
-    "jurisdiction": "United States",
-    "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
-    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
-    "source_queue_priority": 1,
-    "substantive_priority": null,
-    "is_operator_duty_shift": false,
-    "duty_type": "none",
-    "statutory_reference": null,
-    "summary": "Unassessed capture from US Federal Register (AI Rules & Notices): Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
-    "denominator_disclosed": "unassessed",
-    "actionable_trigger": "Review the captured primary document.",
-    "evaluation_method": "unassessed",
-    "model": "qwen4:35b-a3b-q4_K_M",
-    "reviewed": false,
-    "source_sha256": "115dfb5879128a6eb9fe64e3f1d772eb464ef030232b996ed41bf726e90f75d5",
-    "source_text_sha256": "aeb00e0252b119c73610608d39ecce1450a3eb5a4debf45933d63c7097fcd8a7",
-    "assessment_version": 4,
-    "assessment_coverage": {
-      "scope": "unassessed",
-      "selection_status": "not assessed",
-      "selector": "ai-keywords-v2",
-      "text_chars": 434038,
-      "ranges": [],
-      "passages_total": 21,
-      "passages_read": 0,
-      "passages_left": 21,
-      "selected_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    "source_capture_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/11/2026-25225.html",
-    "document_status": "unassessed",
-    "ai_relevance": "unassessed",
-    "evidence_quote": null,
-    "assessment_error": "model HTTP status 503"
-  },
-  {
-    "id": "alert_aea51560bda23b70ea00d3b1",
-    "timestamp": "2026-12-12T18:00:24.657200+00:00",
-    "alert_schema_version": 2,
-    "source": "US Federal Register (Executive Orders)",
-    "jurisdiction": "United States",
-    "title": "Providing an Order of Succession Within the Department of Justice",
-    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25444/providing-an-order-of-succession-within-the-department-of-justice",
-    "source_queue_priority": 1,
-    "substantive_priority": null,
-    "is_operator_duty_shift": false,
-    "duty_type": "none",
-    "statutory_reference": null,
-    "summary": "Unassessed capture from US Federal Register (Executive Orders): Providing an Order of Succession Within the Department of Justice",
-    "denominator_disclosed": "unassessed",
-    "actionable_trigger": "Review the captured primary document.",
-    "evaluation_method": "unassessed",
-    "model": "qwen4:35b-a3b-q4_K_M",
-    "reviewed": false,
-    "source_sha256": "1a134420267883ae490f2a1792318bfa469eaaa47a07559042226f5342483471",
-    "source_text_sha256": "7fc4e2fa74e18255a8949fe51c6704d04a92ffcdfdc426a4414c1b455f005e4b",
-    "assessment_version": 4,
-    "assessment_coverage": {
-      "scope": "unassessed",
-      "selection_status": "not assessed",
-      "selector": "full-text",
-      "text_chars": 3409,
-      "ranges": [],
-      "passages_total": 1,
-      "passages_read": 0,
-      "passages_left": 1,
-      "selected_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    "source_capture_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/14/2026-25444.html",
-    "document_status": "unassessed",
-    "ai_relevance": "unassessed",
-    "evidence_quote": null,
-    "assessment_error": "model HTTP status 503"
-  },
-  {
-    "id": "alert_c5914ad8db9634c0bfc1e073",
-    "timestamp": "2026-12-12T18:00:24.398031+00:00",
-    "alert_schema_version": 2,
-    "source": "US Federal Register (AI Rules & Notices)",
-    "jurisdiction": "United States",
-    "title": "Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major Security-Based Swap Participants, Municipal Advisors, and Nationally Recognized Statistical Rating Organizations; Investment Adviser Recordkeeping Rule",
-    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25395/off-channel-communications-safe-harbor-for-investment-advisers-broker-dealers-security-based-swap",
-    "source_queue_priority": 1,
-    "substantive_priority": null,
-    "is_operator_duty_shift": false,
-    "duty_type": "none",
-    "statutory_reference": null,
-    "summary": "Unassessed capture from US Federal Register (AI Rules & Notices): Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major Security-Based Swap Participants, Municipal Advisors, and Nationally Recognized Statistical Rating Organizations; Investment Adviser Recordkeeping Rule",
-    "denominator_disclosed": "unassessed",
-    "actionable_trigger": "Review the captured primary document.",
-    "evaluation_method": "unassessed",
-    "model": "qwen4:35b-a3b-q4_K_M",
-    "reviewed": false,
-    "source_sha256": "42ccdbdf31bf8a70492b702a3e8db09ede63689814fc74e13107eabf355abe40",
-    "source_text_sha256": "8223eea0ed94cf3ee8c52ec9aa0d77727e69937a5e6af36cef18b06b89806d42",
-    "assessment_version": 4,
-    "assessment_coverage": {
-      "scope": "unassessed",
-      "selection_status": "not assessed",
-      "selector": "ai-keywords-v2",
-      "text_chars": 615013,
-      "ranges": [],
-      "passages_total": 13,
-      "passages_read": 0,
-      "passages_left": 13,
-      "selected_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    "source_capture_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/14/2026-25395.html",
-    "document_status": "unassessed",
-    "ai_relevance": "unassessed",
-    "evidence_quote": null,
-    "assessment_error": "model response lacks text content"
-  },
-  {
-    "id": "alert_a010e0200b29ba6ea0820f6e",
-    "timestamp": "2026-12-12T18:00:11.687512+00:00",
-    "alert_schema_version": 2,
-    "source": "US Federal Register (AI Rules & Notices)",
-    "jurisdiction": "United States",
-    "title": "NextEra Energy Duane Arnold, LLC; Duane Arnold Energy Center; Environmental Assessment and Finding of No Significant Impact",
-    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25385/nextera-energy-duane-arnold-llc-duane-arnold-energy-center-environmental-assessment-and-finding-of",
-    "source_queue_priority": 1,
-    "substantive_priority": null,
-    "is_operator_duty_shift": false,
-    "duty_type": "none",
-    "statutory_reference": null,
-    "summary": "Unassessed capture from US Federal Register (AI Rules & Notices): NextEra Energy Duane Arnold, LLC; Duane Arnold Energy Center; Environmental Assessment and Finding of No Significant Impact",
-    "denominator_disclosed": "unassessed",
-    "actionable_trigger": "Review the captured primary document.",
-    "evaluation_method": "unassessed",
-    "model": "qwen4:35b-a3b-q4_K_M",
-    "reviewed": false,
-    "source_sha256": "2ec0e08fb6c502e1231953c930aebd777b840c3906637afae6dc6f91d24d94fa",
-    "source_text_sha256": "d66caf91ddf6617a811c9022aa8e5f2b354070b81813b6050f4119b48349f785",
-    "assessment_version": 4,
-    "assessment_coverage": {
-      "scope": "unassessed",
-      "selection_status": "not assessed",
-      "selector": "full-text",
-      "text_chars": 12550,
-      "ranges": [],
-      "passages_total": 1,
-      "passages_read": 0,
-      "passages_left": 1,
-      "selected_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    "source_capture_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/14/2026-25385.html",
-    "document_status": "unassessed",
-    "ai_relevance": "unassessed",
-    "evidence_quote": null,
-    "assessment_error": "model HTTP status 500"
   },
   {
     "id": "alert_c51eedbab66ba8c5f5d28406",
@@ -3288,45 +3503,6 @@
     "assessment_error": null
   },
   {
-    "id": "alert_ae04e4ef9641d170b36ae265",
-    "timestamp": "2026-11-18T06:00:59.691715+00:00",
-    "alert_schema_version": 2,
-    "source": "US Federal Register (AI Rules & Notices)",
-    "jurisdiction": "United States",
-    "title": "Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Immigrant Visa Program",
-    "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23370/modernizing-the-labor-market-test-and-improving-protections-for-us-workers-in-the-perm-immigrant",
-    "source_queue_priority": 1,
-    "substantive_priority": null,
-    "is_operator_duty_shift": false,
-    "duty_type": "none",
-    "statutory_reference": null,
-    "summary": "Unassessed capture from US Federal Register (AI Rules & Notices): Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Immigrant Visa Program",
-    "denominator_disclosed": "unassessed",
-    "actionable_trigger": "Review the captured primary document.",
-    "evaluation_method": "unassessed",
-    "model": "qwen3.8:latest",
-    "reviewed": false,
-    "source_sha256": "cf2c5b44c182429ac30e1181e413d6018ad47a53163f784d9db3a9ee520521af",
-    "source_text_sha256": "d134cefcac07d00b40390a842c54e2f6fb6ac3ff602d4702eb443846baa20719",
-    "assessment_version": 4,
-    "assessment_coverage": {
-      "scope": "unassessed",
-      "selection_status": "not assessed",
-      "selector": "ai-keywords-v2",
-      "text_chars": 713503,
-      "ranges": [],
-      "passages_total": 25,
-      "passages_read": 0,
-      "passages_left": 25,
-      "selected_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    "source_capture_url": "https://www.federalregister.gov/documents/full_text/html/2026/11/17/2026-23370.html",
-    "document_status": "unassessed",
-    "ai_relevance": "unassessed",
-    "evidence_quote": null,
-    "assessment_error": "supporting quote is absent from the selected source ranges"
-  },
-  {
     "id": "alert_65f5c82bdc73a61b453cc34e",
     "timestamp": "2026-11-18T06:00:46.390703+00:00",
     "alert_schema_version": 2,
@@ -4780,45 +4956,6 @@
     "ai_relevance": "relevant",
     "evidence_quote": "Notice is hereby given pursuant to the Antitrust Procedures and Penalties Act, 15 U.S.C. 16(b)-(h) , that a proposed Final Judgment, Stipulation, and Competitive Impact Statement have been filed with the United States District Court for the Middle District of North Carolina in United States of America, et al. v. RealPage, Inc., et al., Civil Action No. 1:24-cv-00710.",
     "assessment_error": null
-  },
-  {
-    "id": "alert_09670cd3c458d8e52bcffd9d",
-    "timestamp": "2026-11-13T06:02:03.428611+00:00",
-    "alert_schema_version": 2,
-    "source": "US Federal Register (AI Rules & Notices)",
-    "jurisdiction": "United States",
-    "title": "Self-Regulatory Organizations; NYSE American LLC; Notice of Filing of a Proposed Rule Change To Permit the Listing of Binary KPI Options",
-    "url": "https://www.federalregister.gov/documents/2026/09/18/2026-19132/self-regulatory-organizations-nyse-american-llc-notice-of-filing-of-a-proposed-rule-change-to-permit",
-    "source_queue_priority": 1,
-    "substantive_priority": null,
-    "is_operator_duty_shift": false,
-    "duty_type": "none",
-    "statutory_reference": null,
-    "summary": "Unassessed capture from US Federal Register (AI Rules & Notices): Self-Regulatory Organizations; NYSE American LLC; Notice of Filing of a Proposed Rule Change To Permit the Listing of Binary KPI Options",
-    "denominator_disclosed": "unassessed",
-    "actionable_trigger": "Review the captured primary document.",
-    "evaluation_method": "unassessed",
-    "model": "qwen3.8:latest",
-    "reviewed": false,
-    "source_sha256": "817c2c9d496192d8816227283231a95c243b5d5675b9e6490f77ceb2c15a2ca2",
-    "source_text_sha256": "0aff3662a1b0579999225fdf011dec3b1e833d68b29867bafe107acd1ce289d4",
-    "assessment_version": 4,
-    "assessment_coverage": {
-      "scope": "unassessed",
-      "selection_status": "not assessed",
-      "selector": "ai-keywords-v2",
-      "text_chars": 122462,
-      "ranges": [],
-      "passages_total": 11,
-      "passages_read": 0,
-      "passages_left": 11,
-      "selected_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    "source_capture_url": "https://www.federalregister.gov/documents/full_text/html/2026/09/18/2026-19132.html",
-    "document_status": "unassessed",
-    "ai_relevance": "unassessed",
-    "evidence_quote": null,
-    "assessment_error": "supporting quote is absent from the selected source ranges"
   },
   {
     "id": "alert_853e80c4187d16fa0113c104",

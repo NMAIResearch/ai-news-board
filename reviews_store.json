@@ -37094,7 +37094,7 @@
   "label_source": "machine"
  },
  "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/": {
-  "denominator_stated": "Y",
+  "denominator_stated": "partial",
   "auto_labelled": true,
   "auto_labelled_by": "gemma4:12b",
   "label_evidence": "model read all 8 figure-sentence(s); 1 of 8 figure-sentence(s) matched a base cue",
@@ -39011,13 +39011,13 @@
   "label_source": "machine"
  },
  "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/": {
-  "denominator_stated": "N",
+  "denominator_stated": "?",
   "auto_labelled": true,
   "auto_labelled_by": "gemma4:12b",
-  "label_evidence": "model read all 22 figure-sentence(s); 0 of 22 figure-sentence(s) matched a base cue",
-  "evidence_method": "local-model",
+  "label_evidence": "model returned an invalid denominator label",
+  "evidence_method": "unassessed",
   "evidence_coverage": {
-   "seen": 22,
+   "seen": 0,
    "total": 22
   },
   "label_schema_version": 2,
@@ -39971,15 +39971,15 @@
   "denominator_stated": "N",
   "auto_labelled": true,
   "auto_labelled_by": "gemma4:12b",
-  "label_evidence": "model read all 14 figure-sentence(s); 1 of 14 figure-sentence(s) matched a base cue",
+  "label_evidence": "model read all 15 figure-sentence(s); 1 of 15 figure-sentence(s) matched a base cue",
   "evidence_method": "local-model",
   "evidence_coverage": {
-   "seen": 14,
-   "total": 14
+   "seen": 15,
+   "total": 15
   },
   "label_schema_version": 2,
   "content_hash": "8174d68ac866e0a192776a8d2a8a6eb804787dcc50b72da8d0045ab71d326583",
-  "evidence_hash": "61723d839ca0a4907762b4c1293990dae7fc0227535698ce7ca9ab0d2c7b2cf1",
+  "evidence_hash": "ca1ce550911f088d83e905a4c536e03eca9cddd07a8d6927140c2c63040cfe94",
   "reviewed": false,
   "label_source": "machine"
  },
@@ -40406,7 +40406,7 @@
   "label_source": "machine"
  },
  "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/": {
-  "denominator_stated": "N",
+  "denominator_stated": "partial",
   "auto_labelled": true,
   "auto_labelled_by": "gemma4:12b",
   "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
@@ -40776,6 +40776,70 @@
   "label_schema_version": 2,
   "content_hash": "7237592cccd224c1de7a4933fb3f6464ca36f6e6d0d8c612f88e3ad89e7ee24a",
   "evidence_hash": "96aef54b11ba628d03d6a5c2a1ac0acf202da46bf6a2bac2b1ca5c994c18d09b",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 2,
+   "total": 2
+  },
+  "label_schema_version": 2,
+  "content_hash": "6adb91da84851a091bb4da5ef7eedcaef6488320b9ba408754938b3af100235e",
+  "evidence_hash": "f0c7e962cc995e2cb8be3eb0d1511ed78a4b1b7c1d0cbe46784bbc0d57b9381c",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/": {
+  "denominator_stated": "Y",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 1,
+   "total": 1
+  },
+  "label_schema_version": 2,
+  "content_hash": "d316454c1b06c89d9fad165080467f1801d382c177d2891f7693c76b793e52d3",
+  "evidence_hash": "e55285f07e21c35fe2601cc12f85709a0693a1fe2353eba74ce3157d32f46fb7",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/": {
+  "denominator_stated": "Y",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 2,
+   "total": 2
+  },
+  "label_schema_version": 2,
+  "content_hash": "36533f579d2234bf1a5e0204c3adf02f6e01ae96df8fb24e9faf6699ffc62a28",
+  "evidence_hash": "0043ff970e16d584fd2650440d17675fc528ad7d5b9192a8e08bc0c6e3502b7c",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games": {
+  "denominator_stated": "Y",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 2,
+   "total": 2
+  },
+  "label_schema_version": 2,
+  "content_hash": "6e3867dcc41f46718629dfeb77993cbd4e8aecf2327f38d8851bb2652c8adbc6",
+  "evidence_hash": "ecfdcd9b286f123dbb6135dc42b1e234aedff7ee2a630e18232c6a3e4b3c8211",
   "reviewed": false,
   "label_source": "machine"
  }
