@@ -1,43 +1,138 @@
 {
- "fetched": "2026-12-13 18:20 UTC",
+ "fetched": "2026-12-14 18:20 UTC",
  "items": [
   {
-   "entity": "",
-   "headline": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-   "date": "Thu, 10 Dec 2026",
+   "entity": "Google",
+   "headline": "Google’s new Gemini agent takes on Muse and Instinct",
+   "date": "Mon, 14 Dec 2026",
    "topic": "",
    "claim_type": "unclassified",
-   "denominator_stated": "partial",
+   "denominator_stated": "n/a",
    "reviewed": false,
    "sources": [
     {
      "name": "techcrunch.com",
-     "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+     "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
      "source_type": "trade-press",
      "source_tier": 3
     }
    ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 6 figure-sentence(s); 0 of 6 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 6,
-    "total": 6
-   },
-   "label_schema_version": 2,
-   "content_hash": "d5cc9f9f506ff52bba61e84b2167952ee749eb22468c35ca54c8e1e16e4c4d1a",
-   "evidence_hash": "86145d34befd7300d464246b42f1fc20d5003e01c274cd3d8f9981d028ffea76",
-   "label_source": "machine",
    "rating": "ok",
+   "evidence_method": "rule",
+   "evidence_coverage": {
+    "seen": 0,
+    "total": 0
+   },
+   "label_evidence": "no figure in 3521 chars of article text",
+   "content_hash": "d4290b40201dc6d178b69c7a7c0f59597a9ac2b2546806867464e4b2161ffa8a",
+   "evidence_hash": "38c6e2e0729b4c6a1e492a00af2a4cf4bdaaa02c3498d5461b9896a97063507b",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "label_source": "machine",
    "mentions": [
     {
-     "name": "Nvidia",
-     "count": 3
+     "name": "Google",
+     "count": 9
     },
     {
-     "name": "Anthropic",
+     "name": "Nvidia",
+     "count": 2
+    },
+    {
+     "name": "OpenAI",
      "count": 1
+    },
+    {
+     "name": "Microsoft",
+     "count": 1
+    },
+    {
+     "name": "Amazon",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "Google",
+   "entity_basis": "headline"
+  },
+  {
+   "entity": "Apple",
+   "headline": "In 2027, Apple could launch smart glasses and so many iPhones",
+   "date": "Sun, 13 Dec 2026",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "N",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "techcrunch.com",
+     "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 2,
+    "total": 2
+   },
+   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
+   "content_hash": "60b178194bdb87db5e4c6289be27ba545576035c3858057d97fce83ef5cb4309",
+   "evidence_hash": "1211db23cd21c3f5d23913d3755b1e6e88c753c4796bb05e4f3203020b160540",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "Apple",
+     "count": 12
+    },
+    {
+     "name": "Google",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "Apple",
+   "entity_basis": "headline"
+  },
+  {
+   "entity": "Anthropic",
+   "headline": "Claude users’ biggest request is AI safety",
+   "date": "Sun, 13 Dec 2026",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "Y",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "techcrunch.com",
+     "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 11,
+    "total": 11
+   },
+   "label_evidence": "model read all 11 figure-sentence(s); 1 of 11 figure-sentence(s) matched a base cue",
+   "content_hash": "f01f7f7d996970aad118536b8b057c4a68228494079ba7d141138608f9b2460f",
+   "evidence_hash": "351b0c56cbcfa3f9a6f0a1d77d8e89acae9c69232c57ffaf1e89d0ff23195d3f",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "Anthropic",
+     "count": 14
+    },
+    {
+     "name": "Nvidia",
+     "count": 2
     },
     {
      "name": "Google",
@@ -48,12 +143,12 @@
      "count": 1
     },
     {
-     "name": "Salesforce",
+     "name": "Amazon",
      "count": 1
     }
    ],
-   "publisher_topic": "Index Ventures",
-   "entity_basis": "unresolved"
+   "publisher_topic": "Anthropic",
+   "entity_basis": "product:Claude"
   },
   {
    "entity": "",
@@ -71,19 +166,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 2,
     "total": 2
    },
-   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "6adb91da84851a091bb4da5ef7eedcaef6488320b9ba408754938b3af100235e",
    "evidence_hash": "f0c7e962cc995e2cb8be3eb0d1511ed78a4b1b7c1d0cbe46784bbc0d57b9381c",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Nvidia",
@@ -125,19 +220,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 1,
     "total": 1
    },
-   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "d316454c1b06c89d9fad165080467f1801d382c177d2891f7693c76b793e52d3",
    "evidence_hash": "e55285f07e21c35fe2601cc12f85709a0693a1fe2353eba74ce3157d32f46fb7",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Google",
@@ -167,19 +262,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 2,
     "total": 2
    },
-   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "36533f579d2234bf1a5e0204c3adf02f6e01ae96df8fb24e9faf6699ffc62a28",
    "evidence_hash": "0043ff970e16d584fd2650440d17675fc528ad7d5b9192a8e08bc0c6e3502b7c",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Google",
@@ -356,37 +451,131 @@
    "entity_basis": "unresolved"
   },
   {
-   "entity": "xAI",
-   "headline": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-   "date": "Fri, 11 Dec 2026",
+   "entity": "Apple",
+   "headline": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+   "date": "2026-12-14T12:37",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "n/a",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "theverge.com",
+     "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "rule",
+   "evidence_coverage": {
+    "seen": 0,
+    "total": 0
+   },
+   "label_evidence": "no figure in 5031 chars of article text",
+   "content_hash": "419f1dbd8e8b7bf6f9cff7b41cdd54b095a9b83c3a1a7f7a094224a74116f22f",
+   "evidence_hash": "90ee97456595aafd7afc6c1216bebb7487c01df2aefde963459377bc12920344",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "Apple",
+     "count": 24
+    },
+    {
+     "name": "OpenAI",
+     "count": 1
+    },
+    {
+     "name": "Google",
+     "count": 1
+    },
+    {
+     "name": "Microsoft",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "Apple",
+   "entity_basis": "headline"
+  },
+  {
+   "entity": "Google DeepMind",
+   "headline": "Gemini AI is getting a Muse-like agentic makeover",
+   "date": "2026-12-14T11:49",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "n/a",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "theverge.com",
+     "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "rule",
+   "evidence_coverage": {
+    "seen": 0,
+    "total": 0
+   },
+   "label_evidence": "no figure in 2961 chars of article text",
+   "content_hash": "c24dcb4e5ac8870154927039283969932be0478c01e256beeac705aa443a30c1",
+   "evidence_hash": "75f44f5ae6c8ee510e97bb28ac8bf2ab481fe0cd46f4add759fc24dbdae00d47",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "Google",
+     "count": 14
+    },
+    {
+     "name": "Meta",
+     "count": 3
+    }
+   ],
+   "publisher_topic": "Google",
+   "entity_basis": "product:Gemini"
+  },
+  {
+   "entity": "Meta",
+   "headline": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+   "date": "2026-12-14T10:40",
    "topic": "",
    "claim_type": "unclassified",
    "denominator_stated": "N",
    "reviewed": false,
    "sources": [
     {
-     "name": "techcrunch.com",
-     "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+     "name": "theverge.com",
+     "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
      "source_type": "trade-press",
      "source_tier": 3
     }
    ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
+   "rating": "ok",
    "evidence_method": "local-model",
    "evidence_coverage": {
-    "seen": 2,
-    "total": 2
+    "seen": 3,
+    "total": 3
    },
+   "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
+   "content_hash": "1b7127af9ea947684f237345a1114666b689e7628914566867b2ecbff3b54907",
+   "evidence_hash": "d5a6b973b814e7ccfa8c81b1e8d161f58cc3df759cd3a188df2a5082528bca27",
    "label_schema_version": 2,
-   "content_hash": "12c5113518d6462b64ffeb00f2426a54fb72eb5e05e45589101dda73c6f769de",
-   "evidence_hash": "671874e53d66183420335784859f62a65d46bfa7becfb97b1d901bc5ed630229",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
-   "rating": "ok",
    "mentions": [
     {
-     "name": "Nvidia",
+     "name": "Meta",
+     "count": 8
+    },
+    {
+     "name": "Anthropic",
      "count": 3
     },
     {
@@ -394,62 +583,45 @@
      "count": 2
     },
     {
-     "name": "Google",
-     "count": 1
-    },
-    {
-     "name": "Microsoft",
+     "name": "Amazon",
      "count": 1
     }
    ],
-   "publisher_topic": "data centers",
-   "entity_basis": "tag"
+   "publisher_topic": "Copyright",
+   "entity_basis": "headline"
   },
   {
    "entity": "",
-   "headline": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-   "date": "Fri, 11 Dec 2026",
+   "headline": "Stack Overflow’s boss insists it isn’t dying",
+   "date": "2026-12-14T10:05",
    "topic": "",
    "claim_type": "unclassified",
-   "denominator_stated": "partial",
+   "denominator_stated": "N",
    "reviewed": false,
    "sources": [
     {
-     "name": "techcrunch.com",
-     "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+     "name": "theverge.com",
+     "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
      "source_type": "trade-press",
      "source_tier": 3
     }
    ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 7 figure-sentence(s); 0 of 7 figure-sentence(s) matched a base cue",
+   "rating": "ok",
    "evidence_method": "local-model",
    "evidence_coverage": {
-    "seen": 7,
-    "total": 7
+    "seen": 13,
+    "total": 13
    },
+   "label_evidence": "model read all 13 figure-sentence(s); 1 of 13 figure-sentence(s) matched a base cue",
+   "content_hash": "3c1d0e7be80da03af9f7db36b57008dfe98c840f19a69592347db46d22ffdcdc",
+   "evidence_hash": "35b510099543125466c36dec927481428d6f3cf85719b00ab06ed3ef00585794",
    "label_schema_version": 2,
-   "content_hash": "4439fd47be0245edbf6fa7acb54d65169c6ad65128aeb7691567e37a45e29e3d",
-   "evidence_hash": "77b8f4ae217abc8ae2699c298122276e4b20b68ddd9896bbd4fa8020ce77f391",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
-   "rating": "ok",
-   "mentions": [
-    {
-     "name": "Nvidia",
-     "count": 4
-    },
-    {
-     "name": "Google",
-     "count": 2
-    },
-    {
-     "name": "Microsoft",
-     "count": 2
-    }
-   ],
-   "publisher_topic": "data centers",
-   "entity_basis": "unresolved"
+   "mentions": [],
+   "publisher_topic": "Anthropic",
+   "entity_basis": "tags-name-2-orgs"
   },
   {
    "entity": "",
@@ -467,19 +639,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 2,
     "total": 2
    },
-   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "6e3867dcc41f46718629dfeb77993cbd4e8aecf2327f38d8851bb2652c8adbc6",
    "evidence_hash": "ecfdcd9b286f123dbb6135dc42b1e234aedff7ee2a630e18232c6a3e4b3c8211",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Amazon",
@@ -492,7 +664,7 @@
   {
    "entity": "OpenAI",
    "headline": "OpenAI’s new water and power numbers are missing the big picture",
-   "date": "2026-12-12T12:24",
+   "date": "2026-12-14T10:16",
    "topic": "",
    "claim_type": "unclassified",
    "denominator_stated": "Y",
@@ -689,182 +861,6 @@
    "entity_basis": "headline"
   },
   {
-   "entity": "",
-   "headline": "The minimalist phones are starting to figure it out",
-   "date": "2026-12-10T20:02",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "N",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "theverge.com",
-     "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 2,
-    "total": 2
-   },
-   "label_schema_version": 2,
-   "content_hash": "2a13baea9d49e4572310bb50e56995107b96b28904239ec36c982b8766f6f86d",
-   "evidence_hash": "205296398420757f6ee1bed6d857e772b3160d921b31a9031df5f0b02b668919",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [
-    {
-     "name": "Google",
-     "count": 1
-    },
-    {
-     "name": "Meta",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "Phones",
-   "entity_basis": "unresolved"
-  },
-  {
-   "entity": "Meta",
-   "headline": "Meta’s Muse Charm is a little too cute",
-   "date": "2026-12-10T17:08",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "N",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "theverge.com",
-     "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 3,
-    "total": 3
-   },
-   "label_schema_version": 2,
-   "content_hash": "7c981529b346196e7907af6841d7156261b7e4bfb23c96ac607f60456e69e579",
-   "evidence_hash": "b74c6e69bc5e5b427e31f22b0e7d592de3f551c55fee43175665e0175b1acd72",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [
-    {
-     "name": "Meta",
-     "count": 13
-    },
-    {
-     "name": "Google",
-     "count": 2
-    },
-    {
-     "name": "Apple",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "Meta",
-   "entity_basis": "headline"
-  },
-  {
-   "entity": "Nvidia",
-   "headline": "Elizabeth Warren is sharpening her knives for the AI industry",
-   "date": "2026-12-11T09:24",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "N",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "theverge.com",
-     "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 1,
-    "total": 1
-   },
-   "label_schema_version": 2,
-   "content_hash": "048c0ebcfb36d51236c325cbc89284a4ed9e4cb9a8f4f383aa9fae90ade95095",
-   "evidence_hash": "63cb4e14b892eb0f54808f6fc8e874273c1ab8c1f4c24c765351a566e4463605",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [
-    {
-     "name": "Nvidia",
-     "count": 19
-    },
-    {
-     "name": "Anthropic",
-     "count": 1
-    },
-    {
-     "name": "Google",
-     "count": 1
-    },
-    {
-     "name": "Microsoft",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "Nvidia",
-   "entity_basis": "tag"
-  },
-  {
-   "entity": "",
-   "headline": "After outcry, Chamberlain decides it doesn’t own your data",
-   "date": "2026-12-11T04:07",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "N",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "theverge.com",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 1,
-    "total": 1
-   },
-   "label_schema_version": 2,
-   "content_hash": "78448a3c28272b773b53a806a22bbce9c8cff66f9fc3c1b274dd8625bd5daf1c",
-   "evidence_hash": "7048affa23c6ff124727211a15152296220e3f584e23dc771b4d32ba240d60d4",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [
-    {
-     "name": "Google",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "",
-   "entity_basis": "unresolved"
-  },
-  {
    "entity": "xAI",
    "headline": "New York Times sues SpaceX to stop Grok from stealing news in real time",
    "date": "Tue, 08 Dec 2026",
@@ -955,6 +951,109 @@
    ],
    "publisher_topic": "",
    "entity_basis": "headline"
+  },
+  {
+   "entity": "Google DeepMind",
+   "headline": "The free Gemini Agent begins rolling out in Gemini app today",
+   "date": "Mon, 14 Dec 2026",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "n/a",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "arstechnica.com",
+     "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "rule",
+   "evidence_coverage": {
+    "seen": 0,
+    "total": 0
+   },
+   "label_evidence": "no figure in 4584 chars of article text",
+   "content_hash": "24504a9de928cc13f63636c72e89ec1434df6b28436bd5fb1a311e973c3067cc",
+   "evidence_hash": "ac4a432f45e69c9fe62fd355569dacf63a2af2fe2a2fbb447d713b9b973f9174",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "Google",
+     "count": 11
+    },
+    {
+     "name": "OpenAI",
+     "count": 1
+    },
+    {
+     "name": "Meta",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "",
+   "entity_basis": "product:Gemini"
+  },
+  {
+   "entity": "",
+   "headline": "AI vultures devour remains of bankrupt companies and feast on employee data",
+   "date": "Mon, 14 Dec 2026",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "N",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "arstechnica.com",
+     "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 7,
+    "total": 7
+   },
+   "label_evidence": "model read all 7 figure-sentence(s); 0 of 7 figure-sentence(s) matched a base cue",
+   "content_hash": "5af606ece2078642ec60ced3c84bb59fb3a0b6046d7eb97bd11a5a16bb024231",
+   "evidence_hash": "00cfbdf95a8bd3903c52a31c5ca7406ab665dc0ba23b0b1f3c371bd50e45d0ef",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "FTC",
+     "count": 14
+    },
+    {
+     "name": "Google",
+     "count": 11
+    },
+    {
+     "name": "Microsoft",
+     "count": 2
+    },
+    {
+     "name": "OpenAI",
+     "count": 1
+    },
+    {
+     "name": "Anthropic",
+     "count": 1
+    },
+    {
+     "name": "Meta",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "",
+   "entity_basis": "unresolved"
   },
   {
    "entity": "Amazon",
@@ -1159,416 +1258,6 @@
   },
   {
    "entity": "",
-   "headline": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
-   "date": "Tue, 08 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "N",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "arstechnica.com",
-     "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 4 figure-sentence(s); 0 of 4 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 4,
-    "total": 4
-   },
-   "label_schema_version": 2,
-   "content_hash": "1f339d869fd42c9109cc74a250ab36c5249575593be1a578522b450bb4c8aaf5",
-   "evidence_hash": "867c42a860223faf4c9f9e1cb4b3bea1b409d652f8fd9a319963c7ee9044b5df",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [],
-   "publisher_topic": "",
-   "entity_basis": "unresolved"
-  },
-  {
-   "entity": "Google",
-   "headline": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-   "date": "Tue, 08 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "N",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "arstechnica.com",
-     "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 16 figure-sentence(s); 0 of 16 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 16,
-    "total": 16
-   },
-   "label_schema_version": 2,
-   "content_hash": "077b9d87319b20bfe50b7f74f7cbedff8473ef37d75169b9ff5744ed7823b55b",
-   "evidence_hash": "9139eed02c34428a09de468e7c7ac8ff6f2be055761e871313e3b37b4d2fe86f",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [
-    {
-     "name": "Google",
-     "count": 21
-    },
-    {
-     "name": "OpenAI",
-     "count": 1
-    },
-    {
-     "name": "Nvidia",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "",
-   "entity_basis": "headline"
-  },
-  {
-   "entity": "Google DeepMind",
-   "headline": "Easing power grid congestion",
-   "date": "Fri, 11 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "partial",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "deepmind.google",
-     "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-     "source_type": "vendor-own",
-     "source_tier": 5
-    }
-   ],
-   "rating": "trusted",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 3,
-    "total": 3
-   },
-   "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
-   "content_hash": "b3c47aa67270b2d11405c55d04ec04e4d0389566f84b6979ee3bd29dc43d8ae9",
-   "evidence_hash": "28a346e4a8589baade771d4f7305432d1a3dbbc9894005c45a7e2530ad660c16",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_source": "machine",
-   "mentions": [],
-   "publisher_topic": "",
-   "entity_basis": "site"
-  },
-  {
-   "entity": "Google DeepMind",
-   "headline": "Accurate, robust transcription for real-world audio",
-   "date": "Thu, 10 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "N",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "deepmind.google",
-     "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-     "source_type": "vendor-own",
-     "source_tier": 5
-    }
-   ],
-   "rating": "trusted",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 15,
-    "total": 15
-   },
-   "label_evidence": "model read all 15 figure-sentence(s); 1 of 15 figure-sentence(s) matched a base cue",
-   "content_hash": "8174d68ac866e0a192776a8d2a8a6eb804787dcc50b72da8d0045ab71d326583",
-   "evidence_hash": "ca1ce550911f088d83e905a4c536e03eca9cddd07a8d6927140c2c63040cfe94",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_source": "machine",
-   "mentions": [
-    {
-     "name": "Meta",
-     "count": 2
-    }
-   ],
-   "publisher_topic": "None",
-   "entity_basis": "site"
-  },
-  {
-   "entity": "Google DeepMind",
-   "headline": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-   "date": "Thu, 10 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "n/a",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "deepmind.google",
-     "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-     "source_type": "vendor-own",
-     "source_tier": 5
-    }
-   ],
-   "rating": "trusted",
-   "evidence_method": "rule",
-   "evidence_coverage": {
-    "seen": 0,
-    "total": 0
-   },
-   "label_evidence": "no figure in 21 chars of article text",
-   "content_hash": "90387301cd40462827f007d5a127401749acf2e44e860c4555e07b5e7aa2b511",
-   "evidence_hash": "ed74951cb868bee55689249285a9fa20c88154f4ff438f76862f80dc73eda762",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "label_source": "machine",
-   "mentions": [],
-   "publisher_topic": "",
-   "entity_basis": "site"
-  },
-  {
-   "entity": "Google DeepMind",
-   "headline": "Nano Banana 3 brings precise creative control to your images",
-   "date": "Tue, 08 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "?",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "deepmind.google",
-     "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-     "source_type": "vendor-own",
-     "source_tier": 5
-    }
-   ],
-   "rating": "trusted",
-   "evidence_method": "unassessed",
-   "evidence_coverage": {
-    "seen": 0,
-    "total": 22
-   },
-   "label_evidence": "model returned an invalid denominator label",
-   "content_hash": "4e2be55576de78f8b40efdfbd4508fdde5b55592487efdb94796825015ca8cef",
-   "evidence_hash": "c400bef6cc22474eb5611483eae20adeb1f180f5c508ee0dd998a4fafbe5658c",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_source": "machine",
-   "mentions": [
-    {
-     "name": "Meta",
-     "count": 2
-    }
-   ],
-   "publisher_topic": "None",
-   "entity_basis": "site"
-  },
-  {
-   "entity": "Google DeepMind",
-   "headline": "CellGemma: Predicting cell responses to help accelerate cancer research",
-   "date": "Tue, 01 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "partial",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "deepmind.google",
-     "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-     "source_type": "vendor-own",
-     "source_tier": 5
-    }
-   ],
-   "rating": "trusted",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 8,
-    "total": 8
-   },
-   "label_evidence": "model read all 8 figure-sentence(s); 1 of 8 figure-sentence(s) matched a base cue",
-   "content_hash": "751c3a510963e9a7df10138b427f6a03632700e1e87a9a97c9cbe22d0b747aa3",
-   "evidence_hash": "e27cbbc7be945739bd760deaa4a07d4a1c14b6ec3ff49cddf650e7041431d5cb",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_source": "machine",
-   "mentions": [
-    {
-     "name": "Meta",
-     "count": 2
-    },
-    {
-     "name": "Hugging Face",
-     "count": 2
-    }
-   ],
-   "publisher_topic": "None",
-   "entity_basis": "site"
-  },
-  {
-   "entity": "Google",
-   "headline": "Accurate scientific data curation and citation verification with Google Antigravity",
-   "date": "Tue, 01 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "Y",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "deepmind.google",
-     "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-     "source_type": "vendor-own",
-     "source_tier": 5
-    }
-   ],
-   "rating": "trusted",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 21,
-    "total": 21
-   },
-   "label_evidence": "model read all 21 figure-sentence(s); 3 of 21 figure-sentence(s) matched a base cue",
-   "content_hash": "f4acee477428b76b8d2f417254c1afbc51e88977d78e2a0d410c2977345408e5",
-   "evidence_hash": "1f38a80fd60d874ff991196a569275d5cd00e0af0555ef6436a97419e6a4f8fc",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_source": "machine",
-   "mentions": [
-    {
-     "name": "OpenAI",
-     "count": 1
-    },
-    {
-     "name": "Meta",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "",
-   "entity_basis": "headline"
-  },
-  {
-   "entity": "Google",
-   "headline": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-   "date": "Tue, 24 Nov 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "n/a",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "deepmind.google",
-     "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-     "source_type": "vendor-own",
-     "source_tier": 5
-    }
-   ],
-   "rating": "trusted",
-   "evidence_method": "rule",
-   "evidence_coverage": {
-    "seen": 0,
-    "total": 0
-   },
-   "label_evidence": "no figure in 80 chars of article text",
-   "content_hash": "4691d7668e66cbfc7f2de97a9f6401da0173bc6b9e46d538aa15865d2ccac002",
-   "evidence_hash": "3e67de6cdc5c2744f65c0f3b492a6587b81146a42b4a867d4dd89039470139c9",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "label_source": "machine",
-   "mentions": [],
-   "publisher_topic": "",
-   "entity_basis": "headline"
-  },
-  {
-   "entity": "Google DeepMind",
-   "headline": "Finding faster quantum algorithms with agents and formal verification",
-   "date": "Mon, 23 Nov 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "n/a",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "deepmind.google",
-     "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-     "source_type": "vendor-own",
-     "source_tier": 5
-    }
-   ],
-   "rating": "trusted",
-   "evidence_method": "rule",
-   "evidence_coverage": {
-    "seen": 0,
-    "total": 0
-   },
-   "label_evidence": "no figure in 104 chars of article text",
-   "content_hash": "54fb7644495930cef114742054744c2f96fcecbca5b993bff547215011f995fb",
-   "evidence_hash": "e74f482d3be4f4df266452a6de776b1d7594cabc8ba1a960c04f32c0a61eec58",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "label_source": "machine",
-   "mentions": [],
-   "publisher_topic": "",
-   "entity_basis": "site"
-  },
-  {
-   "entity": "Google DeepMind",
-   "headline": "Introducing Gemini 4 Neon",
-   "date": "Wed, 18 Nov 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "Y",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "deepmind.google",
-     "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-     "source_type": "vendor-own",
-     "source_tier": 5
-    }
-   ],
-   "rating": "trusted",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 27,
-    "total": 27
-   },
-   "label_evidence": "model read all 27 figure-sentence(s); 3 of 27 figure-sentence(s) matched a base cue",
-   "content_hash": "6652777678bf9126f5c0003bfc37e86629ed0ae1dfbb6601cbe2f6c7d6f67c9f",
-   "evidence_hash": "15be8c087ebd85a8e2e6a135c99c9026dce11757021ac8541f0743396cca4150",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_source": "machine",
-   "mentions": [
-    {
-     "name": "Meta",
-     "count": 2
-    },
-    {
-     "name": "SEC",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "None",
-   "entity_basis": "product:Gemini"
-  },
-  {
-   "entity": "",
    "headline": "Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Systems",
    "date": "Mon, 07 Dec 2026",
    "topic": "",
@@ -1650,6 +1339,48 @@
    ],
    "publisher_topic": "",
    "entity_basis": "site:no-subject"
+  },
+  {
+   "entity": "CMA",
+   "headline": "CMA orders Meta to allow rival AI agents access to WhatsApp",
+   "date": "2026-12-14T18:11",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "N",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "gov.uk",
+     "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+     "source_type": "primary-record",
+     "source_tier": 1
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 2,
+    "total": 2
+   },
+   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
+   "content_hash": "52f8e0ffc12f3b7e522481060cdf886fa28daa44bec3bccbc4514e22625fa62d",
+   "evidence_hash": "add5796b3f69c2c1a22d01dbedf889db97ad9ab84fd4201c14d42175e1c60b40",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "CMA",
+     "count": 28
+    },
+    {
+     "name": "Meta",
+     "count": 15
+    }
+   ],
+   "publisher_topic": "",
+   "entity_basis": "headline"
   },
   {
    "entity": "CMA",
@@ -1800,6 +1531,43 @@
    "entity_basis": "unresolved"
   },
   {
+   "entity": "Nvidia",
+   "headline": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
+   "date": "Sun, 13 Dec 2026",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "n/a",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "cset.georgetown.edu",
+     "url": "https://cset.georgetown.edu/article/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china/",
+     "source_type": "independent",
+     "source_tier": 2
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "rule",
+   "evidence_coverage": {
+    "seen": 0,
+    "total": 0
+   },
+   "label_evidence": "no figure in 965 chars of article text",
+   "content_hash": "a6d25f75720c25adef710121555a8460fb495d93990cc40e614133ef476918ce",
+   "evidence_hash": "f441c815ac072a0096fa6f2eb81cd5d50566382482c8309139aaa7cc068cc985",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "Nvidia",
+     "count": 4
+    }
+   ],
+   "publisher_topic": "China",
+   "entity_basis": "headline"
+  },
+  {
    "entity": "",
    "headline": "From global regulation to ‘kill switch’: five ways the world could rein in AI",
    "date": "Fri, 04 Dec 2026",
@@ -1939,39 +1707,35 @@
   },
   {
    "entity": "",
-   "headline": "Data centers full of U.S. chips are serving Chinese AI models–undermining Trump’s tech ambitions",
-   "date": "Sat, 21 Nov 2026",
+   "headline": "Same Gig, Different Pay: How Algorithmic Wage Experiments Destabilize Nursing",
+   "date": "Mon, 14 Dec 2026",
    "topic": "",
    "claim_type": "unclassified",
-   "denominator_stated": "n/a",
+   "denominator_stated": "Y",
    "reviewed": false,
    "sources": [
     {
-     "name": "cset.georgetown.edu",
-     "url": "https://cset.georgetown.edu/article/data-centers-full-of-u-s-chips-are-serving-chinese-ai-models-undermining-trumps-tech-ambitions/",
+     "name": "ainowinstitute.org",
+     "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
      "source_type": "independent",
      "source_tier": 2
     }
    ],
-   "auto_labelled": true,
-   "label_evidence": "no figure in 1370 chars of article text",
-   "evidence_method": "rule",
-   "evidence_coverage": {
-    "seen": 0,
-    "total": 0
-   },
-   "label_schema_version": 2,
-   "content_hash": "a7ef4f5209324e619845d249c19d806a5c1fd13f2b911bd8f8f1ce259085dc64",
-   "evidence_hash": "6f5fa8d5ee9a83a7d187d2a449426379fe19ead0f1e285426c9e6a64ae6321a7",
-   "label_source": "machine",
    "rating": "ok",
-   "mentions": [
-    {
-     "name": "Nvidia",
-     "count": 3
-    }
-   ],
-   "publisher_topic": "China",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 269,
+    "total": 269
+   },
+   "label_evidence": "model read all 269 figure-sentence(s); 29 of 269 figure-sentence(s) matched a base cue",
+   "content_hash": "76ba9a5f7c4e7db75bca9bae7e54a4faf28b116a35c3323963b15ad7f9ed6d17",
+   "evidence_hash": "bc3304cda2ece56bc1f4ae4c9c49dc9c3aa7b49d1a78145942d78f5fc9e51bae",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [],
+   "publisher_topic": "",
    "entity_basis": "unresolved"
   },
   {
@@ -2265,47 +2029,6 @@
    "entity_basis": "headline"
   },
   {
-   "entity": "Nvidia",
-   "headline": "Huang on the Hill: Could we see tighter tech regulation?",
-   "date": "Thu, 03 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "n/a",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "ainowinstitute.org",
-     "url": "https://ainowinstitute.org/news/press/huang-on-the-hill-could-we-see-tighter-tech-regulation",
-     "source_type": "independent",
-     "source_tier": 2
-    }
-   ],
-   "auto_labelled": true,
-   "label_evidence": "no figure in 581 chars of article text",
-   "evidence_method": "rule",
-   "evidence_coverage": {
-    "seen": 0,
-    "total": 0
-   },
-   "label_schema_version": 2,
-   "content_hash": "3051565dfee26725ea8da611784e25dd3fa9b64179a5d3ea2803d5838ca2cc3e",
-   "evidence_hash": "1fdeaaf1e73b87827047fa06db9e47863ba117ad5c2265b4abac910ab4095fab",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [
-    {
-     "name": "Nvidia",
-     "count": 4
-    },
-    {
-     "name": "FTC",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "",
-   "entity_basis": "headline"
-  },
-  {
    "entity": "",
    "headline": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
    "date": "Wed, 02 Dec 2026",
@@ -2490,6 +2213,48 @@
    "rating": "ok",
    "mentions": [],
    "publisher_topic": "CoRL",
+   "entity_basis": "unresolved"
+  },
+  {
+   "entity": "",
+   "headline": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+   "date": "Mon, 14 Dec 2026",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "N",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "news.mit.edu",
+     "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
+     "source_type": "press-office",
+     "source_tier": 5
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 12,
+    "total": 12
+   },
+   "label_evidence": "model read all 12 figure-sentence(s); 1 of 12 figure-sentence(s) matched a base cue",
+   "content_hash": "d1ef1dd52d63469508040b95e90e4151b9523cb7fff516e501c7255103f3be4f",
+   "evidence_hash": "a32646e4bbc272a05958fc684f27bb62e7735160617ccaa6a1e8eec6772036f2",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "Google",
+     "count": 1
+    },
+    {
+     "name": "Meta",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "Dan Huttenlocher",
    "entity_basis": "unresolved"
   },
   {
@@ -2813,52 +2578,6 @@
     }
    ],
    "publisher_topic": "MIT CTP-LI",
-   "entity_basis": "unresolved"
-  },
-  {
-   "entity": "",
-   "headline": "What does it mean to be a scientist in a world with AI?",
-   "date": "Mon, 07 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "N",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "news.mit.edu",
-     "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
-     "source_type": "press-office",
-     "source_tier": 5
-    }
-   ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 1,
-    "total": 1
-   },
-   "label_schema_version": 2,
-   "content_hash": "203491f3a025ce8e58096b0249bcaf1146ba8a982d26c53279298cff3f85a84f",
-   "evidence_hash": "858c612fd58ea6840955d3dc9fac02bfb946912786b4d7dc43eb6d2e5b9f1f3c",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [
-    {
-     "name": "Google DeepMind",
-     "count": 14
-    },
-    {
-     "name": "Google",
-     "count": 2
-    },
-    {
-     "name": "Meta",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "Sally Kornbluth",
    "entity_basis": "unresolved"
   },
   {
