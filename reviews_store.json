@@ -37094,7 +37094,7 @@
   "label_source": "machine"
  },
  "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/": {
-  "denominator_stated": "partial",
+  "denominator_stated": "Y",
   "auto_labelled": true,
   "auto_labelled_by": "gemma4:12b",
   "label_evidence": "model read all 8 figure-sentence(s); 1 of 8 figure-sentence(s) matched a base cue",
@@ -39011,13 +39011,13 @@
   "label_source": "machine"
  },
  "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/": {
-  "denominator_stated": "?",
+  "denominator_stated": "N",
   "auto_labelled": true,
   "auto_labelled_by": "gemma4:12b",
-  "label_evidence": "model returned an invalid denominator label",
-  "evidence_method": "unassessed",
+  "label_evidence": "model read all 22 figure-sentence(s); 0 of 22 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
   "evidence_coverage": {
-   "seen": 0,
+   "seen": 22,
    "total": 22
   },
   "label_schema_version": 2,
@@ -40406,7 +40406,7 @@
   "label_source": "machine"
  },
  "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/": {
-  "denominator_stated": "partial",
+  "denominator_stated": "Y",
   "auto_labelled": true,
   "auto_labelled_by": "gemma4:12b",
   "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
@@ -40984,18 +40984,18 @@
   "label_source": "machine"
  },
  "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp": {
-  "denominator_stated": "N",
+  "denominator_stated": "Y",
   "auto_labelled": true,
   "auto_labelled_by": "gemma4:12b",
-  "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
+  "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
   "evidence_method": "local-model",
   "evidence_coverage": {
-   "seen": 2,
-   "total": 2
+   "seen": 1,
+   "total": 1
   },
   "label_schema_version": 2,
   "content_hash": "52f8e0ffc12f3b7e522481060cdf886fa28daa44bec3bccbc4514e22625fa62d",
-  "evidence_hash": "add5796b3f69c2c1a22d01dbedf889db97ad9ab84fd4201c14d42175e1c60b40",
+  "evidence_hash": "5ae4053debf8fdf6495b494733e7fd36b2926c24ffaf5075ad0b3142983a3c35",
   "reviewed": false,
   "label_source": "machine"
  },
@@ -41043,6 +41043,574 @@
   "label_schema_version": 2,
   "content_hash": "d1ef1dd52d63469508040b95e90e4151b9523cb7fff516e501c7255103f3be4f",
   "evidence_hash": "a32646e4bbc272a05958fc684f27bb62e7735160617ccaa6a1e8eec6772036f2",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/": {
+  "denominator_stated": "partial",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 5 figure-sentence(s); 0 of 5 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 5,
+   "total": 5
+  },
+  "label_schema_version": 2,
+  "content_hash": "bf63fa5603835a5bb312d25bce9a03ede37d281d3e18f35039c0c868614ad517",
+  "evidence_hash": "f13ee849d4252155eec57571cb190bad59b8f1f6bf638d3a5137fa54db5e743e",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 3,
+   "total": 3
+  },
+  "label_schema_version": 2,
+  "content_hash": "920e1da4f25ae0572dab740c2e302c483055b72d29c5fb2d352c2f4d1f08d050",
+  "evidence_hash": "c01d5b0b031d3bf77a60c4ed486bd931cdc6377acea0ca691fee7cf21d1f17bb",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/": {
+  "denominator_stated": "partial",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 6 figure-sentence(s); 1 of 6 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 6,
+   "total": 6
+  },
+  "label_schema_version": 2,
+  "content_hash": "a0760723191ef346890f46525b714fbae96182b5f655a704e4c26f6ff26c3f1d",
+  "evidence_hash": "9d2bb58db9f6f14d57055b717d01036d615ccdad85ddb563f03aaf9e12c479e6",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/": {
+  "denominator_stated": "n/a",
+  "auto_labelled": true,
+  "label_evidence": "no figure in 3864 chars of article text",
+  "evidence_method": "rule",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 0
+  },
+  "label_schema_version": 2,
+  "content_hash": "ab585cdf5e360d1b012ebe089e82f8a9780082a9b44bce53ddcba8fc56386c6d",
+  "evidence_hash": "39385ff44fe5cfc9e7fea7d4defde6aa95c448a9f70762bf76a8e43dedcc4956",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 1,
+   "total": 1
+  },
+  "label_schema_version": 2,
+  "content_hash": "4e3c49c66d8024dfbef5efb3081082c95f3078c3abc0a6fb8294fa9fcc7348e3",
+  "evidence_hash": "5ceb1a8b37f67065d82aecdd0c6cc7593a2985812ff3f54a68eeec35cf6cee0d",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/": {
+  "denominator_stated": "partial",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 3,
+   "total": 3
+  },
+  "label_schema_version": 2,
+  "content_hash": "3c6cb5a1fbf492a9bd35233fc077cfaa363c55eacba78ca46fde687df08a45a0",
+  "evidence_hash": "513f9c7f9a7bed6625b57de3684b7dcdfcbc71b7f7b5346c4b86648a6e5ba32b",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/": {
+  "denominator_stated": "partial",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 15 figure-sentence(s); 0 of 15 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 15,
+   "total": 15
+  },
+  "label_schema_version": 2,
+  "content_hash": "b0188ead16df3194b2b9d63201911d32f49ea2f429afa74eda0d613e725b6862",
+  "evidence_hash": "59f9d8c6647e4df8624f5db38c2b185c38d2e2a063adb249cb723c8c99226048",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/": {
+  "denominator_stated": "partial",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 2,
+   "total": 2
+  },
+  "label_schema_version": 2,
+  "content_hash": "76d079ce52782b3c1855796841bd878fa1e8c4c7758b1298dd4d13c65d2a4745",
+  "evidence_hash": "345135ebbea3cd792577a97da638d4301410c6ae8cfb90c2ec23be204fbb70ef",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 3,
+   "total": 3
+  },
+  "label_schema_version": 2,
+  "content_hash": "1130ba6d1cab6fb1458091aacf84796f9f1c6ab14abaeafdb94e29bdca46cbda",
+  "evidence_hash": "2b096de9b8a6b0cf4dc6aa7731d10ed81219c6bfbcc6c9f0e8e8b555c4b4577a",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 4 figure-sentence(s); 0 of 4 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 4,
+   "total": 4
+  },
+  "label_schema_version": 2,
+  "content_hash": "9dc99ee7d43c31f8c7b4ddd5c17e89361c874fb921d670e770e194ddea227d51",
+  "evidence_hash": "eccabbbf032e91c8e370f1c118fd0953d878c2fe763b8accb546baa826fa0a0e",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots": {
+  "denominator_stated": "Y",
+  "auto_labelled": true,
+  "label_evidence": "all 1 figure-sentence(s) state a base",
+  "evidence_method": "rule",
+  "evidence_coverage": {
+   "seen": 1,
+   "total": 1
+  },
+  "label_schema_version": 2,
+  "content_hash": "aacf906469944eaea3421dec74f91b2d9355568986264de00e99a142a8960cfb",
+  "evidence_hash": "9f9ee1cc6de4791e387de8a586c3be14e7ae37c46ede99c63aa9cb22c8089bdd",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 1,
+   "total": 1
+  },
+  "label_schema_version": 2,
+  "content_hash": "b697fbdccbff7fa12c6aab365d5b7e91329beb84ed1e9aaa19bb6c68d0706c99",
+  "evidence_hash": "4e3a1fbb979ad66662e65138d90a1b03b0a2af5de2f59638e5b25d2da3d64c74",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 1,
+   "total": 1
+  },
+  "label_schema_version": 2,
+  "content_hash": "e2157e048d3f82d3c3383e3f1b268b285d218e8a86209bb80b494aec03c6e7c0",
+  "evidence_hash": "1e11bf9ab6ad8b673838d540a647f20576ff57ba3f62ac0f8d31588ca3c3bee4",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky": {
+  "denominator_stated": "partial",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 6 figure-sentence(s); 0 of 6 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 6,
+   "total": 6
+  },
+  "label_schema_version": 2,
+  "content_hash": "18f1f928e8bfd8ac9b6d95774b9a333c760d4108342913b59c8c083c918dcef1",
+  "evidence_hash": "db4c49cdeb1bfe20f977254bfa628bd62fc9478af9645d48aa4acb66384793a9",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software": {
+  "denominator_stated": "n/a",
+  "auto_labelled": true,
+  "label_evidence": "no figure in 3169 chars of article text",
+  "evidence_method": "rule",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 0
+  },
+  "label_schema_version": 2,
+  "content_hash": "2b5a1bc69f3ba191aed654ff30d352386750eb3090518f576eec0f1d8bedeefe",
+  "evidence_hash": "f54b15a6f6f0b36768a36072509d0fa9cab3fd3766d91f7a9999a7bb7e1e21cb",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use": {
+  "denominator_stated": "Y",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 2 figure-sentence(s); 1 of 2 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 2,
+   "total": 2
+  },
+  "label_schema_version": 2,
+  "content_hash": "9988f237c4239b3a36703696076deb40c599a8addf085840fc74567c0466dc6d",
+  "evidence_hash": "0260ac33305bcf5bf837c87ab244a7d1fc1017cd626f67576ed238f13578c669",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 8 figure-sentence(s); 0 of 8 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 8,
+   "total": 8
+  },
+  "label_schema_version": 2,
+  "content_hash": "371e9cf1f2ee17072cf1cc06730bd9734c85a8836eeaa31583a309aaafee6f2f",
+  "evidence_hash": "888149de79e7314643eb670b6a93562cfbac974717eef966db0f0cd20330a954",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 4 figure-sentence(s); 0 of 4 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 4,
+   "total": 4
+  },
+  "label_schema_version": 2,
+  "content_hash": "1feecc7b887a669bd66b54e1f6b360b3c77c4e8c5e078c51b59266c54b5ecde3",
+  "evidence_hash": "742acb2b4972c8b20d66a1003d4cd97f5ac6a20b3175426fef8f20268139a35f",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 15 figure-sentence(s); 0 of 15 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 15,
+   "total": 15
+  },
+  "label_schema_version": 2,
+  "content_hash": "2630f07ad6962f2c6f8cdc4177548072063ef9efe86f7b337f5d3929be5040e4",
+  "evidence_hash": "ce8e56beb6c2e9b65d6f588326e5d4c0edbdd8a9c5e8a372ede42e31769a372d",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 20 figure-sentence(s); 0 of 20 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 20,
+   "total": 20
+  },
+  "label_schema_version": 2,
+  "content_hash": "9852bf7a2a510423d30204a595460db72e91301b7d17c16efb7076a2a7cb647b",
+  "evidence_hash": "cac734f26025d251d6608ac00078e7f83d492582d7427445a4662d22e967604e",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/": {
+  "denominator_stated": "Y",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 15 figure-sentence(s); 2 of 15 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 15,
+   "total": 15
+  },
+  "label_schema_version": 2,
+  "content_hash": "8ac9df7d64c7fe00cded1f04a95dca7204416766012618fe5d6187ddbd96fc16",
+  "evidence_hash": "05b32914893077a83cf44e11a4e7c0aabc67a1e4f0d41aaf474ca72baadbde01",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://go.dev/blog/llm-era": {
+  "denominator_stated": "Y",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 3,
+   "total": 3
+  },
+  "label_schema_version": 2,
+  "content_hash": "ca72f88b6e0e76367c74f3e44cdf6f7f6a9b224fb74cbfcf4b77128419e0c776",
+  "evidence_hash": "335acd940cc383461ddf46f2b12418ecd21d1bcbb9e6aee694de2e20fcfba059",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://nu-mcp.nubank.com.br/?lang=en": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 1,
+   "total": 1
+  },
+  "label_schema_version": 2,
+  "content_hash": "5393dce2da4e7db1ac593289c94796d6438c3ee20f3b08daf5e0c0d5ac338857",
+  "evidence_hash": "31d4ec8e8a57629e1bc9374416cd0ebca0f5d11ed23a5f7ccdf7d0a5aa9b612f",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://twitter.com/paulg/status/2132515722815316160": {
+  "denominator_stated": "?",
+  "auto_labelled": true,
+  "label_evidence": "article not fetched (robots-disallowed)",
+  "evidence_method": "unassessed",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 0
+  },
+  "label_schema_version": 2,
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "evidence_hash": "bd7f46b6d19ecd022b6a45257a79043e176347e06896ab63a1fda00572b0f4d8",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/": {
+  "denominator_stated": "Y",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 55 figure-sentence(s); 7 of 55 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 55,
+   "total": 55
+  },
+  "label_schema_version": 2,
+  "content_hash": "e14b31e94a80f0c3d0b3d32499fe915b8fe71654750bf9485d65604e06d13022",
+  "evidence_hash": "4c7d64e90aaadb537c99247b1d0ced63f5e99ce8a83a197b06afe9ae4f0b17c5",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://news.ycombinator.com/item?id=50890747": {
+  "denominator_stated": "?",
+  "auto_labelled": true,
+  "label_evidence": "model review failed; denominator remains unassessed",
+  "evidence_method": "unassessed",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 848
+  },
+  "label_schema_version": 2,
+  "content_hash": "f014c5fec8221d31b226cdb4b32fb1f0ab6b056f9401c2b506186048bfb0b16b",
+  "evidence_hash": "def81cd4c76ddc21015413e7f3896adab5388e199bcfcf45365c42d0b38b321f",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/": {
+  "denominator_stated": "n/a",
+  "auto_labelled": true,
+  "label_evidence": "no figure in 83 chars of article text",
+  "evidence_method": "rule",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 0
+  },
+  "label_schema_version": 2,
+  "content_hash": "7f15a1311c536d98b807681de038480a4dfa445ff46e8a08ca79f006e3cec239",
+  "evidence_hash": "c9920a79fd7aad984327c8f89c8dae0fbfb2b54f0ca2aab8dbe711df2ea54940",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa": {
+  "denominator_stated": "?",
+  "auto_labelled": true,
+  "label_evidence": "article not fetched (robots-disallowed)",
+  "evidence_method": "unassessed",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 0
+  },
+  "label_schema_version": 2,
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "evidence_hash": "bd7f46b6d19ecd022b6a45257a79043e176347e06896ab63a1fda00572b0f4d8",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/": {
+  "denominator_stated": "?",
+  "auto_labelled": true,
+  "label_evidence": "article not fetched (http-403)",
+  "evidence_method": "unassessed",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 0
+  },
+  "label_schema_version": 2,
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "evidence_hash": "bd7f46b6d19ecd022b6a45257a79043e176347e06896ab63a1fda00572b0f4d8",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.air.security/blog-posts/ai-hulud": {
+  "denominator_stated": "Y",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 39 figure-sentence(s); 5 of 39 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 39,
+   "total": 39
+  },
+  "label_schema_version": 2,
+  "content_hash": "41406234d8b99fdb33e63b0d746d51b6e6d7259da8b08bcfc0f324b74e664f87",
+  "evidence_hash": "7f7f3708867aa29ad5165d682988903c7a3abbc3bad69148ceb5a597048fe238",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 13 figure-sentence(s); 0 of 13 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 13,
+   "total": 13
+  },
+  "label_schema_version": 2,
+  "content_hash": "b2643b6957a32a3b0290cb08d1d0d8415316a61bbafe30a78965773c4bf7c988",
+  "evidence_hash": "521c2a57b00a86d4d1b7f1fb5ca05b17a971c3ced3c4a8c5d8d5ce835e4580b2",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 75 figure-sentence(s); 3 of 75 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 75,
+   "total": 75
+  },
+  "label_schema_version": 2,
+  "content_hash": "37c30339f2f2550c5a5f4c075404398fa329cf62dffe6e757b140e0892892197",
+  "evidence_hash": "38743d03b5df634d1401b53ff3b3d78a2c104eca47950e879bd35d1891e7fcf1",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://bair.berkeley.edu/blog/2026/12/13/fdfo/": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 26 figure-sentence(s); 0 of 26 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 26,
+   "total": 26
+  },
+  "label_schema_version": 2,
+  "content_hash": "b32eba328b40648151c2ba5419e83c97833a2a509ebc7f20ccbfd47530a215d2",
+  "evidence_hash": "57aec456ac4116533acceafdfe2d9a9e4d3b519076be89dffa44576e17033781",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 55 figure-sentence(s); 4 of 55 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 55,
+   "total": 55
+  },
+  "label_schema_version": 2,
+  "content_hash": "a8a089f6fad12573bbe09596aa166261a9b0efe4738d626cc5ac7745824bbf17",
+  "evidence_hash": "4b0a9c6de7c6df5d78cf43658915b80a06177772218a6927a56ac8e659fc6c79",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://openai.com/index/dynamic-weird-machine-programming/": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 5 figure-sentence(s); 0 of 5 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 5,
+   "total": 5
+  },
+  "label_schema_version": 2,
+  "content_hash": "cfc5c94804cab0d5a6396f90897e1585e5b79504f337dfc306d1a6345bc0bf67",
+  "evidence_hash": "aa62ac1d8dc30e47160dd0e18dc3e5ffb28a3bceb9e2658b4469f4e13a1609f2",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://openai.com/index/preserving-human-understanding/": {
+  "denominator_stated": "?",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model returned an invalid denominator label",
+  "evidence_method": "unassessed",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 4
+  },
+  "label_schema_version": 2,
+  "content_hash": "3833af0e70bc66e7298a21e4a72adf54e56b9aef2cc65a0c2fdc4eb98bd1bac3",
+  "evidence_hash": "6055c1d069c993c75e18aa74a222ef6a7e14af75228c2f6ad8e0fd492774df59",
   "reviewed": false,
   "label_source": "machine"
  }
