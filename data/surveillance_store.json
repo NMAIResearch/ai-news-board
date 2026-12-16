@@ -73,73 +73,74 @@
     "54b1b80026c38a18cbc27a2657d9270dca2fb517e6a904f2bf2aee3960aebc45": "2026-09-13T05:01:31.276246+00:00",
     "3f5b18c5361a116e8cda95268bda629c953202b3169b944325053a2129c242c3": "2026-09-13T05:01:31.276250+00:00"
   },
-  "last_run": "2026-12-15T18:00:57.555370+00:00",
+  "last_run": "2026-12-16T18:01:07.918391+00:00",
   "source_states": {
     "us_fed_reg_ai": {
-      "checked_at": "2026-12-15T18:00:01.121279+00:00",
-      "status": "ok",
+      "checked_at": "2026-12-16T18:00:05.081299+00:00",
+      "status": "failed",
       "name": "US Federal Register (AI Rules & Notices)",
-      "entries": 40,
-      "queued": 25,
+      "entries": 0,
+      "queued": 0,
       "window_days": 30,
-      "last_success": "2026-12-15T18:00:01.121279+00:00"
+      "last_success": "2026-12-15T18:00:01.121279+00:00",
+      "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable"
     },
     "us_fed_reg_eo": {
-      "checked_at": "2026-12-15T18:00:03.956665+00:00",
+      "checked_at": "2026-12-16T18:00:05.338011+00:00",
       "status": "ok",
       "name": "US Federal Register (Executive Orders)",
       "entries": 20,
-      "queued": 16,
+      "queued": 18,
       "window_days": 30,
-      "last_success": "2026-12-15T18:00:03.956665+00:00"
+      "last_success": "2026-12-16T18:00:05.338011+00:00"
     },
     "eu_ai_office": {
-      "checked_at": "2026-12-15T18:00:04.485397+00:00",
+      "checked_at": "2026-12-16T18:00:06.798115+00:00",
       "status": "ok",
       "name": "EU AI Office & Digital Strategy",
       "entries": 10,
-      "queued": 6,
+      "queued": 5,
       "window_days": null,
-      "last_success": "2026-12-15T18:00:04.485397+00:00"
+      "last_success": "2026-12-16T18:00:06.798115+00:00"
     },
     "uk_cma_news": {
-      "checked_at": "2026-12-15T18:00:04.563670+00:00",
+      "checked_at": "2026-12-16T18:00:06.903526+00:00",
       "status": "ok",
       "name": "UK Competition and Markets Authority (AI Mergers & Foundation Models)",
       "entries": 20,
       "queued": 2,
       "window_days": null,
-      "last_success": "2026-12-15T18:00:04.563670+00:00"
+      "last_success": "2026-12-16T18:00:06.903526+00:00"
     },
     "uk_ofgem_queue": {
-      "checked_at": "2026-12-15T18:00:04.605327+00:00",
+      "checked_at": "2026-12-16T18:00:06.956260+00:00",
       "status": "ok",
       "name": "UK Ofgem (Grid Queue & Regulatory Reform)",
       "entries": 20,
       "queued": 1,
       "window_days": null,
-      "last_success": "2026-12-15T18:00:04.605327+00:00"
+      "last_success": "2026-12-16T18:00:06.956260+00:00"
     },
     "nist_ai_notices": {
-      "checked_at": "2026-12-15T18:00:04.750943+00:00",
+      "checked_at": "2026-12-16T18:00:06.994572+00:00",
       "status": "ok",
       "name": "NIST AI Safety Institute & Risk Framework",
       "entries": 40,
       "queued": 5,
       "window_days": null,
-      "last_success": "2026-12-15T18:00:04.750943+00:00"
+      "last_success": "2026-12-16T18:00:06.994572+00:00"
     },
     "sec_press_releases": {
-      "checked_at": "2026-12-15T18:00:05.046544+00:00",
+      "checked_at": "2026-12-16T18:00:07.336459+00:00",
       "status": "ok",
       "name": "US SEC (Enforcement & Regulatory Actions)",
       "entries": 25,
       "queued": 0,
       "window_days": null,
-      "last_success": "2026-12-15T18:00:05.046544+00:00"
+      "last_success": "2026-12-16T18:00:07.336459+00:00"
     },
     "ftc_press_releases": {
-      "checked_at": "2026-12-15T18:00:05.160051+00:00",
+      "checked_at": "2026-12-16T18:00:07.531778+00:00",
       "status": "limited",
       "name": "US FTC (Consumer Protection & AI Claims)",
       "entries": 0,
@@ -2994,8 +2995,8 @@
         "priority_base": 2
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:55.948172+00:00",
-      "source_sha256": "466fd64780ac86b98821804d0701aeba4bbb1ad28a41c5a2c14ecdf4faaf3f0c",
+      "checked_at": "2026-12-16T18:01:06.453588+00:00",
+      "source_sha256": "6be3a83ef9314429fd686fcb4453af813bc9acd36fcd4a1eef1452131422fb9a",
       "source_text_sha256": "94da250a739775f3e5f4412cf9a1e7ce1c89f71e250d14ce746601f87924b7a4",
       "evaluated_text_sha256": "94da250a739775f3e5f4412cf9a1e7ce1c89f71e250d14ce746601f87924b7a4",
       "processing_attempts": 0,
@@ -3052,8 +3053,8 @@
         "priority_base": 2
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:52.286839+00:00",
-      "source_sha256": "be6344014968b2aba0c874d5502fc005f6b48a7d8ad9a2c1273651376b5a0ae4",
+      "checked_at": "2026-12-16T18:01:00.572490+00:00",
+      "source_sha256": "7028d37845fe0cfce7ecdeeeab9530ce2ea594e95fca5bf10c78722fad196d8a",
       "source_text_sha256": "cba1385083a62a2bd2e2665d3f466965e69ae8d55a9ab0d6686ef8db24e8f3b8",
       "evaluated_text_sha256": "cba1385083a62a2bd2e2665d3f466965e69ae8d55a9ab0d6686ef8db24e8f3b8",
       "processing_attempts": 0,
@@ -3110,8 +3111,8 @@
         "priority_base": 2
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:51.790523+00:00",
-      "source_sha256": "e177ee3edf32568c1ad65196f10460e01982baf71a4d3f1193de89852b415534",
+      "checked_at": "2026-12-16T18:01:00.169702+00:00",
+      "source_sha256": "887877e44e23fde0c82fa0578b2799672035a5e0645365c2e156c8710dae90f9",
       "source_text_sha256": "9f5209bb5022a7ade0ee335d941b2f1bdbbd332099198cec85b94c4b0fb0dc06",
       "evaluated_text_sha256": "9f5209bb5022a7ade0ee335d941b2f1bdbbd332099198cec85b94c4b0fb0dc06",
       "processing_attempts": 0,
@@ -3168,8 +3169,8 @@
         "priority_base": 2
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:56.593480+00:00",
-      "source_sha256": "c95bd01d4f4fc23e1586390006f0bfbc291c0296cbe86cff25511d6c61afbf09",
+      "checked_at": "2026-12-16T18:01:07.120463+00:00",
+      "source_sha256": "993bd3f1b824d4bc4be4250123fcd20d65a85da5a6194ce648fb0cafddb55b34",
       "source_text_sha256": "8fd3bac4cecab122bcb316b08d8de0338c9d501efdbe55c47282462dda6976ab",
       "evaluated_text_sha256": "8fd3bac4cecab122bcb316b08d8de0338c9d501efdbe55c47282462dda6976ab",
       "processing_attempts": 0
@@ -3194,8 +3195,8 @@
         "priority_base": 2
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:57.051702+00:00",
-      "source_sha256": "fffc378ea654e71d3313f51c225da1085110b7dcdfb8f824e63b87950914c023",
+      "checked_at": "2026-12-16T18:01:07.508973+00:00",
+      "source_sha256": "46a1af628b6d345be8b89419150437612d533452ae57ba99527c8c79dc982843",
       "source_text_sha256": "ebdcfae71eb2eb5aa3ff4fe22424cf1975b352501abde31af58d71aa7ebca37c",
       "evaluated_text_sha256": "ebdcfae71eb2eb5aa3ff4fe22424cf1975b352501abde31af58d71aa7ebca37c",
       "processing_attempts": 0
@@ -9914,7 +9915,7 @@
         "filter_ai": true,
         "priority_base": 1
       },
-      "active": true,
+      "active": false,
       "checked_at": "2026-12-15T18:00:39.045082+00:00",
       "source_sha256": "014de634ba07c65e2357716de55c36ace8f9f8db725b4b51d5efd48fd75164a3",
       "source_text_sha256": "9d50bdd4f2a0cebd9caa5080dd36cf4d70fe4190e19de0dba82a71507c2417ef",
@@ -10289,7 +10290,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:56.337090+00:00",
+      "checked_at": "2026-12-16T18:01:06.856958+00:00",
       "source_sha256": "3f3b29a4c1c7a52be965d99944eeceb26c704a85c98c047bc3e9d0e95c3efb08",
       "source_text_sha256": "48b6a04f6146611c452c18ce5567da9bb8986c1914549f61c22c81f59a7aa9d9",
       "processing_attempts": 0,
@@ -10346,7 +10347,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:56.069317+00:00",
+      "checked_at": "2026-12-16T18:01:06.595697+00:00",
       "source_sha256": "a9d747d5225b7e9ec02e369dc693ab008e22f42ef675e8b367587d6a98b8028b",
       "source_text_sha256": "c44c74c241193181d2473e7211af9e4ee62b40e33b3a4780e8610600ba0a8a51",
       "processing_attempts": 0,
@@ -10437,7 +10438,7 @@
       }
     },
     "9047fd6276c1da3ae748d36ead3c07f9b33ca69efd059e340bbe57b7f65de105": {
-      "status": "pending",
+      "status": "evaluated",
       "attempts": 3,
       "item": {
         "title": "Commission hosts Apply AI Summit to boost Europe’s AI innovation and uptake",
@@ -10455,11 +10456,11 @@
         "filter_ai": true,
         "priority_base": 1
       },
-      "active": true,
-      "checked_at": "2026-12-15T18:00:40.873858+00:00",
-      "source_sha256": "5af5dadb325c19e3be9fae70a30aacb79a08094163a328c1b7585434762d3828",
+      "active": false,
+      "checked_at": "2026-12-16T18:00:49.193200+00:00",
+      "source_sha256": "955f081a074fdcc1ef74be6d1bf6f6fe7acdc6c8892f10d69087e7d68c48b87d",
       "source_text_sha256": "8afc1ea47cc65cca27d87dea3f133b34da0035f11dcb711ba1be29ff9ba650e1",
-      "processing_attempts": 1,
+      "processing_attempts": 0,
       "evaluated_text_sha256": "8afc1ea47cc65cca27d87dea3f133b34da0035f11dcb711ba1be29ff9ba650e1",
       "evaluated_coverage": {
         "scope": "extracted text",
@@ -10477,14 +10478,21 @@
         "passages_left": 0,
         "selected_text_sha256": "8afc1ea47cc65cca27d87dea3f133b34da0035f11dcb711ba1be29ff9ba650e1"
       },
-      "error": "source HTTP status 429",
-      "failure_history": {
-        "reason": "source HTTP status 429",
-        "text_sha256": null,
-        "failure_kind": "HTTPError",
-        "runs": [
-          41
-        ]
+      "assessment_coverage": {
+        "scope": "extracted text",
+        "selection_status": "selected",
+        "selector": "full-text",
+        "text_chars": 2042,
+        "ranges": [
+          [
+            0,
+            2042
+          ]
+        ],
+        "passages_total": 1,
+        "passages_read": 1,
+        "passages_left": 0,
+        "selected_text_sha256": "8afc1ea47cc65cca27d87dea3f133b34da0035f11dcb711ba1be29ff9ba650e1"
       }
     },
     "add2b6b9891eefd5e8bbbd554f0a20414ac46194a076f66a58d135cf1713832f": {
@@ -10506,7 +10514,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:55.695601+00:00",
+      "checked_at": "2026-12-16T18:01:03.891446+00:00",
       "source_sha256": "78a79420ea01c9f86a79b6d654108dc41e407822e4570d131c6b2899c5c50ab5",
       "source_text_sha256": "6cbb3b9a7a462d640276625d6c57f1a93d37640bce06c02b3b19bfeee64953f4",
       "processing_attempts": 0,
@@ -10563,7 +10571,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:54.903952+00:00",
+      "checked_at": "2026-12-16T18:01:03.120622+00:00",
       "source_sha256": "63b97b942b8d38fbdecfbf77dfef479f22ce8aedc76e63779fb036d742d4c22c",
       "source_text_sha256": "e8f085000717bfdf86bd965d9819e3f0e7d9b635d59c51b109ba2541c12bba40",
       "processing_attempts": 0,
@@ -10700,7 +10708,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:55.333970+00:00",
+      "checked_at": "2026-12-16T18:01:03.534615+00:00",
       "source_sha256": "7e4bc955a2b7741de1cf4aa6881840e1032b49f2294e33f92174a908dc68b42e",
       "source_text_sha256": "a8b82190b56ab34b27e4373dc9c0b5b5bd31d1559bc04979b4f5a94381178a02",
       "processing_attempts": 0,
@@ -10837,7 +10845,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:53.907871+00:00",
+      "checked_at": "2026-12-16T18:01:02.088931+00:00",
       "source_sha256": "1c173b6ff60e1b403293d4a0c13c50d646a36ff0705fc7a92fbf018608725b18",
       "source_text_sha256": "2b6d14a57556f1fcd6147ac99784064d10b8ee2e1938b7cbd9255df32ad29674",
       "processing_attempts": 0,
@@ -10974,7 +10982,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:54.643710+00:00",
+      "checked_at": "2026-12-16T18:01:02.840192+00:00",
       "source_sha256": "6c376cda7d1df037ae0afd8fb51c8ef045e788568a6258cc80c9bec4a576d6b1",
       "source_text_sha256": "391c34ea3dd67bd745dc23e0be5a95097a0a3facf67b38eafb2134b9ae83457e",
       "processing_attempts": 0,
@@ -11087,7 +11095,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:53.440908+00:00",
+      "checked_at": "2026-12-16T18:01:01.640960+00:00",
       "source_sha256": "ee937bbf34d00f91ba7075c223c9875cf023e4fae83149709708d987f86c6d02",
       "source_text_sha256": "60d23bec65b85cff58e2248dad166f75fd74b1c8d41fff629454892b977928cc",
       "processing_attempts": 0,
@@ -11216,7 +11224,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:46.359459+00:00",
+      "checked_at": "2026-12-16T18:00:54.943379+00:00",
       "source_sha256": "d93d5889643ce10f0e38785ac51565391357a5a2942b1f4b214ef2173fa78b35",
       "source_text_sha256": "8e0514cb4f44dd0073ca8b1b00fc33774cd5e7d72f1671c6ece66e5d5aabb57f",
       "processing_attempts": 0,
@@ -11345,7 +11353,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:46.798647+00:00",
+      "checked_at": "2026-12-16T18:00:55.381406+00:00",
       "source_sha256": "f6565db834e9d8b960175ad8ec44fec9d2d8972f98cc9c8810dd4d5b210b17ba",
       "source_text_sha256": "88dd0b822e65ffafa9282b0ac598842cd8b46b776f8ebe5b1104dfd2a55ff3d2",
       "processing_attempts": 0,
@@ -11464,7 +11472,7 @@
       }
     },
     "351b1e8bf73d1c2f558ad5d437d8b2ec8106a2a858aae2912d256e4636d1326a": {
-      "status": "evaluated",
+      "status": "pending",
       "attempts": 2,
       "item": {
         "title": "European Digital Infrastructure Consortium launches today to strengthen digital sovereignty in education",
@@ -11483,10 +11491,10 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:42.120635+00:00",
+      "checked_at": "2026-12-16T18:00:51.407758+00:00",
       "source_sha256": "c7cc7cd7f45cd2505576879e936b7b91f324a7847324b6e60d995b8b7fc69b27",
       "source_text_sha256": "016b60866852763d48db477b30ff2f9005551b708bac7d22e28bcd8c2bb69891",
-      "processing_attempts": 0,
+      "processing_attempts": 1,
       "evaluated_text_sha256": "016b60866852763d48db477b30ff2f9005551b708bac7d22e28bcd8c2bb69891",
       "evaluated_coverage": {
         "scope": "extracted text",
@@ -11504,21 +11512,14 @@
         "passages_left": 0,
         "selected_text_sha256": "016b60866852763d48db477b30ff2f9005551b708bac7d22e28bcd8c2bb69891"
       },
-      "assessment_coverage": {
-        "scope": "extracted text",
-        "selection_status": "selected",
-        "selector": "full-text",
-        "text_chars": 2907,
-        "ranges": [
-          [
-            0,
-            2907
-          ]
-        ],
-        "passages_total": 1,
-        "passages_read": 1,
-        "passages_left": 0,
-        "selected_text_sha256": "016b60866852763d48db477b30ff2f9005551b708bac7d22e28bcd8c2bb69891"
+      "error": "source HTTP status 429",
+      "failure_history": {
+        "reason": "source HTTP status 429",
+        "text_sha256": null,
+        "failure_kind": "HTTPError",
+        "runs": [
+          42
+        ]
       }
     },
     "7d5a497bf51c6901a6fec4710c3443ebc23795201ce56dcb1bbed2816e3bdda3": {
@@ -11540,7 +11541,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:52.842860+00:00",
+      "checked_at": "2026-12-16T18:01:01.010927+00:00",
       "source_sha256": "b813ddc249fba43c9525545db055694e91543e159f7a0c5228eec22d2db20c46",
       "source_text_sha256": "df2d4f2bfcf258b878504ba20e5791e772d0c61c73bb42654a8c2b12cc98a3c5",
       "processing_attempts": 0,
@@ -11669,7 +11670,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:45.919543+00:00",
+      "checked_at": "2026-12-16T18:00:54.503504+00:00",
       "source_sha256": "75f8d42be252bce5e4b45253cfdcbe30c507bc0d6f8cd72f3ef17d87bb1d2ade",
       "source_text_sha256": "3cc657b2ecd6d78575784f61edb29b7cba8b25624840e4df36b6378d5bb9caec",
       "processing_attempts": 0,
@@ -11806,7 +11807,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:50.647772+00:00",
+      "checked_at": "2026-12-16T18:00:59.059924+00:00",
       "source_sha256": "13f0fbbdaf90596fdd6842ff88e5525fc06e90ea65b277beae45287caa238f1d",
       "source_text_sha256": "a27826071ed6a2c0dd92fbb225e551969cee4e383fead01c8e772c374e9a0c3b",
       "processing_attempts": 0,
@@ -11935,7 +11936,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:50.390208+00:00",
+      "checked_at": "2026-12-16T18:00:58.808394+00:00",
       "source_sha256": "f37b2f1bd6c3d9f5ef900fb5cbf914f96bdd390d098b926591dd7a43b13fe0e5",
       "source_text_sha256": "54d163203def4a52e984186eb8a829195d41faf9de419f7858cf5a417268a72e",
       "processing_attempts": 0,
@@ -11992,7 +11993,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:51.521840+00:00",
+      "checked_at": "2026-12-16T18:00:59.915170+00:00",
       "source_sha256": "547142662545881de8db6c7f18f09f860cd87770a35b43aca92f9aa6407e8741",
       "source_text_sha256": "a8da645122c3686f41df7085aab29f45b54a499030a962ca92e4e01324c59724",
       "processing_attempts": 0,
@@ -12049,7 +12050,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:50.121469+00:00",
+      "checked_at": "2026-12-16T18:00:58.545494+00:00",
       "source_sha256": "6e2a9e68d8eadd4788f5d6cb480ea8cc4afa796d42fb54a41c45bb4d64292a96",
       "source_text_sha256": "340f0355e248c7fcdaa2b1ade8a102932daabd83f907767ef69819a6cee61889",
       "processing_attempts": 0,
@@ -12130,7 +12131,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:49.833116+00:00",
+      "checked_at": "2026-12-16T18:00:58.281592+00:00",
       "source_sha256": "0250bb209e12eff99736f34971c39d6290f0060db6125da2f29f9b57a005943d",
       "source_text_sha256": "d065e93f119bd7c0f3263af579030a05ba07b265586e3c0ab13c9dc50b485e57",
       "processing_attempts": 0,
@@ -12187,7 +12188,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:49.569504+00:00",
+      "checked_at": "2026-12-16T18:00:58.022696+00:00",
       "source_sha256": "43e55516b26546c1cfd7815cb9dc2f191df492b6046eceaede9482fd5bda07c8",
       "source_text_sha256": "7bbc713d0edeb2173c086c6489ffd4c03f90fce08e25d542320f0d00771e90d3",
       "processing_attempts": 0,
@@ -12244,7 +12245,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:49.313844+00:00",
+      "checked_at": "2026-12-16T18:00:57.745438+00:00",
       "source_sha256": "06ee4b28e6c16a061b0c1236ad8cb1fd165228df3d631b15185dcd6ef6c8a25b",
       "source_text_sha256": "2c540593ca3fecb83160b2206d129306b1ba5599a312953b3bb0605a66b99e77",
       "processing_attempts": 0,
@@ -12325,7 +12326,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:48.524872+00:00",
+      "checked_at": "2026-12-16T18:00:56.968856+00:00",
       "source_sha256": "b7f760d07a31c181cb09e17957196a2f3f6cd98e38ab4438e1ecebf6af5a2e6d",
       "source_text_sha256": "d8a9bb020ccdc7cc7d2281b79d553eb37aeadae28e1c41209f9ab3c8f02807dd",
       "processing_attempts": 0,
@@ -12382,7 +12383,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:49.050484+00:00",
+      "checked_at": "2026-12-16T18:00:57.489686+00:00",
       "source_sha256": "0446cab3679c85497e3ad53c764589a34e310ae8f8ca52bc4c01690cd0cf669c",
       "source_text_sha256": "1ad5e8bd0ae2220f311e7af2dd93cd9002142713718f56b63fa9639f743943d4",
       "processing_attempts": 0,
@@ -12439,7 +12440,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:48.780729+00:00",
+      "checked_at": "2026-12-16T18:00:57.228014+00:00",
       "source_sha256": "6962e895fca550d38997ca95507d4709729823ac7783a2469fa95257a28cb00f",
       "source_text_sha256": "bae9cbf41722297a1f0906dc2f61685bff6195fac15f90d102636b13857824b3",
       "processing_attempts": 0,
@@ -12550,8 +12551,8 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:44.202184+00:00",
-      "processing_attempts": 1,
+      "checked_at": "2026-12-16T18:00:50.136514+00:00",
+      "processing_attempts": 2,
       "source_sha256": "ae0e5aeee83aef324db211f07c2849eba80b72ac9892795726cd579ea78ce005",
       "source_text_sha256": "dd50555651de87af548e61817574fcd63a495f019f2148cd83392c59b4416b68",
       "evaluated_text_sha256": "dd50555651de87af548e61817574fcd63a495f019f2148cd83392c59b4416b68",
@@ -12577,7 +12578,8 @@
         "text_sha256": null,
         "failure_kind": "HTTPError",
         "runs": [
-          41
+          41,
+          42
         ]
       }
     },
@@ -12600,7 +12602,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:48.008497+00:00",
+      "checked_at": "2026-12-16T18:00:56.452496+00:00",
       "source_sha256": "69d8a20a1561f7a7eba02a4f621ee68be90679753ea9c58897f6ccf09869a5d6",
       "source_text_sha256": "f2d4b5a60cb402dcbe79c7b2b6efbc2d9039364728b3b52059aef088dd747de2",
       "processing_attempts": 0,
@@ -12657,7 +12659,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:48.268315+00:00",
+      "checked_at": "2026-12-16T18:00:56.711571+00:00",
       "source_sha256": "92c4bb09fa478932dd561b2e1a0bed0dffa0f25a77fa2a60db09446732237d34",
       "source_text_sha256": "5bc43f8c083b2ce95481311822fce1663cd3043ea3daa4d0a9d7e83078e21e08",
       "processing_attempts": 0,
@@ -12714,7 +12716,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:47.582423+00:00",
+      "checked_at": "2026-12-16T18:00:56.103494+00:00",
       "source_sha256": "efc38864e5fd906fbc029a28196d85f8703e01ca5cf61116494ddb0189c45837",
       "source_text_sha256": "09e8ed8c99c14554043b039fd37b8095fa447873b8f3105901ce0cd33f500085",
       "processing_attempts": 0,
@@ -12787,7 +12789,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:47.160453+00:00",
+      "checked_at": "2026-12-16T18:00:55.739139+00:00",
       "source_sha256": "7a43d6df5e4498d1c2f5d13b7901dff4b8aa3d6452d83707de9d439804961f32",
       "source_text_sha256": "99d1d681a1d35250e79a04ce0d865a7a0c24bb2c33314ccea9085ef9faf545e4",
       "processing_attempts": 0,
@@ -12916,7 +12918,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:45.659381+00:00",
+      "checked_at": "2026-12-16T18:00:54.252058+00:00",
       "source_sha256": "20e04e16a6c35ffa892fad5ee821a70b8aeed13aefc8d41a181be65d7bccfb5c",
       "source_text_sha256": "764fe122de8256f91e1c85dfbd136035b66caa4dfd756e1a986eb04e5ad6a994",
       "processing_attempts": 0,
@@ -12973,7 +12975,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:45.418022+00:00",
+      "checked_at": "2026-12-16T18:00:53.987594+00:00",
       "source_sha256": "9945260ef93d36f774c46b25dae46fd39c5835d7dc7e77e662d4d13df0b8278d",
       "source_text_sha256": "d162a7fcffe721356a9f0bcf1bae42129a91717d454e21be9fa7a790120a37bd",
       "processing_attempts": 0,
@@ -13012,7 +13014,7 @@
       }
     },
     "391d96b9e0c6ad9520c707daae6216481770d25a542c166692ef061fcbe17eb9": {
-      "status": "pending",
+      "status": "evaluated",
       "attempts": 1,
       "item": {
         "title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
@@ -13031,10 +13033,10 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:40.922275+00:00",
-      "source_sha256": "3998a3e3bf1e5367de0d77964d4884688544db6ff3a289813afd96e6eb5bef0f",
+      "checked_at": "2026-12-16T18:00:49.675079+00:00",
+      "source_sha256": "38539409394e85d49ba63bb7a8e2e068a9f89a655e94b4bc53adcf031827c24f",
       "source_text_sha256": "b6c6ccf4b75cf7b091c1634f5c7d605afc216b5bdcab36ce546f9436cdc82e88",
-      "processing_attempts": 1,
+      "processing_attempts": 0,
       "evaluated_text_sha256": "b6c6ccf4b75cf7b091c1634f5c7d605afc216b5bdcab36ce546f9436cdc82e88",
       "evaluated_coverage": {
         "scope": "extracted text",
@@ -13052,14 +13054,21 @@
         "passages_left": 0,
         "selected_text_sha256": "b6c6ccf4b75cf7b091c1634f5c7d605afc216b5bdcab36ce546f9436cdc82e88"
       },
-      "error": "source HTTP status 429",
-      "failure_history": {
-        "reason": "source HTTP status 429",
-        "text_sha256": null,
-        "failure_kind": "HTTPError",
-        "runs": [
-          41
-        ]
+      "assessment_coverage": {
+        "scope": "extracted text",
+        "selection_status": "selected",
+        "selector": "full-text",
+        "text_chars": 3016,
+        "ranges": [
+          [
+            0,
+            3016
+          ]
+        ],
+        "passages_total": 1,
+        "passages_read": 1,
+        "passages_left": 0,
+        "selected_text_sha256": "b6c6ccf4b75cf7b091c1634f5c7d605afc216b5bdcab36ce546f9436cdc82e88"
       }
     },
     "b61d376b222ed346249c30912c9fd6f636e360a980b96b314ef2825a651e41e2": {
@@ -13081,7 +13090,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:44.705606+00:00",
+      "checked_at": "2026-12-16T18:00:53.277224+00:00",
       "source_sha256": "39665eab28cc6f0ced4b0d784db06c42dcdccd440b4909a23dc3f246ff8b6403",
       "source_text_sha256": "a9c6a76b5b4b58ec70b95e736a4dbec000ae950ca440daa13c7a242acdfbf5d2",
       "processing_attempts": 0,
@@ -13262,7 +13271,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:44.361486+00:00",
+      "checked_at": "2026-12-16T18:00:52.928164+00:00",
       "source_sha256": "82f43d5ad10599900c5f358544045baa6e66bdf87e3a9c7eb89c2d423335ce2d",
       "source_text_sha256": "c7a009fc7718a8541413d20211f789282595a3940a56a4dac7c877ecab0e03a4",
       "processing_attempts": 0,
@@ -13336,8 +13345,8 @@
         "priority_base": 2
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:44.245056+00:00",
-      "source_sha256": "b3d7758fbeaf9154b718ac71b5709f38d573847e05e11a385d6703a5bc814f8b",
+      "checked_at": "2026-12-16T18:00:52.806574+00:00",
+      "source_sha256": "13cf6730478a17e7e487054309696ca1cf7c70038da2b699f71ca7fbc5ca7acd",
       "source_text_sha256": "795fbd20aa4bd7526a4f01ca94b06ee3e6a8966b59cd6670c1dc46ffb5d69f80",
       "processing_attempts": 0,
       "assessment_coverage": {
@@ -13550,7 +13559,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:42.823079+00:00",
+      "checked_at": "2026-12-16T18:00:51.453096+00:00",
       "source_sha256": "115dfb5879128a6eb9fe64e3f1d772eb464ef030232b996ed41bf726e90f75d5",
       "source_text_sha256": "aeb00e0252b119c73610608d39ecce1450a3eb5a4debf45933d63c7097fcd8a7",
       "processing_attempts": 0,
@@ -13679,7 +13688,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:43.351625+00:00",
+      "checked_at": "2026-12-16T18:00:51.983998+00:00",
       "source_sha256": "06daf47d1660b967885f465a39dc497973745398c6e6cae635b1069421a44787",
       "source_text_sha256": "aeafbf9aa122d4daacc271280a5664d559f738e88e2b1e13f6f69a9d70913ebc",
       "processing_attempts": 0,
@@ -13816,7 +13825,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:41.250606+00:00",
+      "checked_at": "2026-12-16T18:00:50.569059+00:00",
       "source_sha256": "42ccdbdf31bf8a70492b702a3e8db09ede63689814fc74e13107eabf355abe40",
       "source_text_sha256": "8223eea0ed94cf3ee8c52ec9aa0d77727e69937a5e6af36cef18b06b89806d42",
       "processing_attempts": 0,
@@ -13945,7 +13954,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:40.968298+00:00",
+      "checked_at": "2026-12-16T18:00:50.282526+00:00",
       "source_sha256": "2ec0e08fb6c502e1231953c930aebd777b840c3906637afae6dc6f91d24d94fa",
       "source_text_sha256": "d66caf91ddf6617a811c9022aa8e5f2b354070b81813b6050f4119b48349f785",
       "processing_attempts": 0,
@@ -14002,7 +14011,7 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:41.852830+00:00",
+      "checked_at": "2026-12-16T18:00:51.149401+00:00",
       "source_sha256": "1a134420267883ae490f2a1792318bfa469eaaa47a07559042226f5342483471",
       "source_text_sha256": "7fc4e2fa74e18255a8949fe51c6704d04a92ffcdfdc426a4414c1b455f005e4b",
       "processing_attempts": 0,
@@ -14042,7 +14051,7 @@
     },
     "a62a7131efd79a77008df54da198731103221b15f1c7fcbead63112a1956e0e1": {
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "item": {
         "title": "Self-Regulatory Organizations; Investors Exchange LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 11.190(g)",
         "summary": "Self-Regulatory Organizations; Investors Exchange LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 11.190(g)",
@@ -14059,11 +14068,11 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:24.343288+00:00",
+      "checked_at": "2026-12-16T18:00:41.357196+00:00",
       "source_sha256": "aef14fa2923a8cb58e8105bbb3fe5527f76aaba524e52ce12dfda141c6812f9f",
       "source_text_sha256": "55595d951f0e6fc916eb0a80335d519f4e070dee0f0c0dbc3dd1f4fd3c67255b",
       "error": "statutory reference is absent from the selected source ranges",
-      "processing_attempts": 1,
+      "processing_attempts": 2,
       "assessment_coverage": {
         "scope": "unassessed",
         "selection_status": "not assessed",
@@ -14074,19 +14083,11 @@
         "passages_read": 0,
         "passages_left": 8,
         "selected_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-      },
-      "failure_history": {
-        "reason": "model assessment unsuccessful",
-        "text_sha256": "55595d951f0e6fc916eb0a80335d519f4e070dee0f0c0dbc3dd1f4fd3c67255b",
-        "failure_kind": "model assessment unsuccessful",
-        "runs": [
-          41
-        ]
       }
     },
     "52241ecc8e333c0bf5e624f072f7f2a05659aa40ab5657b2287a019f6a76cda7": {
       "status": "pending",
-      "attempts": 1,
+      "attempts": 2,
       "item": {
         "title": "Protecting Americans From Foreign Extremism",
         "summary": "Protecting Americans From Foreign Extremism",
@@ -14103,11 +14104,11 @@
         "priority_base": 1
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:05.231976+00:00",
+      "checked_at": "2026-12-16T18:00:33.990910+00:00",
       "source_sha256": "f896b42fcbd91c65a737ae7da87a14847a1706632588137e6921d522106b89cb",
       "source_text_sha256": "c10ee63193d3f5c16d6d7726c125f93772d605fa72d40baf08e1c39c86eee8a8",
       "error": "statutory reference is absent from the selected source ranges",
-      "processing_attempts": 1,
+      "processing_attempts": 2,
       "assessment_coverage": {
         "scope": "unassessed",
         "selection_status": "not assessed",
@@ -14124,7 +14125,8 @@
         "text_sha256": "c10ee63193d3f5c16d6d7726c125f93772d605fa72d40baf08e1c39c86eee8a8",
         "failure_kind": "model assessment unsuccessful",
         "runs": [
-          41
+          41,
+          42
         ]
       }
     },
@@ -14148,8 +14150,8 @@
         "priority_base": 2
       },
       "active": true,
-      "checked_at": "2026-12-15T18:00:32.552506+00:00",
-      "source_sha256": "e11423f05510b1eed971c3d4c6dbdfbdfa7e8880d9759d3ea8c55ee5d512e4e8",
+      "checked_at": "2026-12-16T18:00:50.181196+00:00",
+      "source_sha256": "4a9637054e103cb6149b7aaf91e7afbc52665929bb58bfef051dd36efb9788c8",
       "source_text_sha256": "9aa230a21e17b25d00c30954befe8d3aab7f3c24a38ee28333bfe6274498db5d",
       "processing_attempts": 0,
       "assessment_coverage": {
@@ -14185,12 +14187,171 @@
         "passages_left": 0,
         "selected_text_sha256": "9aa230a21e17b25d00c30954befe8d3aab7f3c24a38ee28333bfe6274498db5d"
       }
+    },
+    "9db72232d1cc853c41238397cfa05237179311c2ba0ff9ffb5b8591574130c41": {
+      "status": "pending",
+      "attempts": 1,
+      "item": {
+        "title": "Authorizing the General Services Administration To Construct, Maintain, and Operate the Douglas Commercial Land Port of Entry",
+        "summary": "Authorizing the General Services Administration To Construct, Maintain, and Operate the Douglas Commercial Land Port of Entry",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25681/authorizing-the-general-services-administration-to-construct-maintain-and-operate-the-douglas",
+        "publication_date": "2026-12-16"
+      },
+      "target": {
+        "id": "us_fed_reg_eo",
+        "name": "US Federal Register (Executive Orders)",
+        "jurisdiction": "United States",
+        "type": "executive_order",
+        "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Btype%5D%5B%5D=PRESDOCU&order=newest",
+        "format": "json_fedreg",
+        "priority_base": 1
+      },
+      "active": true,
+      "checked_at": "2026-12-16T18:00:22.646269+00:00",
+      "source_sha256": "46d055aa10f3b60091b4f33d0c59eaa038520826a43847517e2b3e455d6df890",
+      "source_text_sha256": "fc1fbc777fdb56004e204c34e67f9e9a811c5740f3c7c2d25602a485160f3067",
+      "error": "supporting quote is absent from the selected source ranges",
+      "processing_attempts": 1,
+      "assessment_coverage": {
+        "scope": "unassessed",
+        "selection_status": "not assessed",
+        "selector": "full-text",
+        "text_chars": 7533,
+        "ranges": [],
+        "passages_total": 1,
+        "passages_read": 0,
+        "passages_left": 1,
+        "selected_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "failure_history": {
+        "reason": "model assessment unsuccessful",
+        "text_sha256": "fc1fbc777fdb56004e204c34e67f9e9a811c5740f3c7c2d25602a485160f3067",
+        "failure_kind": "model assessment unsuccessful",
+        "runs": [
+          42
+        ]
+      }
+    },
+    "de6637a0a918fecf8ab8662bb3ca930989739366f30395d62da3deeeb7c7e657": {
+      "status": "evaluated",
+      "attempts": 1,
+      "item": {
+        "title": "Establishing the National Compact To Defeat Violent Crime",
+        "summary": "Establishing the National Compact To Defeat Violent Crime",
+        "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25680/establishing-the-national-compact-to-defeat-violent-crime",
+        "publication_date": "2026-12-16"
+      },
+      "target": {
+        "id": "us_fed_reg_eo",
+        "name": "US Federal Register (Executive Orders)",
+        "jurisdiction": "United States",
+        "type": "executive_order",
+        "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Btype%5D%5B%5D=PRESDOCU&order=newest",
+        "format": "json_fedreg",
+        "priority_base": 1
+      },
+      "active": true,
+      "checked_at": "2026-12-16T18:00:28.457456+00:00",
+      "source_sha256": "27766a8389c55c71fca3d8fc234129bfcbdcc90fb34608c7dcb8531f1355e24f",
+      "source_text_sha256": "256b65d69b0d444e4e507a51ed058f61442385f9d480a84e09a75f93245c0466",
+      "processing_attempts": 0,
+      "assessment_coverage": {
+        "scope": "extracted text",
+        "selection_status": "selected",
+        "selector": "full-text",
+        "text_chars": 6986,
+        "ranges": [
+          [
+            0,
+            6986
+          ]
+        ],
+        "passages_total": 1,
+        "passages_read": 1,
+        "passages_left": 0,
+        "selected_text_sha256": "256b65d69b0d444e4e507a51ed058f61442385f9d480a84e09a75f93245c0466"
+      },
+      "evaluated_text_sha256": "256b65d69b0d444e4e507a51ed058f61442385f9d480a84e09a75f93245c0466",
+      "evaluated_coverage": {
+        "scope": "extracted text",
+        "selection_status": "selected",
+        "selector": "full-text",
+        "text_chars": 6986,
+        "ranges": [
+          [
+            0,
+            6986
+          ]
+        ],
+        "passages_total": 1,
+        "passages_read": 1,
+        "passages_left": 0,
+        "selected_text_sha256": "256b65d69b0d444e4e507a51ed058f61442385f9d480a84e09a75f93245c0466"
+      }
+    },
+    "79821f7405938a973985c3f6a7f506c8a7d50a0652a2cc1023b9949adfcd53ae": {
+      "status": "evaluated",
+      "attempts": 1,
+      "item": {
+        "title": "Guidelines on trusted flaggers under the Digital Services Act",
+        "summary": "<span>Guidelines on trusted flaggers under the Digital Services Act</span>\n<span><span>Anonymous (not verified)</span></span>\n<span><time datetime=\"2026-12-16T11:25:00+01:00\" title=\"Wednesday, December 16, 2026 - 11:25\">Wed, 12/16/2026 - 11:25</time>\n</span>\n\n<div>\n  <div class=\"cnt-thumbnail-media ecl-u-type-m cnt-content-wrapper\">\n        \n              <div class=\"cnt-teaser ecl-u-type-m ecl-u-mb-xl\">\n                                <p class=\"ecl-page-header-standardised__description\">The guidelines on trusted flaggers under the Digital Services Act (DSA) support the effective functioning of the mechanism and reinforce its safeguards.</p>\n\n  \n              </div>\n      <div class=\"cnt-image cnt-media\">\n                     \n            <div>\n\n\n\n\n\n          \n    \n    \n      <div class=\"ecl-media-container\"><figure class=\"ecl-media-container__figure\"><picture class=\"ecl-picture ecl-media-container__picture\"><source><img class=\"ecl-media-container__media\" src=\"https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/DSA_variation_v1_g7WYt4mHKVLFacng5JDt682OqpY_2430401_CyezKHncUj2v8pDLG89lPvBfUY_255060.png?itok=hKk0-qrV\" alt=\"Text &quot;Digital Services Act&quot; inside a white triangle inside a white triangle against a blue background.\"></picture></figure></div>  </div>\n      \n  \n      </div>\n    \n    <div class=\"cnt-main-body ecl-u-type-m\">\n                          <div class=\"ecl\"><div class=\"ecl-u-pa-m\">\n<p><strong>The Guidelines and their two annexes are available at the bottom of the page in all EU official languages.</strong></p>\n</div>\n<p>Trusted flaggers are independent entities with expertise in identifying and notifying specific types of illegal content, such as child sexual abuse material, intellectual property rights infringements and online fraud.</p>\n<p>The Commission has developed guidelines to further clarify the application of this mechanism under Article 22 of the DSA, reinforce its safeguards and support all stakeholders involved, including existing and prospective trusted flaggers, online platforms, <a href=\"https://digital-strategy.ec.europa.eu/en/policies/dsa-dscs\">Digital Services Coordinators (DSCs)</a> and civil society.</p>\n<p>The guidelines address key elements of the <a href=\"https://digital-strategy.ec.europa.eu/en/policies/trusted-flaggers-under-dsa\">trusted flagger mechanism</a> under Article 22 of the DSA, including:</p>\n<ul>\n<li>The process of awarding trusted flagger status, which falls within the competence of DSCs, for example in the case of entities established across Member States or the type of supporting documents to be provided.</li>\n<li>Eligibility conditions for trusted flaggers, including the need to demonstrate for proven expertise in detecting and identifying specific types of illegal content, independence from online platforms, impartiality and freedom from political or other influence that could undermine their objectivity.</li>\n<li>Mechanisms to safeguard the integrity of the system, including procedures for suspending and revoking trusted flagger status where the relevant conditions are no longer met. It provides guidance to DSCs on how to maintain oversight on trusted flaggers activities.</li>\n<li>Technical and practical aspects of submitting and processing notices which flag illegal content to facilitate effective cooperation between trusted flaggers and providers of online platforms. It addresses, in particular, the interplay between notices submitted by trusted flaggers and those submitted by users.</li>\n<li>Annual transparency reporting requirements to strengthen public transparency and scrutiny of the activities of trusted flaggers. This should facilitate reporting by trusted flaggers by clarifying what information trusted flaggers should report and enable stronger consistency within the ecosystem.<br>Transparency reporting is particularly important in helping the general public better understand the work of trusted flaggers and the broader challenges posed by illegal content online.</li>\n</ul>\n<p>The guidelines take due account of the <a href=\"https://digital-strategy.ec.europa.eu/en/news-redirect/970137\">feedback received during the targeted consultation</a> on the draft guidelines, which received contributions from stakeholders with relevant experience and expertise, including online platform providers, trusted flaggers, researchers and civil society organisations.</p>\n<p>The guidelines were adopted following consultation with the <a href=\"https://digital-strategy.ec.europa.eu/en/policies/dsa-board\">European Board for Digital Services</a>.</p>\n<p><strong>Explore more:</strong></p>\n<ul>\n<li><a href=\"https://digital-strategy.ec.europa.eu/en/faqs/trusted-flaggers-under-digital-services-act-glance\">Questions &amp; answers about the Trusted Flaggers</a></li>\n<li><a href=\"https://digital-strategy.ec.europa.eu/en/factpages/who-are-trusted-flaggers-under-digital-services-act\">Who are the Trusted Flaggers under the Digital Services Act?</a> (factsheet)</li>\n</ul>\n<h2>Background</h2>\n<p>Under the DSA, providers of online platforms must give priority to notices submitted by trusted flaggers, as these notices are expected to be more accurate and easier to process (while they must also process notices coming to them from all users of their services). Online platforms remain responsible for assessing whether the notified content is illegal and whether any content moderation action is necessary.</p>\n<p>Voluntary cooperation mechanisms between online platforms and organisations with expertise in specific areas of illegal content predate the DSA and have a demonstrated track record of success, for example in combating the dissemination of child sexual abuse material and supporting copyright enforcement.</p>\n<p>Article 22 of the DSA codified and harmonised these mechanisms across the EU and introduced safeguards to ensure that trusted flaggers operate independently, objectively and transparently. It also introduced new rules to enhance public scrutiny of their activities and ensure full respect for fundamental rights, including freedom of expression.</p>\n<p>Since the implementation of the DSA in 2024, almost 100 entities have been awarded trusted flagger status across a diverse range of areas of expertise. During this period, trusted flaggers, online platforms, DSCs and the Commission have gained valuable practical experience on the functioning of the mechanism.</p></div>\n\n              \n<h2>Downloads</h2>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">1. Guidelines_BG</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136650\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">1. Guidelines_CS</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136649\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">1. Guidelines_DA</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136651\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">1. Guidelines_DE</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136657\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">1. Guidelines_EL</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136656\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">1. Guidelines_EN</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136653\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">1. Guidelines_ES</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136652\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">1. Guidelines_FI</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136654\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">1. Guidelines_FR</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136671\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">1. Guidelines_GA</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136668\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">1. Guidelines_HU</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136666\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">1. Guidelines_IT</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136661\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">1. Guidelines_LT</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136660\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">1. Guidelines_LV</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136658\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">1. Guidelines_MT</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136672\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">1. Guidelines_NL</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136670\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">1. Guidelines_PL</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136669\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">1. Guidelines_RO</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136664\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">1. Guidelines_SK</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136663\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">1. Guidelines_SL</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136662\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">1. Guidelines_SV</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136659\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">2. Annex I_BG</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136673\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">2. Annex I_CS</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136678\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">2. Annex I_DA</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136680\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">2. Annex I_DE</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136674\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">2. Annex I_EL</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136675\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">2. Annex I_EN</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136679\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">2. Annex I_ES</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136677\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">2. Annex I_ET</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136676\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">2. Annex I_FI</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136681\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">2. Annex I_FR</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136682\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">2. Annex I_GA</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136683\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">2. Annex I_HR</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136688\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">2. Annex I_HU</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136690\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">2. Annex I_IT</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136687\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">2. Annex I_LT</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136692\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">2. Annex I_LV</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136694\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">2. Annex I_MT</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136696\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">2. Annex I_NL</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136695\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">2. Annex I_PL</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136693\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">2. Annex I_PT</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136691\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">2. Annex I_RO</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136685\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">2. Annex I_SK</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136689\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">2. Annex I_SL</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136686\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">2. Annex I_SV</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136684\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">3. Annex II_BG</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136697\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">3. Annex II_CS</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136700\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">3. Annex II_DA</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136705\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">3. Annex II_DE</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136699\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">3. Annex II_EL</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136702\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">3. Annex II_EN</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136701\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">3. Annex II_ES</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136698\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">3. Annex II_ET</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136703\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">3. Annex II_FI</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136704\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">3. Annex II_FR</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136706\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">3. Annex II_GA</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136708\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">3. Annex II_HR</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136711\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">3. Annex II_HU</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136710\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">3. Annex II_IT</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136712\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">3. Annex II_LT</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136716\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">3. Annex II_LV</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136720\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">3. Annex II_MT</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136719\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">3. Annex II_NL</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136718\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">3. Annex II_PL</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136717\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">3. Annex II_PT</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136715\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">3. Annex II_RO</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136713\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">3. Annex II_SK</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136714\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">3. Annex II_SL</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136709\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">3. Annex II_SV</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136707\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">Guidelines_ET</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136655\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">Guidelines_HR</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136665\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n<div data-ecl-auto-init=\"FileDownload\" class=\"ecl-u-mt-m ecl-u-mt-lg-xl ecl-file\" data-ecl-file=\"true\" data-ecl-auto-initialized=\"true\">\n  <div class=\"ecl-file__container\">\n    <span class=\"wt-icon--file ecl-icon ecl-icon--2xl ecl-icon--file\" aria-hidden=\"true\"></span>    <div class=\"ecl-file__info\">\n      <div class=\"ecl-file__title\">Guidelines_PT</div>\n    </div>\n    <a download href=\"https://ec.europa.eu/newsroom/dae/redirection/document/136667\" class=\"ecl-u-mt-xl ecl-file__download ecl-link ecl-link--standalone ecl-link--icon ecl-link--icon-after\">\n      <span class=\"ecl-link__label\">Download</span>&nbsp;\n      <span class=\"wt-icon--download ecl-icon ecl-icon--fluid ecl-icon--download\" aria-hidden=\"true\"></span>    </a>\n  </div>\n</div>\n\n  \n          </div>\n    <div class=\"cnt-aside ecl-u-type-m\">\n      <aside class=\"ecl-u-height-100\">\n                              <h3>Related topics</h3>\n  <a href=\"https://digital-strategy.ec.europa.eu/en/related-content?topic=150\" class=\"ecl-tag ecl-u-mb-xs\">Online platforms and e-commerce</a>\n  <a href=\"https://digital-strategy.ec.europa.eu/en/related-content?topic=193\" class=\"ecl-tag ecl-u-mb-xs\">DSA - Digital Services Act</a>\n\n  \n              </aside>\n    </div>\n\n        <div class=\"cnt-bottom ecl-u-pv-xl\">\n      <div class=\"ecl-u-mb-3xl\">\n                  \n                      </div>\n    </div>\n  </div>\n</div>\n  <div class=\"layout layout--onecol\">\n    <div class=\"layout__region layout__region--content\">\n      <div class=\"cnt-last-update-block\">\n  \n    \n      \n\n  </div>\n<div class=\"cnt-print-pdf-block\">\n  \n    \n      \n  \n  </div>\n\n    </div>\n  </div>\n<div class=\"node_view\"></div>",
+        "url": "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
+        "publication_date": "Wed, 16 Dec 2026 10:25:00 +0000"
+      },
+      "target": {
+        "id": "eu_ai_office",
+        "name": "EU AI Office & Digital Strategy",
+        "jurisdiction": "European Union",
+        "type": "regulator_feed",
+        "url": "https://digital-strategy.ec.europa.eu/en/rss.xml",
+        "format": "rss",
+        "filter_ai": true,
+        "priority_base": 1
+      },
+      "active": true,
+      "checked_at": "2026-12-16T18:00:07.654946+00:00",
+      "source_sha256": "7b6fd9d1c624a3566e157f0a6009a2d3a1e91ffd36b68df25a906d865aacd5ff",
+      "source_text_sha256": "d1180ba4bc32134e38ae81bdaa6a52cfd5f826ecb2c579923adb779b4a56e90a",
+      "processing_attempts": 0,
+      "assessment_coverage": {
+        "scope": "extracted text",
+        "selection_status": "selected",
+        "selector": "full-text",
+        "text_chars": 6257,
+        "ranges": [
+          [
+            0,
+            6257
+          ]
+        ],
+        "passages_total": 1,
+        "passages_read": 1,
+        "passages_left": 0,
+        "selected_text_sha256": "d1180ba4bc32134e38ae81bdaa6a52cfd5f826ecb2c579923adb779b4a56e90a"
+      },
+      "evaluated_text_sha256": "d1180ba4bc32134e38ae81bdaa6a52cfd5f826ecb2c579923adb779b4a56e90a",
+      "evaluated_coverage": {
+        "scope": "extracted text",
+        "selection_status": "selected",
+        "selector": "full-text",
+        "text_chars": 6257,
+        "ranges": [
+          [
+            0,
+            6257
+          ]
+        ],
+        "passages_total": 1,
+        "passages_read": 1,
+        "passages_left": 0,
+        "selected_text_sha256": "d1180ba4bc32134e38ae81bdaa6a52cfd5f826ecb2c579923adb779b4a56e90a"
+      }
     }
   },
   "last_pass": {
-    "documents_checked": 50,
+    "documents_checked": 51,
     "documents_deferred": 0,
-    "model_attempts": 3,
+    "model_attempts": 5,
     "pending_evaluations": 5,
     "manual_review_required": 0,
     "not_evaluated_by_reason": {
@@ -14200,12 +14361,13 @@
       "insufficient source text": 1,
       "source response exceeds byte limit": 1
     },
-    "passages_read": 619,
-    "passages_left": 627,
+    "passages_read": 622,
+    "passages_left": 628,
     "passages_only_documents": 73,
-    "documents_with_passages_left": 47,
+    "documents_with_passages_left": 48,
     "coverage_not_recorded": 109,
     "unhealthy_sources": [
+      "us_fed_reg_ai",
       "ftc_press_releases"
     ],
     "pending_notifications": 0
@@ -14219,5 +14381,5 @@
   },
   "pending_notifications": [],
   "last_run_status": "incomplete",
-  "pass_number": 41
+  "pass_number": 42
 }

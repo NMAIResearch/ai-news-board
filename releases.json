@@ -1,12 +1,60 @@
 {
- "generated": "2026-12-15 18:23 UTC",
+ "generated": "2026-12-16 18:21 UTC",
  "window_days": 60,
  "counts": {
-  "total": 87,
-  "closed": 31,
-  "open_weights": 56
+  "total": 88,
+  "closed": 33,
+  "open_weights": 55
  },
  "releases": [
+  {
+   "lab": "Google",
+   "model": "Google: Lyria 4",
+   "id": "google/lyria-4",
+   "date": "2026-12-15",
+   "url": "https://openrouter.ai/google/lyria-4",
+   "context_length": 1048576,
+   "evidence": "closed",
+   "evidence_note": "served over an API only; no artefact to inspect",
+   "hf_id": "",
+   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
+  },
+  {
+   "lab": "Juice",
+   "model": "MagicPath: Juice 1",
+   "id": "juice/juice-1",
+   "date": "2026-12-15",
+   "url": "https://openrouter.ai/juice/juice-1",
+   "context_length": 32000,
+   "evidence": "closed",
+   "evidence_note": "served over an API only; no artefact to inspect",
+   "hf_id": "",
+   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
+  },
+  {
+   "lab": "Alibaba (Qwen)",
+   "model": "Qwen: Qwen3.8 Flash Next",
+   "id": "qwen/qwen3.8-flash-next",
+   "date": "2026-12-15",
+   "url": "https://openrouter.ai/qwen/qwen3.8-flash-next",
+   "context_length": 262144,
+   "evidence": "open-weights",
+   "evidence_note": "weights published at huggingface.co/Qwen/Qwen3.8-Flash-Next; downloadable and hashable",
+   "hf_id": "Qwen/Qwen3.8-Flash-Next",
+   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
+  },
+  {
+   "lab": "Scaledown",
+   "model": "ScaleDown: Toolcall Fast (free)",
+   "id": "scaledown/toolcall-fast",
+   "date": "2026-12-15",
+   "url": "https://openrouter.ai/scaledown/toolcall-fast",
+   "context_length": 100000,
+   "evidence": "closed",
+   "evidence_note": "served over an API only; no artefact to inspect",
+   "hf_id": "",
+   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
+  },
   {
    "lab": "DeepSeek",
    "model": "DeepSeek: DeepSeek V4.1 Flash 1214",
@@ -21,14 +69,50 @@
   },
   {
    "lab": "Nvidia",
-   "model": "Qwen4-35B-NVFP4",
-   "id": "nvidia/Qwen4-35B-NVFP4",
+   "model": "Qwen4-35B-A3B-NVFP4",
+   "id": "nvidia/Qwen4-35B-A3B-NVFP4",
    "date": "2026-12-14",
-   "url": "https://huggingface.co/nvidia/Qwen4-35B-NVFP4",
+   "url": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4",
    "context_length": null,
    "evidence": "open-weights",
    "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "nvidia/Qwen4-35B-NVFP4",
+   "hf_id": "nvidia/Qwen4-35B-A3B-NVFP4",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
+   "lab": "Ai2",
+   "model": "molmoweb2_2B_stage2",
+   "id": "allenai/molmoweb2_2B_stage2",
+   "date": "2026-12-12",
+   "url": "https://huggingface.co/allenai/molmoweb2_2B_stage2",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "allenai/molmoweb2_2B_stage2",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
+   "lab": "Ai2",
+   "model": "molmoweb2_2B_stage1",
+   "id": "allenai/molmoweb2_2B_stage1",
+   "date": "2026-12-12",
+   "url": "https://huggingface.co/allenai/molmoweb2_2B_stage1",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "allenai/molmoweb2_2B_stage1",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
+   "lab": "Ai2",
+   "model": "molmoweb2_2B",
+   "id": "allenai/molmoweb2_2B",
+   "date": "2026-12-12",
+   "url": "https://huggingface.co/allenai/molmoweb2_2B",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "allenai/molmoweb2_2B",
    "source": "Hugging Face API; date is repo creation, not necessarily release"
   },
   {
@@ -177,7 +261,7 @@
   },
   {
    "lab": "Meta",
-   "model": "Meta: Muse Ember 1.1 (free)",
+   "model": "Meta: Muse Ember 1.1",
    "id": "meta/muse-ember-1.1",
    "date": "2026-12-08",
    "url": "https://openrouter.ai/meta/muse-ember-1.1",
@@ -246,42 +330,6 @@
    "evidence_note": "weights published at huggingface.co/Qwen/Qwen4-35B-A3B; downloadable and hashable",
    "hf_id": "Qwen/Qwen4-35B-A3B",
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
-  },
-  {
-   "lab": "Ai2",
-   "model": "specter3-late",
-   "id": "allenai/specter3-late",
-   "date": "2026-12-04",
-   "url": "https://huggingface.co/allenai/specter3-late",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "allenai/specter3-late",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
-  },
-  {
-   "lab": "Ai2",
-   "model": "specter3-large",
-   "id": "allenai/specter3-large",
-   "date": "2026-12-04",
-   "url": "https://huggingface.co/allenai/specter3-large",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "allenai/specter3-large",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
-  },
-  {
-   "lab": "Ai2",
-   "model": "specter3-small",
-   "id": "allenai/specter3-small",
-   "date": "2026-12-04",
-   "url": "https://huggingface.co/allenai/specter3-small",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "allenai/specter3-small",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
   },
   {
    "lab": "Cohere",
@@ -1013,42 +1061,6 @@
    "evidence": "open-weights",
    "evidence_note": "weights published at huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash; downloadable and hashable",
    "hf_id": "MiniMaxAI/MiniMax-M3.1-Flash",
-   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
-  },
-  {
-   "lab": "DeepSeek",
-   "model": "DeepSeek: DeepSeek V4.1 Flash 1017",
-   "id": "deepseek/deepseek-v4.1-flash-1017",
-   "date": "2026-10-17",
-   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-   "context_length": 1048576,
-   "evidence": "open-weights",
-   "evidence_note": "weights published at huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017; downloadable and hashable",
-   "hf_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
-  },
-  {
-   "lab": "DeepSeek",
-   "model": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
-   "id": "deepseek/deepseek-v4.1-flash-1017:tee",
-   "date": "2026-10-17",
-   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017:tee",
-   "context_length": 1048576,
-   "evidence": "open-weights",
-   "evidence_note": "weights published at huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017; downloadable and hashable",
-   "hf_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
-  },
-  {
-   "lab": "Elorian",
-   "model": "Elorian: Glimpse",
-   "id": "elorian/glimpse",
-   "date": "2026-10-17",
-   "url": "https://openrouter.ai/elorian/glimpse",
-   "context_length": 262144,
-   "evidence": "closed",
-   "evidence_note": "served over an API only; no artefact to inspect",
-   "hf_id": "",
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
   }
  ],
