@@ -1,12 +1,24 @@
 {
- "generated": "2026-12-17 18:23 UTC",
+ "generated": "2026-12-18 18:22 UTC",
  "window_days": 60,
  "counts": {
   "total": 93,
-  "closed": 35,
-  "open_weights": 58
+  "closed": 34,
+  "open_weights": 59
  },
  "releases": [
+  {
+   "lab": "Google",
+   "model": "Google: Gemini Helium",
+   "id": "google/gemini-helium",
+   "date": "2026-12-18",
+   "url": "https://openrouter.ai/google/gemini-helium",
+   "context_length": 1048576,
+   "evidence": "closed",
+   "evidence_note": "served over an API only; no artefact to inspect",
+   "hf_id": "",
+   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
+  },
   {
    "lab": "Mistral",
    "model": "Mistral: Mistral 5 Flash",
@@ -14,9 +26,9 @@
    "date": "2026-12-17",
    "url": "https://openrouter.ai/mistralai/mistral-5-flash",
    "context_length": 1048576,
-   "evidence": "closed",
-   "evidence_note": "served over an API only; no artefact to inspect",
-   "hf_id": "",
+   "evidence": "open-weights",
+   "evidence_note": "weights published at huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview; downloadable and hashable",
+   "hf_id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
   },
   {
@@ -26,34 +38,22 @@
    "date": "2026-12-17",
    "url": "https://openrouter.ai/mistralai/mistral-5-nano",
    "context_length": 1048576,
-   "evidence": "closed",
-   "evidence_note": "served over an API only; no artefact to inspect",
-   "hf_id": "",
+   "evidence": "open-weights",
+   "evidence_note": "weights published at huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview; downloadable and hashable",
+   "hf_id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
   },
   {
-   "lab": "Mistral",
-   "model": "NemoChonk-Nano-95B-A7B-Preview",
-   "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "date": "2026-12-16",
-   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "context_length": null,
+   "lab": "Nex Agi",
+   "model": "Nex AGI: Nex-IC",
+   "id": "nex-agi/nex-ic",
+   "date": "2026-12-17",
+   "url": "https://openrouter.ai/nex-agi/nex-ic",
+   "context_length": 262144,
    "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
-  },
-  {
-   "lab": "Mistral",
-   "model": "NemoChonk-Flash-422B-A24B-Preview",
-   "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-   "date": "2026-12-16",
-   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
+   "evidence_note": "weights published at huggingface.co/nex-agi/Nex-IC; downloadable and hashable",
+   "hf_id": "nex-agi/Nex-IC",
+   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
   },
   {
    "lab": "Google",
@@ -157,6 +157,18 @@
    "id": "deepseek/deepseek-v4.1-flash-1214",
    "date": "2026-12-14",
    "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+   "context_length": 1048576,
+   "evidence": "open-weights",
+   "evidence_note": "weights published at huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214; downloadable and hashable",
+   "hf_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
+  },
+  {
+   "lab": "DeepSeek",
+   "model": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+   "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+   "date": "2026-12-14",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee",
    "context_length": 1048576,
    "evidence": "open-weights",
    "evidence_note": "weights published at huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214; downloadable and hashable",
@@ -1109,18 +1121,6 @@
    "evidence": "open-weights",
    "evidence_note": "weights published at huggingface.co/moonshotai/Kimi-K3.1-Pro; downloadable and hashable",
    "hf_id": "moonshotai/Kimi-K3.1-Pro",
-   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
-  },
-  {
-   "lab": "Minimax",
-   "model": "MiniMax: MiniMax M3.1 Flash",
-   "id": "minimax/minimax-m3.1-flash",
-   "date": "2026-10-19",
-   "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-   "context_length": 1048576,
-   "evidence": "open-weights",
-   "evidence_note": "weights published at huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash; downloadable and hashable",
-   "hf_id": "MiniMaxAI/MiniMax-M3.1-Flash",
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
   }
  ],
