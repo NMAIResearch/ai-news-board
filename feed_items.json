@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-18 18:20 UTC",
+ "fetched": "2026-12-19 18:20 UTC",
  "items": [
   {
    "entity": "xAI",
@@ -17,19 +17,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 1,
     "total": 1
    },
-   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "4dbf8524e1ef0536be043606fe5e8c54d9cb51fcf16f22fbd761cdb910da941d",
    "evidence_hash": "4946f283adff667cc4e59cbb9ab2009709b660759f3bac555b809830a1426ced",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Microsoft",
@@ -56,6 +56,175 @@
    "entity_basis": "product:Grok"
   },
   {
+   "entity": "",
+   "headline": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "date": "Fri, 18 Dec 2026",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "n/a",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "techcrunch.com",
+     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "rule",
+   "evidence_coverage": {
+    "seen": 0,
+    "total": 0
+   },
+   "label_evidence": "no figure in 4502 chars of article text",
+   "content_hash": "47b8db3cec20c5c9cf25526a221568a63fa5be52e09aa1f8896e0c3c6ee9a285",
+   "evidence_hash": "e614a00efd83469255047f3ad4f7fbb137477f1ccb712197fd7c43e47ee08e58",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "Microsoft",
+     "count": 3
+    },
+    {
+     "name": "OpenAI",
+     "count": 1
+    },
+    {
+     "name": "Anthropic",
+     "count": 1
+    },
+    {
+     "name": "Nvidia",
+     "count": 1
+    },
+    {
+     "name": "Perplexity",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "a16z",
+   "entity_basis": "unresolved"
+  },
+  {
+   "entity": "Google",
+   "headline": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "date": "Fri, 18 Dec 2026",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "N",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "techcrunch.com",
+     "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 2,
+    "total": 2
+   },
+   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
+   "content_hash": "06be2704cf1e5a190e30460383e35417e996560340fc1915f7d046aadaff0e5d",
+   "evidence_hash": "f8ad4d0cb5848153cb350eae20b12fc2b42c2467f046ad05999efc544aa19233",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "Google",
+     "count": 14
+    },
+    {
+     "name": "Microsoft",
+     "count": 3
+    },
+    {
+     "name": "FTC",
+     "count": 2
+    },
+    {
+     "name": "OpenAI",
+     "count": 1
+    },
+    {
+     "name": "Nvidia",
+     "count": 1
+    },
+    {
+     "name": "Perplexity",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "Electronic Frontier Foundation",
+   "entity_basis": "headline"
+  },
+  {
+   "entity": "Anthropic",
+   "headline": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "date": "Fri, 18 Dec 2026",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "Y",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "techcrunch.com",
+     "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 9,
+    "total": 9
+   },
+   "label_evidence": "model read all 9 figure-sentence(s); 0 of 9 figure-sentence(s) matched a base cue",
+   "content_hash": "0ffbba9c472ee24c3f39cfac9c82960fef347140bcbc982711c5949fc60cae68",
+   "evidence_hash": "cafe5a4e9d6fb4b1bf26e53d4712586b678b47da48d885282be98c95e0fd18e1",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "Anthropic",
+     "count": 31
+    },
+    {
+     "name": "Microsoft",
+     "count": 3
+    },
+    {
+     "name": "OpenAI",
+     "count": 2
+    },
+    {
+     "name": "Google DeepMind",
+     "count": 2
+    },
+    {
+     "name": "Google",
+     "count": 1
+    },
+    {
+     "name": "Nvidia",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "ai safety",
+   "entity_basis": "headline"
+  },
+  {
    "entity": "OpenAI",
    "headline": "OpenAI adds live video chat to ChatGPT",
    "date": "Fri, 18 Dec 2026",
@@ -71,19 +240,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 1,
     "total": 1
    },
-   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "92824c4f69831110aa0f6bae1d12a1bf0e4eea5f621d8ae42362c940db735dda",
    "evidence_hash": "4be75351094c52473b90b51f03f8fd8e45730fdeac008095b87db2d31433ff12",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "OpenAI",
@@ -117,19 +286,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 4 figure-sentence(s); 2 of 4 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 4,
     "total": 4
    },
-   "label_evidence": "model read all 4 figure-sentence(s); 2 of 4 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "77dfe785660fccc240690c7f5cb0976db3cf325796ead1ee7de5ebfe63bbffe5",
    "evidence_hash": "1afa78a551bc2c7afd99533ad57f23a3ad3a70f287e0980947da1eac2c4e9806",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "OpenAI",
@@ -171,19 +340,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 10 figure-sentence(s); 0 of 10 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 10,
     "total": 10
    },
-   "label_evidence": "model read all 10 figure-sentence(s); 0 of 10 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "a2a62cb6e7fdc6e597c5f198a186158a0b82ed9928a3ce47c76572012c6572f9",
    "evidence_hash": "d2cdfba53310f3184a4bce04714733ba5d44115c05769eb1eed579bdf153a1f4",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Microsoft",
@@ -221,19 +390,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 2,
     "total": 2
    },
-   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "338d8e75b520929b3e126f69b3ea805cc0da00a696010fa3e066ed9bfb9a0605",
    "evidence_hash": "077212ee4c6cc166876ea444a9f80db796017e52f89f65ae759b3f711b63be86",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "OpenAI",
@@ -279,18 +448,18 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "label_evidence": "no figure in 4968 chars of article text",
    "evidence_method": "rule",
    "evidence_coverage": {
     "seen": 0,
     "total": 0
    },
-   "label_evidence": "no figure in 4968 chars of article text",
+   "label_schema_version": 2,
    "content_hash": "65444fc5898f900cf691f531287f8a39aec5a386f34086e9bed1b76324e0b247",
    "evidence_hash": "139096d19e583b0ad4485d672326a8ee14f52b5d8e7003678d67c729ac19baec",
-   "label_schema_version": 2,
-   "auto_labelled": true,
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Nvidia",
@@ -313,17 +482,209 @@
    "entity_basis": "headline"
   },
   {
-   "entity": "Nvidia",
-   "headline": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-   "date": "Thu, 17 Dec 2026",
+   "entity": "FTC",
+   "headline": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+   "date": "2026-12-18T17:37",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "N",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "theverge.com",
+     "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 1,
+    "total": 1
+   },
+   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
+   "content_hash": "0e8e863834ae8073083fa5165ee5ead5096c63a793d62c72fd8cc1316dc0525e",
+   "evidence_hash": "8f1ec032b002a0c5bb8c58ce1f3924c831366142fbe71a900989dee0d526f5cf",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "FTC",
+     "count": 4
+    },
+    {
+     "name": "Microsoft",
+     "count": 2
+    },
+    {
+     "name": "Snap",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "",
+   "entity_basis": "headline"
+  },
+  {
+   "entity": "",
+   "headline": "The year AI got better, and the backlash got worse",
+   "date": "2026-12-19T00:56",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "Y",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "theverge.com",
+     "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 6,
+    "total": 6
+   },
+   "label_evidence": "model read all 6 figure-sentence(s); 0 of 6 figure-sentence(s) matched a base cue",
+   "content_hash": "159e9a5efa917101874418a4cfe27d4d10b51fb5e28af609d378ec1a70bf5a4d",
+   "evidence_hash": "fb752eec216f9cc602b37ced78bff3df50ab4baf105eea6a1afc12f6561ad96d",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "OpenAI",
+     "count": 5
+    },
+    {
+     "name": "Anthropic",
+     "count": 5
+    },
+    {
+     "name": "Meta",
+     "count": 5
+    },
+    {
+     "name": "Google",
+     "count": 3
+    },
+    {
+     "name": "Nvidia",
+     "count": 2
+    },
+    {
+     "name": "Microsoft",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "Anthropic",
+   "entity_basis": "tags-name-3-orgs"
+  },
+  {
+   "entity": "",
+   "headline": "Of course AI can’t make GTA VI",
+   "date": "2026-12-18T19:45",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "N",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "theverge.com",
+     "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 3,
+    "total": 3
+   },
+   "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
+   "content_hash": "69b7568301e55ccf1780876a8be25c306bf9891c6c1ff804e4f4a582676d9a31",
+   "evidence_hash": "9c494f24769937c756debff2e0d71c7180335a1129424e79f8a0e6ba7c720d88",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "xAI",
+     "count": 1
+    },
+    {
+     "name": "Snap",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "Gaming",
+   "entity_basis": "unresolved"
+  },
+  {
+   "entity": "",
+   "headline": "Our favorite Installer things of 2026",
+   "date": "2026-12-18T14:59",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "N",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "theverge.com",
+     "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 7,
+    "total": 7
+   },
+   "label_evidence": "model read all 7 figure-sentence(s); 0 of 7 figure-sentence(s) matched a base cue",
+   "content_hash": "1ed7e948e6c8850e0178f27d50ea32e52f9f51b75f9acab233be1cadd24c829e",
+   "evidence_hash": "1747799f33fb1b1371981c634665da0bf093573de499bde738c0212334e2b52f",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "Google",
+     "count": 2
+    },
+    {
+     "name": "Apple",
+     "count": 1
+    },
+    {
+     "name": "Snap",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "Installer",
+   "entity_basis": "unresolved"
+  },
+  {
+   "entity": "OpenAI",
+   "headline": "ChatGPT’s Skydive voice control is now on Windows",
+   "date": "2026-12-18T18:04",
    "topic": "",
    "claim_type": "unclassified",
    "denominator_stated": "n/a",
    "reviewed": false,
    "sources": [
     {
-     "name": "techcrunch.com",
-     "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+     "name": "theverge.com",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
      "source_type": "trade-press",
      "source_tier": 3
     }
@@ -334,148 +695,24 @@
     "seen": 0,
     "total": 0
    },
-   "label_evidence": "no figure in 4249 chars of article text",
-   "content_hash": "20a1360e02e1c9494a896ab8b55857813001061cce52c4a8ecb42aa047910c80",
-   "evidence_hash": "cafa9aba265ea7cdf27ea5dd4167eac0618f2139054fc3cf93913b10b4367d85",
+   "label_evidence": "no figure in 2070 chars of article text",
+   "content_hash": "a89ada0db2a660751da08d7ffa1880e80bed00ee17a43d123e15eabd9c62bdd4",
+   "evidence_hash": "a746435189d78912eda03923709eaf17abcc712c5178702ec12d759db1042d76",
    "label_schema_version": 2,
    "auto_labelled": true,
    "label_source": "machine",
    "mentions": [
     {
-     "name": "Nvidia",
-     "count": 12
-    },
-    {
-     "name": "Microsoft",
-     "count": 3
-    },
-    {
      "name": "OpenAI",
-     "count": 1
+     "count": 7
     },
     {
-     "name": "Anthropic",
-     "count": 1
-    },
-    {
-     "name": "Perplexity",
+     "name": "Snap",
      "count": 1
     }
    ],
-   "publisher_topic": "export",
-   "entity_basis": "tag"
-  },
-  {
-   "entity": "",
-   "headline": "Small pipes could be a big business—if Autofac can automate it",
-   "date": "Thu, 17 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "partial",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "techcrunch.com",
-     "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 2,
-    "total": 2
-   },
-   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
-   "content_hash": "92ac3705c97da448fd323a232d302ce18e08398d70b74eaa9890f971b3119d27",
-   "evidence_hash": "80f5f8ceb2b2f58dbcaea3f7894a70b61376c91072a47f29f2ac66235156d831",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_source": "machine",
-   "mentions": [
-    {
-     "name": "Microsoft",
-     "count": 3
-    },
-    {
-     "name": "OpenAI",
-     "count": 1
-    },
-    {
-     "name": "Nvidia",
-     "count": 1
-    },
-    {
-     "name": "xAI",
-     "count": 1
-    },
-    {
-     "name": "Perplexity",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "",
-   "entity_basis": "unresolved"
-  },
-  {
-   "entity": "Mistral",
-   "headline": "Mistral takes aim at China’s open AI dominance with two new models",
-   "date": "Thu, 17 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "partial",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "techcrunch.com",
-     "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 8,
-    "total": 8
-   },
-   "label_evidence": "model read all 8 figure-sentence(s); 0 of 8 figure-sentence(s) matched a base cue",
-   "content_hash": "9ed928c373e45e05a306b20c7b34f9e61bccfc1888dad8cf8a59ce322ca0fc3b",
-   "evidence_hash": "25fc0bdba6368d60ca082cf8bc4d55c5a606e797bdc1ba18bfe1ebe3836bdb39",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_source": "machine",
-   "mentions": [
-    {
-     "name": "Mistral",
-     "count": 19
-    },
-    {
-     "name": "Nvidia",
-     "count": 4
-    },
-    {
-     "name": "Microsoft",
-     "count": 3
-    },
-    {
-     "name": "OpenAI",
-     "count": 1
-    },
-    {
-     "name": "Anthropic",
-     "count": 1
-    },
-    {
-     "name": "Amazon",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "deepseek",
-   "entity_basis": "headline"
+   "publisher_topic": "OpenAI",
+   "entity_basis": "product:ChatGPT"
   },
   {
    "entity": "Anthropic",
@@ -493,19 +730,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 3,
     "total": 3
    },
-   "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "c08f0b818000def23c51f96450688733610a05a1cc243d9a4e7051c9ab142b90",
    "evidence_hash": "aa7ef83237dd96d4466daa3388b92e0c7a04592fddad1edb1fc61e632a723f50",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Anthropic",
@@ -543,19 +780,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 7 figure-sentence(s); 0 of 7 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 7,
     "total": 7
    },
-   "label_evidence": "model read all 7 figure-sentence(s); 0 of 7 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "78ee0065fe12f1f3a73271fb2dc334ee1fbe8dd77d131bf9a1922e3cde4e7e3e",
    "evidence_hash": "25d013c955b4dc650bfafcd12cd860df1c154ac46887582f7040c9f545ceff5d",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Meta",
@@ -593,19 +830,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
-    "seen": 1,
-    "total": 1
+    "seen": 2,
+    "total": 2
    },
-   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
-   "content_hash": "ccad34abd18f34b5787c7bee9f28807c7ff576f8ca069ad143618c7dff7f3645",
-   "evidence_hash": "434714d0e150583125ba8c501ec83a612debd886bd83add16ca192aeffdb9843",
    "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
+   "content_hash": "ccad34abd18f34b5787c7bee9f28807c7ff576f8ca069ad143618c7dff7f3645",
+   "evidence_hash": "dbdaf256650c275c78ea40c26e30594420ed86e6bc4f980117df90343727f6c5",
    "label_source": "machine",
+   "rating": "ok",
+   "auto_labelled_by": "gemma4:12b",
    "mentions": [
     {
      "name": "Nvidia",
@@ -639,19 +876,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 12 figure-sentence(s); 0 of 12 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 12,
     "total": 12
    },
-   "label_evidence": "model read all 12 figure-sentence(s); 0 of 12 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "ceef5eedcfdb4f2d103e74dbffb254de74eadbea287fe1f7581afb10effd441f",
    "evidence_hash": "518db6db237a91e7aae41e052324e36689c6b6bd80379c3bad492e829eb03439",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "OpenAI",
@@ -670,212 +907,40 @@
    "entity_basis": "tag"
   },
   {
-   "entity": "Anthropic",
-   "headline": "You can use Claude to dictate text in other apps and websites now",
-   "date": "2026-12-17T13:38",
+   "entity": "Google",
+   "headline": "Mom sues Google, says Gemini urged teen daughter to run away",
+   "date": "Fri, 18 Dec 2026",
    "topic": "",
    "claim_type": "unclassified",
-   "denominator_stated": "Y",
+   "denominator_stated": "n/a",
    "reviewed": false,
    "sources": [
     {
-     "name": "theverge.com",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+     "name": "arstechnica.com",
+     "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
      "source_type": "trade-press",
      "source_tier": 3
     }
    ],
-   "auto_labelled": true,
-   "label_evidence": "all 1 figure-sentence(s) state a base",
+   "rating": "ok",
    "evidence_method": "rule",
    "evidence_coverage": {
-    "seen": 1,
-    "total": 1
-   },
-   "label_schema_version": 2,
-   "content_hash": "fa2791efd3ddcd0947bdbde0f0c0fce00d450e2a16af3174caad04828c837b1e",
-   "evidence_hash": "7a3a490bbf9067a706b8245188fe1994fc6f21e91bb00d1f31077c985b652cd4",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [
-    {
-     "name": "Anthropic",
-     "count": 7
-    }
-   ],
-   "publisher_topic": "Anthropic",
-   "entity_basis": "product:Claude"
-  },
-  {
-   "entity": "",
-   "headline": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-   "date": "2026-12-17T14:13",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "N",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "theverge.com",
-     "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 27 figure-sentence(s); 1 of 27 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 27,
-    "total": 27
-   },
-   "label_schema_version": 2,
-   "content_hash": "fc20ed5fea05815fa5a037aa10f2d6297f6b914435fa04518dbb31184277c643",
-   "evidence_hash": "672d003e89afcba7ee623c9bd5c3950d7f31fce664cb2a2d81f02b508bad98a0",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [
-    {
-     "name": "Apple",
-     "count": 7
-    },
-    {
-     "name": "Meta",
-     "count": 5
-    },
-    {
-     "name": "Google",
-     "count": 2
-    }
-   ],
-   "publisher_topic": "Apps",
-   "entity_basis": "unresolved"
-  },
-  {
-   "entity": "",
-   "headline": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-   "date": "2026-12-16T17:15",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "N",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "theverge.com",
-     "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 2,
-    "total": 2
-   },
-   "label_schema_version": 2,
-   "content_hash": "b5024c3dcc4be9a4fbf96524a4322c973451708ee4c00c554023b4c6de2463d2",
-   "evidence_hash": "ef954c809470c1fc5ffdd841610570936aee1610b7303df53a116d9c51434a64",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [
-    {
-     "name": "Meta",
-     "count": 7
-    },
-    {
-     "name": "OpenAI",
-     "count": 5
-    },
-    {
-     "name": "xAI",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "Meta",
-   "entity_basis": "tags-name-2-orgs"
-  },
-  {
-   "entity": "Meta",
-   "headline": "You can talk to Muse on Meta’s AI smart glasses now",
-   "date": "2026-12-16T13:00",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "?",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "theverge.com",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model returned an invalid denominator label",
-   "evidence_method": "unassessed",
-   "evidence_coverage": {
     "seen": 0,
-    "total": 1
+    "total": 0
    },
+   "label_evidence": "no figure in 3768 chars of article text",
+   "content_hash": "000fcd3e7c57053ddf7a29b625ee7afd681c7021d2ddd3f4429c7aae959a1383",
+   "evidence_hash": "5f254b6a92ccf217924f0872bddf251b373a37332174e2ea56741624e9ae36a4",
    "label_schema_version": 2,
-   "content_hash": "7cc9d4a504d86518623895874a592fed11752e4a77711417db30256ecffaae40",
-   "evidence_hash": "a29257a69c576cd002c71f07e0cfa4d8d24c9312f863d1905f4eb578e2c1a8bc",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [
-    {
-     "name": "Meta",
-     "count": 19
-    }
-   ],
-   "publisher_topic": "Meta",
-   "entity_basis": "headline"
-  },
-  {
-   "entity": "Google",
-   "headline": "Google scraps plan to force schools to allow AI summaries to use search",
-   "date": "2026-12-16T15:13",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "N",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "theverge.com",
-     "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
    "auto_labelled": true,
-   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 2,
-    "total": 2
-   },
-   "label_schema_version": 2,
-   "content_hash": "f04c8302c269f554bbc70df76ec7e24c0a49194166220618a644d0943fb31138",
-   "evidence_hash": "fb371bd32e9382b33812c1f080a5ff6663d1ed6e90d378c32ee817b5968f7999",
    "label_source": "machine",
-   "rating": "ok",
-   "auto_labelled_by": "gemma4:12b",
    "mentions": [
     {
      "name": "Google",
-     "count": 17
-    },
-    {
-     "name": "FTC",
-     "count": 8
+     "count": 4
     }
    ],
-   "publisher_topic": "Google",
+   "publisher_topic": "",
    "entity_basis": "headline"
   },
   {
@@ -895,18 +960,18 @@
     }
    ],
    "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
+   "label_evidence": "model read all 4 figure-sentence(s); 0 of 4 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
-    "seen": 3,
-    "total": 3
+    "seen": 4,
+    "total": 4
    },
    "label_schema_version": 2,
    "content_hash": "b093244f6807d6d888c3b22f94a4d4e0a38f751345df89afc8a019ce6a2c3e3c",
-   "evidence_hash": "417b6cdb5809c340ddb4e19b01bbe149e083ffedcb99ebd6c1f5ec3809f44c56",
+   "evidence_hash": "3283af56b9552b0ee9622d514187d9b888f962aa634a42e0e711ca5e4921c509",
    "label_source": "machine",
    "rating": "ok",
+   "auto_labelled_by": "gemma4:12b",
    "mentions": [
     {
      "name": "xAI",
@@ -948,19 +1013,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 4 figure-sentence(s); 1 of 4 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 4,
     "total": 4
    },
-   "label_evidence": "model read all 4 figure-sentence(s); 1 of 4 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "c03aea72be4dd1caf78dd002f867462b24b76fd80abe2de8623eb2d0479fefdf",
    "evidence_hash": "bf4eab2a2d9105d464b52f101efa1ffbaebbc4c26c2b6916ac26a55e9fdae09e",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [],
    "publisher_topic": "",
    "entity_basis": "unresolved"
@@ -981,19 +1046,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 3,
     "total": 3
    },
-   "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "36aa30b626dfee84500e35e22ac561fa6e0827659959de44544c75d7d6a70a22",
    "evidence_hash": "76f3048418780ce70caf4be394e2c80088787ed6a463020c6792b685f084a5a0",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Anthropic",
@@ -1019,19 +1084,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 4 figure-sentence(s); 1 of 4 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 4,
     "total": 4
    },
-   "label_evidence": "model read all 4 figure-sentence(s); 1 of 4 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "82ad7b1e8f06559eb44357658e7daa5f7c139437454c7e3fb56f16cd1a738e19",
    "evidence_hash": "1bea54b183cc476dfe34c5d687aebe95b6bd3261c4d4e19a39c313131a0490b0",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Google",
@@ -1057,19 +1122,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 1,
     "total": 1
    },
-   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "da34ead46b41b952c2e1f0f5d676bdc1d9984898be33ab5fc9eadf21571f23fe",
    "evidence_hash": "dc71e88156c4d677663648a28c24e630ede0e351c9519a23563dd379427b6bd5",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "OpenAI",
@@ -1099,19 +1164,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 2,
     "total": 2
    },
-   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "4ca7701d8700a6014cabfae785939c2e5a141abad9bb570fa39b4c8d1d2efdb9",
    "evidence_hash": "b97fc16100bc0f362438f1d61c45f2ada4f9a78ce2a88bcd567e6f6ba4700bbd",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "OpenAI",
@@ -1240,48 +1305,6 @@
    "entity_basis": "unresolved"
   },
   {
-   "entity": "Google",
-   "headline": "Google’s hard stance on AI search in schools just cost it $1 billion",
-   "date": "Wed, 16 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "partial",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "arstechnica.com",
-     "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 2 figure-sentence(s); 1 of 2 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 2,
-    "total": 2
-   },
-   "label_schema_version": 2,
-   "content_hash": "b79eed10d598a1be7545254c93daf327826db683609f278ba9e797a892fa65de",
-   "evidence_hash": "6ca8b9713deafd78f191099ebb4efdac9bd8ffb1feb8a1eaa1d86044f809d0b7",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [
-    {
-     "name": "Google",
-     "count": 36
-    },
-    {
-     "name": "FTC",
-     "count": 11
-    }
-   ],
-   "publisher_topic": "",
-   "entity_basis": "headline"
-  },
-  {
    "entity": "Google DeepMind",
    "headline": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
    "date": "Wed, 16 Dec 2026",
@@ -1297,19 +1320,19 @@
      "source_tier": 5
     }
    ],
-   "rating": "trusted",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 6 figure-sentence(s); 2 of 6 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 6,
     "total": 6
    },
-   "label_evidence": "model read all 6 figure-sentence(s); 2 of 6 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "06454c283822c3bf0c4050f8d6be97ae0007355378a69aee9b90b17498cb326b",
    "evidence_hash": "4fe9b96fdb8e9fd4ba4cc9a537ec9fac5f0ea75d7f7b66ed99ec8fc7307ecf3f",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "trusted",
    "mentions": [
     {
      "name": "Meta",
@@ -1339,19 +1362,19 @@
      "source_tier": 5
     }
    ],
-   "rating": "trusted",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 21 figure-sentence(s); 3 of 21 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 21,
     "total": 21
    },
-   "label_evidence": "model read all 21 figure-sentence(s); 3 of 21 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "e3621475568565bc28915061374b234add57b9174e53cfa557968840e45a838f",
    "evidence_hash": "027615e15cddf8f438d42fbc82a4f98839d17254ea6d71a0d6e73ce7919fe362",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "trusted",
    "mentions": [
     {
      "name": "Meta",
@@ -1381,19 +1404,19 @@
      "source_tier": 5
     }
    ],
-   "rating": "trusted",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 20 figure-sentence(s); 0 of 20 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 20,
     "total": 20
    },
-   "label_evidence": "model read all 20 figure-sentence(s); 0 of 20 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "9852bf7a2a510423d30204a595460db72e91301b7d17c16efb7076a2a7cb647b",
    "evidence_hash": "cac734f26025d251d6608ac00078e7f83d492582d7427445a4662d22e967604e",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "trusted",
    "mentions": [
     {
      "name": "Meta",
@@ -1419,19 +1442,19 @@
      "source_tier": 5
     }
    ],
-   "rating": "trusted",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 15 figure-sentence(s); 2 of 15 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 15,
     "total": 15
    },
-   "label_evidence": "model read all 15 figure-sentence(s); 2 of 15 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "8ac9df7d64c7fe00cded1f04a95dca7204416766012618fe5d6187ddbd96fc16",
    "evidence_hash": "05b32914893077a83cf44e11a4e7c0aabc67a1e4f0d41aaf474ca72baadbde01",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "trusted",
    "mentions": [
     {
      "name": "Meta",
@@ -1457,19 +1480,19 @@
      "source_tier": 5
     }
    ],
-   "rating": "trusted",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 10 figure-sentence(s); 1 of 10 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 10,
     "total": 10
    },
-   "label_evidence": "model read all 10 figure-sentence(s); 1 of 10 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "623c6515c456e7a8e4ac0868c5078a3a4e0ef9164b54043e135a4eedd585bab4",
    "evidence_hash": "199080f02783386405dda8d118bf59f5d30b3d7d8f228c3d4cfb70d03656a3b1",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "trusted",
    "mentions": [
     {
      "name": "Meta",
@@ -1495,19 +1518,19 @@
      "source_tier": 5
     }
    ],
-   "rating": "trusted",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 3,
     "total": 3
    },
-   "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "b3c47aa67270b2d11405c55d04ec04e4d0389566f84b6979ee3bd29dc43d8ae9",
    "evidence_hash": "28a346e4a8589baade771d4f7305432d1a3dbbc9894005c45a7e2530ad660c16",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "trusted",
    "mentions": [],
    "publisher_topic": "",
    "entity_basis": "site"
@@ -1528,19 +1551,19 @@
      "source_tier": 5
     }
    ],
-   "rating": "trusted",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 15 figure-sentence(s); 1 of 15 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 15,
     "total": 15
    },
-   "label_evidence": "model read all 15 figure-sentence(s); 1 of 15 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "8174d68ac866e0a192776a8d2a8a6eb804787dcc50b72da8d0045ab71d326583",
    "evidence_hash": "ca1ce550911f088d83e905a4c536e03eca9cddd07a8d6927140c2c63040cfe94",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "trusted",
    "mentions": [
     {
      "name": "Meta",
@@ -1566,18 +1589,18 @@
      "source_tier": 5
     }
    ],
-   "rating": "trusted",
+   "auto_labelled": true,
+   "label_evidence": "no figure in 21 chars of article text",
    "evidence_method": "rule",
    "evidence_coverage": {
     "seen": 0,
     "total": 0
    },
-   "label_evidence": "no figure in 21 chars of article text",
+   "label_schema_version": 2,
    "content_hash": "90387301cd40462827f007d5a127401749acf2e44e860c4555e07b5e7aa2b511",
    "evidence_hash": "ed74951cb868bee55689249285a9fa20c88154f4ff438f76862f80dc73eda762",
-   "label_schema_version": 2,
-   "auto_labelled": true,
    "label_source": "machine",
+   "rating": "trusted",
    "mentions": [],
    "publisher_topic": "",
    "entity_basis": "site"
@@ -1598,19 +1621,19 @@
      "source_tier": 5
     }
    ],
-   "rating": "trusted",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 22 figure-sentence(s); 0 of 22 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 22,
     "total": 22
    },
-   "label_evidence": "model read all 22 figure-sentence(s); 0 of 22 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "4e2be55576de78f8b40efdfbd4508fdde5b55592487efdb94796825015ca8cef",
    "evidence_hash": "c400bef6cc22474eb5611483eae20adeb1f180f5c508ee0dd998a4fafbe5658c",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "trusted",
    "mentions": [
     {
      "name": "Meta",
@@ -1619,358 +1642,6 @@
    ],
    "publisher_topic": "None",
    "entity_basis": "site"
-  },
-  {
-   "entity": "Google",
-   "headline": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-   "date": "Wed, 16 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "?",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "reuters.com",
-     "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
-   "auto_labelled": true,
-   "label_evidence": "article not fetched (robots-disallowed)",
-   "evidence_method": "unassessed",
-   "evidence_coverage": {
-    "seen": 0,
-    "total": 0
-   },
-   "label_schema_version": 2,
-   "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-   "evidence_hash": "bd7f46b6d19ecd022b6a45257a79043e176347e06896ab63a1fda00572b0f4d8",
-   "label_source": "machine",
-   "rating": "trusted",
-   "mentions": [],
-   "publisher_topic": "",
-   "entity_basis": "headline"
-  },
-  {
-   "entity": "Anthropic",
-   "headline": "Anthropic's Rattle Language",
-   "date": "Fri, 18 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "Y",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "github.com",
-     "url": "https://github.com/anthropics/rattle",
-     "source_type": "other",
-     "source_tier": 3
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 4,
-    "total": 4
-   },
-   "label_evidence": "model read all 4 figure-sentence(s); 0 of 4 figure-sentence(s) matched a base cue",
-   "content_hash": "b4de1742b44bca88246fd1442bf77adaa09974f613281c7f1e3ea779234b16be",
-   "evidence_hash": "7072f5557e27be3ade2cb4dc7496351855c1e93bf1ea00d6764be9492e6b7ee1",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_source": "machine",
-   "mentions": [
-    {
-     "name": "Anthropic",
-     "count": 1
-    },
-    {
-     "name": "GCC",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "",
-   "entity_basis": "headline"
-  },
-  {
-   "entity": "",
-   "headline": "Lies, Damned Lies, and AI Benchmarks",
-   "date": "2026-12-17",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "Y",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "hamel.dev",
-     "url": "https://hamel.dev/blog/posts/benchmarks/",
-     "source_type": "other",
-     "source_tier": 3
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 67,
-    "total": 67
-   },
-   "label_evidence": "model read all 67 figure-sentence(s); 17 of 67 figure-sentence(s) matched a base cue",
-   "content_hash": "959e036c79472a6300f613047d975931e1f428c7e44b447917b3864375b7fb82",
-   "evidence_hash": "d2c962b29c8e000f1808405bb862e83fc8c2da60a26f8a3a9b06dfc7898d6625",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_source": "machine",
-   "mentions": [
-    {
-     "name": "Nvidia",
-     "count": 3
-    },
-    {
-     "name": "Anthropic",
-     "count": 2
-    }
-   ],
-   "publisher_topic": "",
-   "entity_basis": "unresolved"
-  },
-  {
-   "entity": "OpenAI",
-   "headline": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-   "date": "Fri, 18 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "N",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "github.com",
-     "url": "https://github.com/web-casa/divemakeup",
-     "source_type": "other",
-     "source_tier": 3
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 38,
-    "total": 38
-   },
-   "label_evidence": "model read all 38 figure-sentence(s); 1 of 38 figure-sentence(s) matched a base cue",
-   "content_hash": "d612649456af5bf6acf046666a613fd67b2013e16e45d3ad43828f96b8c8c971",
-   "evidence_hash": "91ef0a742404e89f986bad0625d21716b421bd01fc068eddde0be523e6d1d19f",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_source": "machine",
-   "mentions": [
-    {
-     "name": "OpenAI",
-     "count": 12
-    },
-    {
-     "name": "Apple",
-     "count": 3
-    },
-    {
-     "name": "Anthropic",
-     "count": 1
-    },
-    {
-     "name": "Microsoft",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "",
-   "entity_basis": "headline"
-  },
-  {
-   "entity": "",
-   "headline": "AI companies said the quiet part out loud",
-   "date": "2026-12-17",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "Y",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "coryalthoff.com",
-     "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-     "source_type": "other",
-     "source_tier": 3
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 6,
-    "total": 6
-   },
-   "label_evidence": "model read all 6 figure-sentence(s); 2 of 6 figure-sentence(s) matched a base cue",
-   "content_hash": "dea671b7837e17657eae396f9262eb59bed6d5b388a48921ab561d0641160829",
-   "evidence_hash": "b63a10e4b4d5e0249415b9cb83fb6ddbef79dbd07d7a2947becdd61f54869a23",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_source": "machine",
-   "mentions": [
-    {
-     "name": "Anthropic",
-     "count": 1
-    },
-    {
-     "name": "Google",
-     "count": 1
-    },
-    {
-     "name": "Microsoft",
-     "count": 1
-    },
-    {
-     "name": "Meta",
-     "count": 1
-    },
-    {
-     "name": "Amazon",
-     "count": 1
-    },
-    {
-     "name": "xAI",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "",
-   "entity_basis": "unresolved"
-  },
-  {
-   "entity": "",
-   "headline": "If AI takes all the jobs, what will people do all day?",
-   "date": "2026-12-17",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "?",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "economist.com",
-     "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-     "source_type": "other",
-     "source_tier": 3
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "unassessed",
-   "evidence_coverage": {
-    "seen": 0,
-    "total": 0
-   },
-   "label_evidence": "article not fetched (http-403)",
-   "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-   "evidence_hash": "bd7f46b6d19ecd022b6a45257a79043e176347e06896ab63a1fda00572b0f4d8",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "label_source": "machine",
-   "mentions": [],
-   "publisher_topic": "",
-   "entity_basis": "unresolved"
-  },
-  {
-   "entity": "Anthropic",
-   "headline": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-   "date": "2026-12-16",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "n/a",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "proofsandprompts.com",
-     "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
-     "source_type": "other",
-     "source_tier": 3
-    }
-   ],
-   "auto_labelled": true,
-   "label_evidence": "no figure in 211 chars of article text",
-   "evidence_method": "rule",
-   "evidence_coverage": {
-    "seen": 0,
-    "total": 0
-   },
-   "label_schema_version": 2,
-   "content_hash": "a22502e3221b463cb9817f3d61eaaf24b7ca24832799b60c92b97f210f983324",
-   "evidence_hash": "6056910474d571b00c3a41d61f62cd0409fd00bc995c98d52d3351be699c3a1c",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [],
-   "publisher_topic": "",
-   "entity_basis": "headline"
-  },
-  {
-   "entity": "",
-   "headline": "Show HN: I'm 80 and built a wisdom playground with AI",
-   "date": "Wed, 16 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "n/a",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "wisdomtable.ai",
-     "url": "https://wisdomtable.ai/",
-     "source_type": "other",
-     "source_tier": 3
-    }
-   ],
-   "auto_labelled": true,
-   "label_evidence": "no figure in 264 chars of article text",
-   "evidence_method": "rule",
-   "evidence_coverage": {
-    "seen": 0,
-    "total": 0
-   },
-   "label_schema_version": 2,
-   "content_hash": "d5b1ff79af75b18f4618a3041dd64ef889fc1a7afd03d876dc05a4af380bdf97",
-   "evidence_hash": "c2fc84002745a3adf449f85526b73068524527a1fa8293ca45561625844e1cee",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [],
-   "publisher_topic": "",
-   "entity_basis": "unresolved"
-  },
-  {
-   "entity": "",
-   "headline": "You have to be disagreeable to use AI well",
-   "date": "2026-12-01",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "?",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "seangoedecke.com",
-     "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
-     "source_type": "other",
-     "source_tier": 3
-    }
-   ],
-   "auto_labelled": true,
-   "label_evidence": "model review failed; denominator remains unassessed",
-   "evidence_method": "unassessed",
-   "evidence_coverage": {
-    "seen": 0,
-    "total": 10
-   },
-   "label_schema_version": 2,
-   "content_hash": "65a98a4e5edfd1e8b0b6acd26092b492ddc3c770d9f66731189cf14a0c54cd25",
-   "evidence_hash": "6b24eaec92ed98301e186f9c0fbc469c7399c0d155b3ea51af0a9abe4be4d72d",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [],
-   "publisher_topic": "",
-   "entity_basis": "unresolved"
   },
   {
    "entity": "",
@@ -2215,6 +1886,43 @@
    "entity_basis": "headline"
   },
   {
+   "entity": "Nvidia",
+   "headline": "China’s military sought banned Nvidia chips for shadowy air base, records show",
+   "date": "Fri, 18 Dec 2026",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "n/a",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "cset.georgetown.edu",
+     "url": "https://cset.georgetown.edu/article/chinas-military-sought-banned-nvidia-chips-for-shadowy-air-base-records-show/",
+     "source_type": "independent",
+     "source_tier": 2
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "rule",
+   "evidence_coverage": {
+    "seen": 0,
+    "total": 0
+   },
+   "label_evidence": "no figure in 1131 chars of article text",
+   "content_hash": "327bfe1d8813413b292e7df3bc6311c3d138d4b0737ead1786093bac38cb94ca",
+   "evidence_hash": "c54ee1b178a25b6ebef1550bcda6659dc6d2cc7c5ba5f7e353c9db599fe94170",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "Nvidia",
+     "count": 3
+    }
+   ],
+   "publisher_topic": "China",
+   "entity_basis": "headline"
+  },
+  {
    "entity": "",
    "headline": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
    "date": "Wed, 09 Dec 2026",
@@ -2262,18 +1970,18 @@
      "source_tier": 2
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "label_evidence": "no figure in 822 chars of article text",
    "evidence_method": "rule",
    "evidence_coverage": {
     "seen": 0,
     "total": 0
    },
-   "label_evidence": "no figure in 822 chars of article text",
+   "label_schema_version": 2,
    "content_hash": "cf1d0eec28da8213d5a29205efe35737d065a22fa78dbb277dfef3c61a36d709",
    "evidence_hash": "d6b7da60630c5f154c61e8ed0fe2cc1bd734a4241fec955fa810ddd912f087bd",
-   "label_schema_version": 2,
-   "auto_labelled": true,
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [],
    "publisher_topic": "China",
    "entity_basis": "unresolved"
@@ -2348,43 +2056,6 @@
    "entity_basis": "unresolved"
   },
   {
-   "entity": "Nvidia",
-   "headline": "Beyond Nvidia, Democrats set their sights on preventing AI’s worst harms",
-   "date": "Thu, 03 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "n/a",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "cset.georgetown.edu",
-     "url": "https://cset.georgetown.edu/article/beyond-nvidia-democrats-set-their-sights-on-preventing-ais-worst-harms/",
-     "source_type": "independent",
-     "source_tier": 2
-    }
-   ],
-   "auto_labelled": true,
-   "label_evidence": "no figure in 1164 chars of article text",
-   "evidence_method": "rule",
-   "evidence_coverage": {
-    "seen": 0,
-    "total": 0
-   },
-   "label_schema_version": 2,
-   "content_hash": "69f3c68cefec43f69395005e928e3920cfab12f1fb03fb697345f2f06c834beb",
-   "evidence_hash": "00c62b481b4e6bde2abefec818dd88ee72ba86e1b94e6cca95cf794878f7493a",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [
-    {
-     "name": "Nvidia",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "",
-   "entity_basis": "headline"
-  },
-  {
    "entity": "",
    "headline": "AI Now’s Chief AI Scientist Heidy Khlaaf Delivers Keynote at Black Hat Europe 2026",
    "date": "Wed, 16 Dec 2026",
@@ -2400,18 +2071,18 @@
      "source_tier": 2
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "label_evidence": "no figure in 1922 chars of article text",
    "evidence_method": "rule",
    "evidence_coverage": {
     "seen": 0,
     "total": 0
    },
-   "label_evidence": "no figure in 1922 chars of article text",
+   "label_schema_version": 2,
    "content_hash": "dadd1e0d150e72020eb20c51a61210ae347601898bb25a29b3c0d7c7e9b21276",
    "evidence_hash": "b6e921c300cd0b4b79ae05c71b459a621c3eacfc5be32a6e04f84fbbd8b7f114",
-   "label_schema_version": 2,
-   "auto_labelled": true,
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [],
    "publisher_topic": "",
    "entity_basis": "unresolved"
@@ -3019,19 +2690,19 @@
      "source_tier": 5
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 6 figure-sentence(s); 0 of 6 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 6,
     "total": 6
    },
-   "label_evidence": "model read all 6 figure-sentence(s); 0 of 6 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "10c3261005c7a60b99fbff9a5e160fc9f9b133459be8528f32d6394444d35817",
    "evidence_hash": "5973e74ae1a90988d53f876927830c0d104a1e78b60526a1117d5f2cf61b2c21",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Meta",
@@ -3057,19 +2728,19 @@
      "source_tier": 5
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 6 figure-sentence(s); 1 of 6 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 6,
     "total": 6
    },
-   "label_evidence": "model read all 6 figure-sentence(s); 1 of 6 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "7747f4d1d4fca3848326e5852a1d75254a909e67c653ad18e35dd8bedf021a9c",
    "evidence_hash": "b7e2d7d373eaf6eb96ab0a93902525ddaad9d030f87ec53876e2df336b19d523",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Meta",
@@ -3515,6 +3186,56 @@
   },
   {
    "entity": "",
+   "headline": "Evidence of distillation in AI models’ outputs",
+   "date": "Fri, 18 Dec 2026",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "N",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "epochai.substack.com",
+     "url": "https://epochai.substack.com/p/evidence-of-distillation-in-ai-models",
+     "source_type": "tool-vendor",
+     "source_tier": 4
+    }
+   ],
+   "rating": "trusted",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 2,
+    "total": 2
+   },
+   "label_evidence": "model read all 2 figure-sentence(s); 1 of 2 figure-sentence(s) matched a base cue",
+   "content_hash": "9b9c26e4da0221efc35fc0ef42cbf90335c5487a908ec221f0f641a424821628",
+   "evidence_hash": "a68f353d25b74948ab147e3e7986445053af1ce127ddb7cd9702e7845d68fb35",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "OpenAI",
+     "count": 2
+    },
+    {
+     "name": "Anthropic",
+     "count": 2
+    },
+    {
+     "name": "Google DeepMind",
+     "count": 2
+    },
+    {
+     "name": "Google",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "",
+   "entity_basis": "unresolved"
+  },
+  {
+   "entity": "",
    "headline": "What happens if AI revenue growth doesn't slow?",
    "date": "Thu, 10 Dec 2026",
    "topic": "",
@@ -3816,49 +3537,37 @@
    "entity_basis": "unresolved"
   },
   {
-   "entity": "",
-   "headline": "Hundreds of millions of AI agents are coming. Is there work for them?",
-   "date": "Fri, 02 Oct 2026",
+   "entity": "Anthropic",
+   "headline": "Expanding our safeguards on AI research",
+   "date": "2026-12-18",
    "topic": "",
    "claim_type": "unclassified",
-   "denominator_stated": "?",
+   "denominator_stated": "N",
    "reviewed": false,
    "sources": [
     {
-     "name": "epochai.substack.com",
-     "url": "https://epochai.substack.com/p/hundreds-of-millions-of-ai-agents",
-     "source_type": "tool-vendor",
-     "source_tier": 4
+     "name": "anthropic.com",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "source_type": "vendor-own",
+     "source_tier": 5
     }
    ],
-   "auto_labelled": true,
-   "label_evidence": "model review failed; denominator remains unassessed",
-   "evidence_method": "unassessed",
+   "rating": "ok",
+   "evidence_method": "local-model",
    "evidence_coverage": {
-    "seen": 0,
-    "total": 6
+    "seen": 5,
+    "total": 5
    },
+   "label_evidence": "model read all 5 figure-sentence(s); 0 of 5 figure-sentence(s) matched a base cue",
+   "content_hash": "6bf4844442620028be2f2f405aa5fb0ceb73c13ad25aa4b0cf013d13607b9cfd",
+   "evidence_hash": "a6a7ba01eaf8f38e4a5e571d631ae5f38c98af40e4b548a52b61baf3f7b9902e",
    "label_schema_version": 2,
-   "content_hash": "f790b8565bb9186c86fad44e2eb07bf0a5f6137f6f9d4027c337efa2674b88ef",
-   "evidence_hash": "39c38fdc2ac94e55717fdb6b2b149e241d712fc65661b2b6cb60a93a4a5b354d",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
-   "rating": "trusted",
-   "mentions": [
-    {
-     "name": "Anthropic",
-     "count": 2
-    },
-    {
-     "name": "OpenAI",
-     "count": 1
-    },
-    {
-     "name": "Meta",
-     "count": 1
-    }
-   ],
+   "mentions": [],
    "publisher_topic": "",
-   "entity_basis": "unresolved"
+   "entity_basis": "site"
   },
   {
    "entity": "Anthropic",
@@ -3945,39 +3654,6 @@
    "entity_basis": "site"
   },
   {
-   "entity": "Anthropic",
-   "headline": "Policy principles for embedding independent evaluators in frontier AI companies",
-   "date": "2026-12-15",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "N",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "anthropic.com",
-     "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-     "source_type": "vendor-own",
-     "source_tier": 5
-    }
-   ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 1,
-    "total": 1
-   },
-   "label_schema_version": 2,
-   "content_hash": "0b60f88340a68f395b20af79bdb9c1b482570e101158faf52e687df7919e34f6",
-   "evidence_hash": "85bf2986922bbdde7bc3374152084fada2c4835fd453df29502c55e7d62acd10",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [],
-   "publisher_topic": "",
-   "entity_basis": "site"
-  },
-  {
    "entity": "OpenAI",
    "headline": "Introducing GPT-Live-1.2 with full-duplex video",
    "date": "2026-12-18",
@@ -3993,15 +3669,48 @@
      "source_tier": 5
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 34 figure-sentence(s); 5 of 34 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 34,
     "total": 34
    },
-   "label_evidence": "model read all 34 figure-sentence(s); 5 of 34 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "e6decfb7648389550f6f191c3ff4535496d4943b4de31dcfbe9d9e76f78052c2",
    "evidence_hash": "6f3796ec117c170ecb0e4ad7af0fd4b2b1f68873e77fecafffb8a4fd4e58253a",
+   "label_source": "machine",
+   "rating": "ok",
+   "mentions": [],
+   "publisher_topic": "",
+   "entity_basis": "site"
+  },
+  {
+   "entity": "OpenAI",
+   "headline": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "date": "2026-12-18",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "Y",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "openai.com",
+     "url": "https://openai.com/index/human-oversight-of-ai-research/",
+     "source_type": "vendor-own",
+     "source_tier": 5
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 23,
+    "total": 23
+   },
+   "label_evidence": "model read all 23 figure-sentence(s); 5 of 23 figure-sentence(s) matched a base cue",
+   "content_hash": "f7e51b8e8e887fbd1d5ddf8720683870a4b242ff2445c001149ead5d1df0bbd4",
+   "evidence_hash": "6e3fe1cc114fbaebc41e301ec5df649760755edda45b49ee0ca9b5415a04ec97",
    "label_schema_version": 2,
    "auto_labelled": true,
    "auto_labelled_by": "gemma4:12b",
@@ -4043,44 +3752,6 @@
     {
      "name": "Anthropic",
      "count": 1
-    }
-   ],
-   "publisher_topic": "",
-   "entity_basis": "site"
-  },
-  {
-   "entity": "OpenAI",
-   "headline": "Preserving human understanding in the age of superintelligence",
-   "date": "2026-12-14",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "?",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "openai.com",
-     "url": "https://openai.com/index/preserving-human-understanding/",
-     "source_type": "vendor-own",
-     "source_tier": 5
-    }
-   ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model returned an invalid denominator label",
-   "evidence_method": "unassessed",
-   "evidence_coverage": {
-    "seen": 0,
-    "total": 4
-   },
-   "label_schema_version": 2,
-   "content_hash": "3833af0e70bc66e7298a21e4a72adf54e56b9aef2cc65a0c2fdc4eb98bd1bac3",
-   "evidence_hash": "6055c1d069c993c75e18aa74a222ef6a7e14af75228c2f6ad8e0fd492774df59",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [
-    {
-     "name": "Perplexity",
-     "count": 2
     }
    ],
    "publisher_topic": "",
