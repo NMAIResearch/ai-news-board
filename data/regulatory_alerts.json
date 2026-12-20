@@ -1,5 +1,128 @@
 [
   {
+    "id": "alert_ae04e4ef9641d170b36ae265",
+    "timestamp": "2026-12-20T18:00:51.329160+00:00",
+    "alert_schema_version": 2,
+    "source": "US Federal Register (AI Rules & Notices)",
+    "jurisdiction": "United States",
+    "title": "Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Immigrant Visa Program",
+    "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23370/modernizing-the-labor-market-test-and-improving-protections-for-us-workers-in-the-perm-immigrant",
+    "source_queue_priority": 1,
+    "substantive_priority": 5,
+    "is_operator_duty_shift": false,
+    "duty_type": "none",
+    "statutory_reference": null,
+    "summary": "This is a proposed rule (NPRM) from the US Department of Labor's Employment and Training Administration concerning modernisation of the PERM immigrant visa labour certification programme. The document addresses recruitment requirements, notice of filing (NOF) posting obligations, layoff notification duties, electronic correspondence, and appellate procedures for PERM labour certification. It contains no obligations directed at AI operators, AI system developers, or deployers. References to AI in the document are incidental — citing Executive Order 14110 on AI and news articles about tech companies using H-1B visas alongside layoffs — but these are contextual references, not regulatory duties imposed on AI operators. The document status is proposed (not yet binding).",
+    "denominator_disclosed": "partial",
+    "actionable_trigger": "No action required for AI operators. This rule concerns PERM labour certification and does not impose any duty on AI system operators or deployers.",
+    "evaluation_method": "local-model",
+    "model": "qwen4:35b-a3b-q4_K_M",
+    "reviewed": false,
+    "source_sha256": "cf2c5b44c182429ac30e1181e413d6018ad47a53163f784d9db3a9ee520521af",
+    "source_text_sha256": "d134cefcac07d00b40390a842c54e2f6fb6ac3ff602d4702eb443846baa20719",
+    "assessment_version": 4,
+    "assessment_coverage": {
+      "scope": "passages only",
+      "selection_status": "selected",
+      "selector": "ai-keywords-v2",
+      "text_chars": 713503,
+      "ranges": [
+        [
+          0,
+          710
+        ],
+        [
+          36873,
+          38171
+        ],
+        [
+          126630,
+          128026
+        ],
+        [
+          146395,
+          147509
+        ],
+        [
+          216102,
+          217261
+        ],
+        [
+          225011,
+          226366
+        ],
+        [
+          227706,
+          228751
+        ],
+        [
+          315762,
+          317123
+        ],
+        [
+          333071,
+          334399
+        ],
+        [
+          359798,
+          360605
+        ],
+        [
+          688836,
+          690121
+        ]
+      ],
+      "passages_total": 25,
+      "passages_read": 11,
+      "passages_left": 14,
+      "selected_text_sha256": "154ab67c21d01db65b8c92073be318a0b34c841f3603638399e450be91550a3b"
+    },
+    "source_capture_url": "https://www.federalregister.gov/documents/full_text/html/2026/11/17/2026-23370.html",
+    "document_status": "proposed",
+    "ai_relevance": "not_relevant",
+    "evidence_quote": "Establishes an affirmative obligation for employers engaging in layoffs, including the placement of the alien(s) with another employer engaging in layoffs, to affirmatively notify DOL and, where a Form I-140 petition is pending for the alien(s), DHS not later than 5 business days after such layoff(s) occurs, and continually update their recruitment reports throughout the expanded layoff timeframe.",
+    "assessment_error": null
+  },
+  {
+    "id": "alert_3c8b3160439c1ee2dd44dc7e",
+    "timestamp": "2026-12-20T18:00:41.295035+00:00",
+    "alert_schema_version": 2,
+    "source": "NIST AI Safety Institute & Risk Framework",
+    "jurisdiction": "United States",
+    "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
+    "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+    "source_queue_priority": 2,
+    "substantive_priority": null,
+    "is_operator_duty_shift": false,
+    "duty_type": "none",
+    "statutory_reference": null,
+    "summary": "Unassessed capture from NIST AI Safety Institute & Risk Framework: NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
+    "denominator_disclosed": "unassessed",
+    "actionable_trigger": "Review the captured primary document.",
+    "evaluation_method": "unassessed",
+    "model": "qwen4:35b-a3b-q4_K_M",
+    "reviewed": false,
+    "source_sha256": "31937be416dbf25acda74fd6ee8504d03e484c2e537467c298ce0ae573b6d760",
+    "source_text_sha256": "3ac68b6dd82d5e5c479dfe8abaff78c4e973bc14c751332a3052bd560ce06db1",
+    "assessment_version": 4,
+    "assessment_coverage": {
+      "scope": "unassessed",
+      "selection_status": "not assessed",
+      "selector": "full-text",
+      "text_chars": 4472,
+      "ranges": [],
+      "passages_total": 1,
+      "passages_read": 0,
+      "passages_left": 1,
+      "selected_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "source_capture_url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+    "document_status": "unassessed",
+    "ai_relevance": "unassessed",
+    "evidence_quote": null,
+    "assessment_error": "supporting quote is absent from the selected source ranges"
+  },
+  {
     "id": "alert_923e7982972d451ecad58375",
     "timestamp": "2026-12-19T18:01:03.952114+00:00",
     "alert_schema_version": 2,
@@ -33,45 +156,6 @@
       "selected_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "source_capture_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/09/2026-25042.html",
-    "document_status": "unassessed",
-    "ai_relevance": "unassessed",
-    "evidence_quote": null,
-    "assessment_error": "supporting quote is absent from the selected source ranges"
-  },
-  {
-    "id": "alert_3c8b3160439c1ee2dd44dc7e",
-    "timestamp": "2026-12-19T18:00:59.130097+00:00",
-    "alert_schema_version": 2,
-    "source": "NIST AI Safety Institute & Risk Framework",
-    "jurisdiction": "United States",
-    "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
-    "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
-    "source_queue_priority": 2,
-    "substantive_priority": null,
-    "is_operator_duty_shift": false,
-    "duty_type": "none",
-    "statutory_reference": null,
-    "summary": "Unassessed capture from NIST AI Safety Institute & Risk Framework: NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
-    "denominator_disclosed": "unassessed",
-    "actionable_trigger": "Review the captured primary document.",
-    "evaluation_method": "unassessed",
-    "model": "qwen4:35b-a3b-q4_K_M",
-    "reviewed": false,
-    "source_sha256": "3920d85ff25338e5d328761a55521a6e181e7a8c57bb360b21c02f5224c54aee",
-    "source_text_sha256": "3ac68b6dd82d5e5c479dfe8abaff78c4e973bc14c751332a3052bd560ce06db1",
-    "assessment_version": 4,
-    "assessment_coverage": {
-      "scope": "unassessed",
-      "selection_status": "not assessed",
-      "selector": "full-text",
-      "text_chars": 4472,
-      "ranges": [],
-      "passages_total": 1,
-      "passages_read": 0,
-      "passages_left": 1,
-      "selected_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    "source_capture_url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
     "document_status": "unassessed",
     "ai_relevance": "unassessed",
     "evidence_quote": null,
@@ -697,45 +781,6 @@
     "ai_relevance": "not_relevant",
     "evidence_quote": "The Exchange believes offering investors an additional investment tool on a national securities exchange related to some of the most actively traded stocks and options will perfect the mechanism of a free and open market and benefit investors by allowing them to further refine their investment strategies, including using these options to hedge idiosyncratic, even-specific risk embedded in the specific KPIs",
     "assessment_error": null
-  },
-  {
-    "id": "alert_ae04e4ef9641d170b36ae265",
-    "timestamp": "2026-12-13T18:01:02.542020+00:00",
-    "alert_schema_version": 2,
-    "source": "US Federal Register (AI Rules & Notices)",
-    "jurisdiction": "United States",
-    "title": "Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Immigrant Visa Program",
-    "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23370/modernizing-the-labor-market-test-and-improving-protections-for-us-workers-in-the-perm-immigrant",
-    "source_queue_priority": 1,
-    "substantive_priority": null,
-    "is_operator_duty_shift": false,
-    "duty_type": "none",
-    "statutory_reference": null,
-    "summary": "Unassessed capture from US Federal Register (AI Rules & Notices): Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Immigrant Visa Program",
-    "denominator_disclosed": "unassessed",
-    "actionable_trigger": "Review the captured primary document.",
-    "evaluation_method": "unassessed",
-    "model": "qwen4:35b-a3b-q4_K_M",
-    "reviewed": false,
-    "source_sha256": "cf2c5b44c182429ac30e1181e413d6018ad47a53163f784d9db3a9ee520521af",
-    "source_text_sha256": "d134cefcac07d00b40390a842c54e2f6fb6ac3ff602d4702eb443846baa20719",
-    "assessment_version": 4,
-    "assessment_coverage": {
-      "scope": "unassessed",
-      "selection_status": "not assessed",
-      "selector": "ai-keywords-v2",
-      "text_chars": 713503,
-      "ranges": [],
-      "passages_total": 25,
-      "passages_read": 0,
-      "passages_left": 25,
-      "selected_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    "source_capture_url": "https://www.federalregister.gov/documents/full_text/html/2026/11/17/2026-23370.html",
-    "document_status": "unassessed",
-    "ai_relevance": "unassessed",
-    "evidence_quote": null,
-    "assessment_error": "supporting quote is absent from the selected source ranges"
   },
   {
     "id": "alert_aa0b2f33aca655c497d1c396",

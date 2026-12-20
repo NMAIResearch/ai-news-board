@@ -38242,18 +38242,18 @@
   "label_source": "machine"
  },
  "https://www.federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change": {
-  "denominator_stated": "N",
+  "denominator_stated": "partial",
   "auto_labelled": true,
   "auto_labelled_by": "gemma4:12b",
-  "label_evidence": "model read all 374 figure-sentence(s); 4 of 374 figure-sentence(s) matched a base cue",
+  "label_evidence": "model read all 377 figure-sentence(s); 4 of 377 figure-sentence(s) matched a base cue",
   "evidence_method": "local-model",
   "evidence_coverage": {
-   "seen": 374,
-   "total": 374
+   "seen": 377,
+   "total": 377
   },
   "label_schema_version": 2,
   "content_hash": "b0a32e3626b8cc0620d362d65094b90b4506e511e6b2947d7cc307cb616fb03c",
-  "evidence_hash": "d8f7053caec35d58a96774da09ab9aaaec5997922c1a4e6b4f8207b935e6d824",
+  "evidence_hash": "01badb096a6cb4fb526b929519ed5bee749208cb575f54b161dc3bc11adf4567",
   "reviewed": false,
   "label_source": "machine"
  },
@@ -43028,6 +43028,85 @@
   "label_schema_version": 2,
   "content_hash": "f7e51b8e8e887fbd1d5ddf8720683870a4b242ff2445c001149ead5d1df0bbd4",
   "evidence_hash": "6e3fe1cc114fbaebc41e301ec5df649760755edda45b49ee0ca9b5415a04ec97",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/": {
+  "denominator_stated": "?",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model returned an invalid denominator label",
+  "evidence_method": "unassessed",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 2
+  },
+  "label_schema_version": 2,
+  "content_hash": "ecdf3fa3f096596cca58091e4929d3e91a8b21292d3fa052e6771603c4022b34",
+  "evidence_hash": "4104cffd19ba51519430d21010a03664eb6d0fb1f76bb34e5341df3f7897db87",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/": {
+  "denominator_stated": "Y",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 7 figure-sentence(s); 0 of 7 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 7,
+   "total": 7
+  },
+  "label_schema_version": 2,
+  "content_hash": "401268d6fd49d265ce8b6b1a7869bf7dd61ba9e939658d9d545c8cc84d06f922",
+  "evidence_hash": "14eb089d546624cb96aab9a02c7bab6b7029cc971caf35a9297b690c0415a9ec",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/": {
+  "denominator_stated": "n/a",
+  "auto_labelled": true,
+  "label_evidence": "no figure in 1843 chars of article text",
+  "evidence_method": "rule",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 0
+  },
+  "label_schema_version": 2,
+  "content_hash": "22ac07fa11238a019bf7a10b29620886d166044ff2d49353f3099d7bfa61e96a",
+  "evidence_hash": "9168ebf61bc17931661041362a4490696f957ec8ac2837fdd77d51b3ab52406d",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/": {
+  "denominator_stated": "Y",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 2,
+   "total": 2
+  },
+  "label_schema_version": 2,
+  "content_hash": "f6ef18c1a4c126766a52735eaf0098adc23f38eb1ac15e3547c86c34cef07e6b",
+  "evidence_hash": "d7b1306648da7ffc3327f0f0d833f01dcf6d0f571e281f24de1c71331fcdc505",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 5 figure-sentence(s); 0 of 5 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 5,
+   "total": 5
+  },
+  "label_schema_version": 2,
+  "content_hash": "fad624035f6300089ca71e7c2c38854631a76b008686b8641989f54052e55599",
+  "evidence_hash": "c1eef4e8b768b95dc71d3f81e96f39d512d2c0fd151e884814c9fd8ff7a032ef",
   "reviewed": false,
   "label_source": "machine"
  }
