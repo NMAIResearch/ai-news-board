@@ -43314,17 +43314,18 @@
   "label_source": "machine"
  },
  "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/": {
-  "denominator_stated": "?",
+  "denominator_stated": "partial",
   "auto_labelled": true,
-  "label_evidence": "model review failed; denominator remains unassessed",
-  "evidence_method": "unassessed",
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 7 figure-sentence(s); 0 of 7 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
   "evidence_coverage": {
-   "seen": 0,
-   "total": 8
+   "seen": 7,
+   "total": 7
   },
   "label_schema_version": 2,
   "content_hash": "178fe8838514150e67d44b42a845122a8c1b5e0385d9d92ee908e72a2b71c7fa",
-  "evidence_hash": "622b12092bba3ebbbcacda11695d0efc7694070b6f93987cef61dde6dad6119c",
+  "evidence_hash": "7fe50044a748ab139775db84b1304467e095e2c2b5aabe93e07bbd48ad4d0b7d",
   "reviewed": false,
   "label_source": "machine"
  },
@@ -43809,6 +43810,146 @@
   "label_schema_version": 2,
   "content_hash": "c353273221f21ffa9cf350204b6b2f095ef0d92cb92ea4fc0615f4b91eb8f280",
   "evidence_hash": "bc96fc78febbe58bcf85db50cef27cdb549332c237bf70cfa24b42b970277abc",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 3,
+   "total": 3
+  },
+  "label_schema_version": 2,
+  "content_hash": "c2db2368d6d9dbeb027f155d116c0ac4b9c644e57bc89b5d093d058409c3dc6d",
+  "evidence_hash": "aaf58ec31c5ae5a3bef88e599c3b32ebd51b3d2d5a7c6c11af85c89fb9b11688",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/": {
+  "denominator_stated": "n/a",
+  "auto_labelled": true,
+  "label_evidence": "no figure in 3462 chars of article text",
+  "evidence_method": "rule",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 0
+  },
+  "label_schema_version": 2,
+  "content_hash": "38f612bb5cf39bfec03bc177b3bc11d25f325e3d66d9d76ae0f292481c725eaa",
+  "evidence_hash": "d8bbcb760f7224953e64100e440c310c1e1c7c75aa9eccd008f0255850e36d35",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 10 figure-sentence(s); 1 of 10 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 10,
+   "total": 10
+  },
+  "label_schema_version": 2,
+  "content_hash": "125735bb72920d0412f075cdca48627f8df3cb18c7146ea22fe987c6bd736b89",
+  "evidence_hash": "3f4e142062062458bfeb5bc807b80221b3c2fa52ee2e2b803c4264e2b44d6f15",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 1,
+   "total": 1
+  },
+  "label_schema_version": 2,
+  "content_hash": "cedf8d61bfeee4c2bc3cf94ec2bcbdac537aa02e401c19c12be90b2457aa178b",
+  "evidence_hash": "4c7e10997bfd7409aae0cd966c44652c54784f747e86e616512870e51045d5f6",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites": {
+  "denominator_stated": "n/a",
+  "auto_labelled": true,
+  "label_evidence": "no figure in 3505 chars of article text",
+  "evidence_method": "rule",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 0
+  },
+  "label_schema_version": 2,
+  "content_hash": "ab4738e3900dfa82949cebcff6f642feabc49552d8349ebcff7f8acf644f3ad6",
+  "evidence_hash": "a0c15d0064a8755d041443f1e734ee0e9fd8fa470a87079ecf61cbfc12342041",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces": {
+  "denominator_stated": "n/a",
+  "auto_labelled": true,
+  "label_evidence": "no figure in 3769 chars of article text",
+  "evidence_method": "rule",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 0
+  },
+  "label_schema_version": 2,
+  "content_hash": "616c538a1623b20158a67a5bdc2228bf40fc1d95f7fbd6b9358b7f21fb4847d3",
+  "evidence_hash": "48a00146991e45a6e02984d5f6427714512bdf98eaed4e585f6ded3af4763859",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 2 figure-sentence(s); 1 of 2 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 2,
+   "total": 2
+  },
+  "label_schema_version": 2,
+  "content_hash": "a6e25973e14a648465e705a21367e6f28eae277b70a1f75084fec76060076b45",
+  "evidence_hash": "c54ff668cc934d3f9e582538e097b7cd55d487cb772a46332a465c3af4f81ae3",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/": {
+  "denominator_stated": "n/a",
+  "auto_labelled": true,
+  "label_evidence": "no figure in 77 chars of article text",
+  "evidence_method": "rule",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 0
+  },
+  "label_schema_version": 2,
+  "content_hash": "a6db474553801ad352bd2c6f1c3dd2d158dd1c1c6d92ca227b1a1b4b0d6c6740",
+  "evidence_hash": "9674cfa634bed2d6c60d04cccb65947cad5d1bf9137a968fd56f01ca6cff397a",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222": {
+  "denominator_stated": "partial",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 5 figure-sentence(s); 1 of 5 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 5,
+   "total": 5
+  },
+  "label_schema_version": 2,
+  "content_hash": "7491a8c658d04d0243213ae2a5c85de2edc8697b6749003e3e596023e9037a01",
+  "evidence_hash": "20841183be5b688d7922be238a2604969867d85c71e5c59916cdd81b7e0a319d",
   "reviewed": false,
   "label_source": "machine"
  }

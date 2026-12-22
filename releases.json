@@ -1,12 +1,24 @@
 {
- "generated": "2026-12-22 06:13 UTC",
+ "generated": "2026-12-22 18:21 UTC",
  "window_days": 60,
  "counts": {
-  "total": 101,
+  "total": 100,
   "closed": 38,
-  "open_weights": 63
+  "open_weights": 62
  },
  "releases": [
+  {
+   "lab": "Nvidia",
+   "model": "NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+   "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+   "date": "2026-12-22",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
   {
    "lab": "OpenAI",
    "model": "OpenAI: GPT-6.2 Cyber",
@@ -54,6 +66,30 @@
    "evidence_note": "served over an API only; no artefact to inspect",
    "hf_id": "",
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
+  },
+  {
+   "lab": "Nvidia",
+   "model": "NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+   "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+   "date": "2026-12-20",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
+   "lab": "Nvidia",
+   "model": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+   "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+   "date": "2026-12-20",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
   },
   {
    "lab": "Prime Intellect",
@@ -284,18 +320,6 @@
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
   },
   {
-   "lab": "Nvidia",
-   "model": "Qwen4-35B-A3B-NVFP4",
-   "id": "nvidia/Qwen4-35B-A3B-NVFP4",
-   "date": "2026-12-14",
-   "url": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "nvidia/Qwen4-35B-A3B-NVFP4",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
-  },
-  {
    "lab": "IBM",
    "model": "granite-switch-4.2-preview",
    "id": "ibm-granite/granite-switch-4.2-preview",
@@ -341,18 +365,6 @@
    "evidence": "open-weights",
    "evidence_note": "weights on Hugging Face; downloadable and hashable",
    "hf_id": "allenai/molmoweb2_2B",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
-  },
-  {
-   "lab": "Nvidia",
-   "model": "scenefields",
-   "id": "nvidia/scenefields",
-   "date": "2026-12-12",
-   "url": "https://huggingface.co/nvidia/scenefields",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "nvidia/scenefields",
    "source": "Hugging Face API; date is repo creation, not necessarily release"
   },
   {
@@ -425,18 +437,6 @@
    "evidence": "open-weights",
    "evidence_note": "weights on Hugging Face; downloadable and hashable",
    "hf_id": "microsoft/moge-3-vitg",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
-  },
-  {
-   "lab": "Nvidia",
-   "model": "EgoHand-v2-EA",
-   "id": "nvidia/EgoHand-v2-EA",
-   "date": "2026-12-11",
-   "url": "https://huggingface.co/nvidia/EgoHand-v2-EA",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "nvidia/EgoHand-v2-EA",
    "source": "Hugging Face API; date is repo creation, not necessarily release"
   },
   {
@@ -1124,6 +1124,18 @@
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
   },
   {
+   "lab": "Moonshot",
+   "model": "Kimi-K3.1-Pro",
+   "id": "moonshotai/Kimi-K3.1-Pro",
+   "date": "2026-11-02",
+   "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "moonshotai/Kimi-K3.1-Pro",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
    "lab": "OpenAI",
    "model": "OpenAI: GPT-5.6 Cyber",
    "id": "openai/gpt-5.6-cyber",
@@ -1193,30 +1205,6 @@
    "evidence": "closed",
    "evidence_note": "served over an API only; no artefact to inspect",
    "hf_id": "",
-   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
-  },
-  {
-   "lab": "Moonshot",
-   "model": "MoonshotAI: Kimi K3.1 Pro",
-   "id": "moonshotai/kimi-k3.1-pro",
-   "date": "2026-10-23",
-   "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
-   "context_length": 1048576,
-   "evidence": "open-weights",
-   "evidence_note": "weights published at huggingface.co/moonshotai/Kimi-K3.1-Pro; downloadable and hashable",
-   "hf_id": "moonshotai/Kimi-K3.1-Pro",
-   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
-  },
-  {
-   "lab": "Moonshot",
-   "model": "MoonshotAI: Kimi K3.1 Pro (TEE)",
-   "id": "moonshotai/kimi-k3.1-pro:tee",
-   "date": "2026-10-23",
-   "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro:tee",
-   "context_length": 1048576,
-   "evidence": "open-weights",
-   "evidence_note": "weights published at huggingface.co/moonshotai/Kimi-K3.1-Pro; downloadable and hashable",
-   "hf_id": "moonshotai/Kimi-K3.1-Pro",
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
   }
  ],
