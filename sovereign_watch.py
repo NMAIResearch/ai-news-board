@@ -57,6 +57,7 @@ SOURCE_CACHE = DATA_DIR / "sovereign_sources"
 MAX_MODEL_ATTEMPTS = 6
 MAX_DOCUMENT_CHECKS = 120
 PASS_SECONDS = 9 * 60
+SILENT_DAYS = 3  # counted on the calendar: a source still silent on the fourth day after its last good answer needs a person
 CAPTURE_FAILURE_RUNS = intake.CAPTURE_FAILURE_RUNS
 END_STATE_RECHECK_RUNS = intake.END_STATE_RECHECK_RUNS
 
@@ -150,6 +151,8 @@ REGULATORY_TARGETS = [
         "url": "https://www.ftc.gov/feeds/press-release.xml",
         "format": "rss",
         "failure_coverage": "FTC feed unavailable; FTC coverage is limited.",
+        # Known, so the pass lists it and does not fail for it. Remove the line to be told again.
+        "refuses_us": "the feed, the site's page about its feeds and its front page all answer this program with 404; seen on 22 December 2026",
         "filter_ai": True,
         "priority_base": 2
     }
@@ -197,6 +200,15 @@ MODEL_RESPONSE_SCHEMA["required"] = list(MODEL_RESPONSE_SCHEMA["properties"])
 
 class ModelCallError(ValueError):
     """A bounded model failure category safe to retain in an alert."""
+
+
+class CoverageIncomplete(RuntimeError):
+    """The pass ran and its records are saved, but it did not cover everything."""
+
+
+# How a failed model call is recorded. Out of reach counts against the model, never against the document.
+MODEL_OUT_OF_REACH = ("model connection failure", "model HTTP status")
+MODEL_NO_USABLE_ANSWER = ("model ", "invalid model schema")
 
 
 def load_store() -> Dict[str, Any]:
@@ -722,7 +734,8 @@ def sweep_sovereign_gazettes(store: Dict[str, Any], model: str = DEFAULT_MODEL) 
             record["error"] = analysis.get("assessment_error", "evaluation failed")
             selection_status = prepared[1]["selection_status"]
             reason = selection_status if selection_status in intake.ASSESSMENT_END_REASONS else "model assessment unsuccessful"
-            record_document_failure(record, reason, run_number, source_ok, text_hash)
+            if not record["error"].startswith(MODEL_OUT_OF_REACH):
+                record_document_failure(record, reason, run_number, source_ok, text_hash)
         alert = {
             "id": "alert_" + intake.digest(identity + text_hash)[:24],
             "timestamp": intake.now(), "alert_schema_version": ALERT_SCHEMA_VERSION,
@@ -815,6 +828,70 @@ def write_alert_bulletin(alerts: List[Dict[str, Any]], health=None) -> pathlib.P
     return bulletin_path
 
 
+def spoken_day(stamp) -> str:
+    try:
+        day = dt.datetime.fromisoformat(stamp)
+    except (TypeError, ValueError):
+        return "a day that is not recorded"
+    return f"{day.day} {day:%B %Y}"
+
+
+def newly_set_aside(store, before, updates) -> List[str]:
+    """Documents this pass set aside unread, each with its cause. An answer the model gave but the checks refused, and a
+    text without an AI keyword, are not named: the count by reason holds them. before: the ones set aside earlier."""
+    causes = {alert["url"]: alert["assessment_error"] for alert in updates if alert.get("assessment_error")}
+    named = []
+    for identity, record in store["document_states"].items():
+        if not intake.valid_end_state(record) or record["end_state"]["checked_run"] != store["pass_number"]:
+            continue
+        reason, item = record["end_state"]["reason"], record["item"]
+        cause = causes.get(item["url"], reason)
+        if cause.startswith(MODEL_NO_USABLE_ANSWER) or (identity not in before and (
+                "manual review required" in cause or reason not in intake.ASSESSMENT_END_REASONS)):
+            named.append(f"Set aside unread after {CAPTURE_FAILURE_RUNS} failed passes ({cause}): {item['title']}, {item['url']}")
+    return named
+
+
+def pass_findings(store, model_errors=(), set_aside=()) -> Tuple[List[str], List[str]]:
+    """What a pass left open, as (what a person has to do, what is only worth knowing), one line each."""
+    for_person, known = [], []
+    progress, today = store["last_pass"], dt.datetime.now(dt.timezone.utc)
+    targets = {target["id"]: target for target in REGULATORY_TARGETS}
+    for identity in progress["unhealthy_sources"]:
+        state = store["source_states"][identity]
+        name, last = state.get("name", identity), state.get("last_success")
+        why = " ".join(str(state.get("error", "no reason recorded")).split())[:120]
+        try:
+            silent = (today.date() - dt.datetime.fromisoformat(last).astimezone(dt.timezone.utc).date()).days
+        except (TypeError, ValueError):
+            silent = None
+        if identity not in targets:
+            known.append(f"{name} is no longer asked; last good answer on {spoken_day(last)}.")
+        elif targets[identity].get("refuses_us"):
+            known.append(f"{name} refuses us, as known; last good answer on {spoken_day(last)}.")
+        elif silent is None:
+            for_person.append(f"{name} has never given a good answer ({why}).")
+        elif silent > SILENT_DAYS:
+            for_person.append(f"{name} has been silent for {silent} days, last good answer on {spoken_day(last)} ({why}).")
+        else:
+            known.append(f"{name} gave no good answer this time ({why}); last good answer on {spoken_day(last)}.")
+    if store["local_inputs_status"] != "ok":
+        for_person.append(f"The local rule packs could not be checked ({store.get('local_inputs_error', 'no reason recorded')}).")
+    if model_errors:
+        for_person.append(f"The local model could not be reached ({', '.join(sorted(set(model_errors)))}).")
+    for_person.extend(set_aside)
+    if progress["manual_review_required"]:
+        for_person.append(f"{progress['manual_review_required']} document(s) wait for a reading by a person.")
+    if progress["pending_notifications"]:
+        for_person.append(f"{progress['pending_notifications']} notice(s) of a possible new duty could not be shown.")
+    again = progress["pending_evaluations"] - progress["manual_review_required"]
+    if again > 0:
+        known.append(f"{again} document(s) are tried again at the next pass.")
+    if progress["documents_deferred"]:
+        known.append(f"{progress['documents_deferred']} document check(s) did not fit into this pass.")
+    return for_person, known
+
+
 def run_rebuilds() -> None:
     """Rebuild the news board and propagate a build failure."""
     build_py = HERE / "build.py"
@@ -822,7 +899,8 @@ def run_rebuilds() -> None:
         subprocess.run([sys.executable, str(build_py)], cwd=HERE, check=True)
 
 
-def run_surveillance_pass(model: str = DEFAULT_MODEL, trigger_rebuild: bool = True) -> Tuple[int, int]:
+def run_surveillance_pass(model: str = DEFAULT_MODEL, trigger_rebuild: bool = True, work=None) -> Tuple[int, int]:
+    """One pass. The list work, if given, receives what a person has to do, also when the coverage is complete."""
     store = copy.deepcopy(load_store())
     existing = load_alerts()
     # An interrupted pass must leave evidence of today's incomplete attempt.
@@ -833,7 +911,11 @@ def run_surveillance_pass(model: str = DEFAULT_MODEL, trigger_rebuild: bool = Tr
         if (record and record.get("evaluated_text_sha256") == alert.get("source_text_sha256") and
                 alert.get("evaluation_method") == "local-model" and valid_assessment_coverage(alert)):
             record["evaluated_coverage"] = copy.deepcopy(alert["assessment_coverage"])
+    before = {key for key, record in store.get("document_states", {}).items() if intake.valid_end_state(record)}
     updates = sweep_sovereign_gazettes(store, model=model)
+    model_errors = [alert["assessment_error"] for alert in updates
+                    if str(alert.get("assessment_error")).startswith(MODEL_OUT_OF_REACH)]
+    set_aside = newly_set_aside(store, before, updates)
     try:
         pack_changes = sweep_local_regulations_packs(store)
         store["local_inputs_status"] = "ok"
@@ -901,10 +983,19 @@ def run_surveillance_pass(model: str = DEFAULT_MODEL, trigger_rebuild: bool = Tr
                f"pending notifications: {len(pending_notifications)}; "
                f"local inputs: {store['local_inputs_status']}. " + intake.run_coverage_text(progress))
     print(f"Sovereign Watch {status}. {message}")
-    send_desktop_notification(f"Sovereign Watch {status}", message,
-                              urgency="normal" if complete else "critical")
+    for_person, known = pass_findings(store, model_errors, set_aside)
+    for line in for_person:
+        print(f"FOR A PERSON: {line}")
+    for line in known:
+        print(f"Known: {line}")
+    if for_person:
+        send_desktop_notification("Sovereign Watch: something to do", " ".join(for_person), urgency="critical")
+    else:
+        send_desktop_notification(f"Sovereign Watch {status}", " ".join([message, "Nothing to do.", *known]), urgency="normal")
+    if work is not None:
+        work.extend(for_person)
     if not complete:
-        raise RuntimeError("Sovereign Watch coverage incomplete; see source_states and last_pass")
+        raise CoverageIncomplete("Sovereign Watch coverage incomplete; see source_states and last_pass")
     return len(updates), len(merged)
 
 
@@ -962,9 +1053,14 @@ def main():
             print(f"   Summary: {a.get('summary')}\n")
         return
 
-    with intake.writer_lock(LOGS_DIR / "board-writer.lock"):
-        run_surveillance_pass(model=args.model)
+    work = []
+    try:
+        with intake.writer_lock(LOGS_DIR / "board-writer.lock"):
+            run_surveillance_pass(model=args.model, work=work)
+    except CoverageIncomplete:
+        pass  # what is open is printed
+    return 1 if work else 0  # the timer's service fails only for a person's work
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
