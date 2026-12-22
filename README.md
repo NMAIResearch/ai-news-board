@@ -499,6 +499,28 @@ Source tier classifies the publisher domain: 1 primary record, 2 research or aca
 publication or press office. It is not a trust score. A separate claim tier is emitted only
 when a recorded publisher or owner relationship to the subject resolves.
 
+`stake_map.json` supplies the owner line on each card whose source has a recorded
+owner. `publisher_owner` names the owner of an outlet or a self-published site. `platform_owner`
+names a platform and its owner, with the post's author shown separately. The
+`owner_holder` field supplies the recorded parent label. This can be an indirect relationship,
+as the SpaceX prospectus states for X Corp. The Verge's about page identifies PMX Global, LLC
+as a subsidiary of Penske Media Corporation. No former-owner deal is carried onto that line.
+
+`owner_deals` keeps the claim IDs and public source addresses for the relationship or
+announcement beside the recorded party. A shared deal appears once for each party. An
+announcement of another organisation names it in `announced_by`, and its note must open with
+that name and "announced", or it is not shown. It stands in a sentence of its own, before the
+deals of the party it is recorded under. An entry with `platforms` is shown only for a source
+on one of those platforms. The Copilot entry records GitHub's announcement of models from
+Anthropic, Google and OpenAI, and shows on GitHub and GitHub Pages only. The Chosun line retains the
+publisher's name and identifies The Chosun Daily as the English name used in Apple's list.
+
+`owner_checked` marks records checked on 1 December 2026. The older records retain their
+separate origin. Claim tiers read `publisher_owner` and `stakes`. Parent, platform-owner and deal data do not set a claim tier. When a story is about the recorded owner of its own publisher,
+the board grades it as that owner's own claim. The note above Latest counts the cards under
+Latest, for each build. A feed with incoming stories and no owner lines shows a short zero-owner note.
+A feed without incoming stories omits Latest and its note.
+
 `tier_map.json` records every tier with its basis, and every cell is contestable.
 
 ### Research Protocol intake contract
@@ -522,6 +544,10 @@ been reviewed, and which private register rows may be published.
 
 - `stake_map.json` needs curating. An unlisted publisher relationship has no numeric claim
   tier. Source class remains available as a separate field.
+- The owners of the domains in `owner_checked` rest on a filing or a party's own page, read on
+  1 December 2026. The other owners in `publisher_owner` come from the board's earlier registry
+  and were not part of that check. The feed names no author for posts on a platform, so the
+  owner line shows the author as "not recorded".
 - Portfolio anchors cover only registered topics. Article-linked primaries widen the checkable
   source set, but the presence of a link does not establish support for the headline.
 - Feed selection is editorial and disclosed. This is a curated digest, not a real-time

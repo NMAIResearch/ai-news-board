@@ -12,6 +12,7 @@ fields. An automatic anchor is withheld when the topic evidence ties.
 Run:  python3 build.py   ->   writes index.html next to items.json
 """
 import json, os, html, re, urllib.parse
+from article_evidence import recorded_owner_deal
 from watch_panel import load_watch, watch_fragment, calendar_ics
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -456,6 +457,83 @@ def registry_conflicts(item, tier_registry, organisations):
     return [f"Registry disclosure for {name}: {disclosed[name]}" for name in sorted(names) if name in disclosed]
 
 
+def owner_line(own):
+    """The source's recorded owner, under its chips: a note beside the source, never a tier.
+
+    An outlet or a self-published site shows its owner and any recorded parent.
+    A platform keeps its owner and the post's author apart. Deal notes appear under
+    the recorded party. An announcement (`announced_by`) stands before them in a sentence
+    of its own, never as a deal of the owner. A source without a recorded owner gets no line.
+    """
+    if not own or not own.get("owner"):
+        return ""
+    who = esc(own["owner"]) + (f' (parent: {esc(own["holder"])})' if own.get("holder") else "")
+    stop = "" if who.endswith(".") else "."
+    if own.get("kind") == "platform":
+        text = (f'Platform: {esc(own.get("platform") or "")}, owned by {who}{stop} '
+                f'Author: {esc(own.get("author") or "not recorded")}.')
+    else:
+        text = f"Owner: {who}{stop}"
+    entries = own.get("deals")
+    if not isinstance(entries, list):
+        entries = []
+    parties = ((own["owner"], "owner"), (own.get("holder"), "parent"))
+    for party, role in parties:
+        if role == "parent" and party == own["owner"]:
+            continue
+        shown = [deal for deal in entries if recorded_owner_deal(deal, party, labelled=True)]
+        announced = [deal for deal in shown if "announced_by" in deal]
+        text += "".join(f' {esc(deal["note"])}.' for deal in announced)
+        deals = [esc(deal["note"]) for deal in shown if "announced_by" not in deal]
+        if deals:
+            word = "Deal" if len(deals) == 1 else "Deals"
+            text += f" {word} of {esc(party)} ({role}): {'; '.join(deals)}."
+    return (f'<div class="owner-line" style="font-size:12px;color:{SLATE};margin:2px 0 4px">'
+            f'{text}</div>')
+
+
+def source_url(it):
+    """The address of an item's source: its card links it, and its evidence record is keyed by it."""
+    return next((s.get("url", "") for s in it["sources"] if s.get("url")), "")
+
+
+def owner_counts(records):
+    """The owner note's counts, from the evidence records of the cards under Latest.
+
+    lines: cards with an owner line. registry: those whose owner is not in `owner_checked`,
+    so comes from the board's earlier registry.
+    """
+    counts = {"lines": 0, "registry": 0}
+    for rec in records:
+        own = (rec or {}).get("ownership") or {}
+        if not own.get("owner"):
+            continue
+        counts["lines"] += 1
+        counts["registry"] += not own.get("checked")
+    return counts
+
+
+def owner_note(counts):
+    """What the owner lines under Latest say and where they come from, for a visitor, in either rendering mode."""
+    start = f'<div class="owner-note" style="font-size:12px;color:{SLATE};margin:0 0 12px">'
+    total, registry = counts["lines"], counts["registry"]
+    if not total:
+        return start + "No card on this feed shows who owns its source.</div>"
+
+    say = "1 of these cards says" if total == 1 else f"{total} of these cards say"
+    if 0 < registry < total:
+        rest = "the other one" if registry == 1 else f"the other {registry}"
+        origin = (f"For {total - registry} of them the owner was checked on 1 December 2026, "
+                  f"for {rest} it comes from our older records.")
+    elif registry:
+        origin = f"The {'owner comes' if total == 1 else 'owners come'} from our older records."
+    else:
+        origin = f"The {'owner was' if total == 1 else 'owners were'} checked on 1 December 2026."
+    return (f"{start}{say} who owns the source and, where we have a record, that owner's deals with "
+            f"AI companies. When an outlet reports on its own owner, the board grades the story as "
+            f"that owner's own claim. {origin}</div>")
+
+
 def item_card(it, registry, plain=False, mk=None, tmap=None, ev=None):
     tiers = {}
     chips = []
@@ -476,7 +554,7 @@ def item_card(it, registry, plain=False, mk=None, tmap=None, ev=None):
                      f'{esc(source_type)}</span>')
     # link the headline to its primary source when one exists (curated items have
     # no url, so they stay plain text rather than becoming a dead link)
-    src_url = next((s.get("url", "") for s in it["sources"] if s.get("url")), "")
+    src_url = source_url(it)
     headline_html = esc(it["headline"])
     if src_url:
         headline_html = (f'<a href="{esc(src_url)}" target="_blank" rel="noopener noreferrer" '
@@ -541,6 +619,7 @@ def item_card(it, registry, plain=False, mk=None, tmap=None, ev=None):
                      f'<div style="font-size:12px;color:{SLATE};margin-top:6px">'
                      f'Mentions {esc(" &middot; ".join(ments))}</div>'.replace("&amp;middot;", "&middot;"))
     evrec = (ev or {}).get(src_url) or {}
+    owner_html = owner_line(evrec.get("ownership"))
     chain_html = "" if (plain or not src_url) else chain_block(evrec.get("chain", {}))
     mchip = market_chip(it.get("entity", ""), mk or {}, tmap or {})
     anchor_rows = []
@@ -624,7 +703,7 @@ def item_card(it, registry, plain=False, mk=None, tmap=None, ev=None):
         <span>{heading_meta}</span>
       </div>
       <div class="card-headline" style="font-size:16.5px;font-weight:600;color:{NAVY};line-height:1.4;margin:4px 0 8px">{headline_html}</div>
-      <div style="margin:8px 0 6px">{''.join(chips)}</div>{mentions_html}
+      <div style="margin:8px 0 6px">{''.join(chips)}</div>{owner_html}{mentions_html}
       <div style="display:flex;align-items:center;flex-wrap:wrap;gap:4px;font-size:12px;margin-top:6px">
         <span style="display:inline-block;padding:2px 8px;border-radius:4px;
               color:#fff;background:{dcol};font-weight:500">{esc(dlabel)}</span>{rmark}{flag}{xchip}{mchip}
@@ -1632,6 +1711,7 @@ def main():
         for e, n in sorted(entity_counts.items(), key=lambda kv: -kv[1]))
 
     # freshest news leads; curated anchored examples (seed, some pre-2026) sit below.
+    owner_note_html = owner_note(owner_counts([ev.get(source_url(it)) for it in incoming]))
     feed_block = ""
     if incoming:
         feed_block = (
@@ -1642,6 +1722,7 @@ def main():
             f'Figure labels record complete-span coverage and method. Automatic anchors abstain '
             f'on tied candidates. Article-linked primaries are links, not implied endorsements. '
             f'</div>'
+            + owner_note_html
             + group_by_day(incoming, registry, plain, mk, tmap, ev))
     # Collapsed: reference material sitting in a news position. It is nine static cards
     # under a live feed, so it opens on demand rather than lengthening every scroll.

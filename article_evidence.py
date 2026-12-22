@@ -12,6 +12,11 @@ the reader can check.
   claim_tier      claim-relative, from stake_map.json: the publisher's relationship to the
                   ENTITY the claim is about, not its domain type alone
 
+It also records who owns each source (`ownership`), from stake_map.json: the publisher's
+owner, or for a platform the platform's owner with the post's author kept apart, and the
+deals of the owner and its parent, each naming the party that made it. The record is a
+note beside the source. It never sets a tier.
+
 ⚠️ `claim_tier` needs `stake_map.json` to be curated. An unresolved publisher
 relationship has no numeric claim tier.
 
@@ -131,7 +136,7 @@ def link_kinds(links, entity, stakes):
 def claim_relative_tier(item, entity, stakes):
     """(tier, relationship, basis). An unresolved relationship has no numeric tier."""
     src = (item.get("sources") or [{}])[0]
-    net = urllib.parse.urlsplit(src.get("url", "")).netloc.replace("www.", "").lower()
+    net = urllib.parse.urlsplit(src.get("url") or "").netloc.replace("www.", "").lower()
     owners = stakes.get("publisher_owner", {})
     owner = next((o for d, o in owners.items() if net == d or net.endswith("." + d)), None)
     if owner is None:
@@ -142,6 +147,84 @@ def claim_relative_tier(item, entity, stakes):
     if entity and any(entity.lower() == h.lower() for h in held):
         return 4, "owner-holds-stake", f"publisher owner {owner} holds a recorded stake in {entity}"
     return None, "unresolved", f"no recorded claim relationship between {owner} and {entity or 'the subject'}"
+
+
+def domain_entry(net, table):
+    """The value of `table` for host `net`: its own domain or a parent domain, as for tiers."""
+    return next((v for d, v in table.items() if net == d or net.endswith("." + d)), None)
+
+
+def recorded_owner_deal(deal, party, *, labelled):
+    """A deal has a note and claim IDs, and its explicit party agrees with its group."""
+    if not isinstance(deal, dict) or not isinstance(party, str) or not party:
+        return False
+    if deal.get("party", None if labelled else party) != party:
+        return False
+    note, claims = deal.get("note"), deal.get("claims")
+    if not isinstance(note, str) or not note.strip():
+        return False
+    if not isinstance(claims, list) or not claims or not all(isinstance(item, str) and item.strip() for item in claims):
+        return False
+    if "announced_by" in deal:
+        # An announcement is shown as its announcer's sentence, so the note has to open with that name.
+        by = deal["announced_by"]
+        if not isinstance(by, str) or not by.strip() or not note.startswith(f"{by} announced "):
+            return False
+    if "platforms" in deal:
+        names = deal["platforms"]
+        if not isinstance(names, list) or not names or not all(isinstance(n, str) and n.strip() for n in names):
+            return False
+    if "sources" not in deal:
+        return True
+    sources = deal["sources"]
+    return (isinstance(sources, list) and len(sources) == len(claims)
+            and all(isinstance(url, str) and url.startswith("https://") and len(url) > 8
+                    for url in sources))
+
+
+def source_ownership(item, stakes):
+    """Who owns the item's source, from stake_map.json. A note beside the source, never a tier.
+
+    An outlet or a self-published site: its owner, from `publisher_owner`. A platform: the
+    platform and its owner, from `platform_owner`, with the author kept apart: the author as
+    the source names it, else "not recorded". The parent above the owner comes from
+    `owner_holder`. Each deal in `owner_deals` names the owner or parent in whose
+    records it is listed. A deal shared by both is listed separately for each. A deal with `platforms` is listed only
+    for a source on one of those platforms. `checked` is True where the source's
+    domain is in `owner_checked`, so its owner rests on the owner check rather than on the
+    board's earlier registry. A source with no recorded owner gets a record of None values,
+    with `checked` False. claim_relative_tier reads none of the newer maps: a platform's
+    owner is not the author, and a deal is not a stake.
+    """
+    src = (item.get("sources") or [{}])[0]
+    net = urllib.parse.urlsplit(src.get("url") or "").netloc.replace("www.", "").lower()
+    record = {"kind": None, "owner": None, "holder": None, "platform": None, "author": None,
+              "deals": [], "checked": False}
+    platform = domain_entry(net, stakes.get("platform_owner", {}))
+    owner = None if platform else domain_entry(net, stakes.get("publisher_owner", {}))
+    if platform:
+        record.update(kind="platform", owner=platform["owner"], platform=platform["platform"],
+                      author=src.get("author") or "not recorded")
+    elif owner:
+        record.update(kind="publisher", owner=owner)
+    else:
+        return record
+    record["checked"] = any(net == d or net.endswith("." + d) for d in stakes.get("owner_checked", []))
+    record["holder"] = stakes.get("owner_holder", {}).get(record["owner"])
+    deals = stakes.get("owner_deals", {})
+    if not isinstance(deals, dict):
+        return record
+    for org in dict.fromkeys((record["owner"], record["holder"])):
+        entries = deals.get(org, [])
+        if not isinstance(entries, list):
+            continue
+        seen = []
+        for deal in entries:
+            if (recorded_owner_deal(deal, org, labelled=False) and deal not in seen
+                    and ("platforms" not in deal or record["platform"] in deal["platforms"])):
+                seen.append(deal)
+                record["deals"].append(dict(deal, party=org))
+    return record
 
 
 def canon(u):
@@ -223,6 +306,7 @@ def compute():
             "claim_tier": tier,
             "claim_relationship": relationship,
             "tier_basis": basis,
+            "ownership": source_ownership(it, stakes),
             "chain": chains.get(canon(u), {"cites": [], "cited_by": []}),
         }
     with open(OUT, "w", encoding="utf-8") as handle:

@@ -9,6 +9,17 @@
   "stakes           owner -> entities it holds a financial stake in. A publisher owned by a",
   "                 stakeholder is tier 4 on claims about that entity.",
   "aliases          entity -> other surface forms used in article prose.",
+  "platform_owner   platform domain -> the platform and its owner, never the author. Sets no tier.",
+  "owner_holder     owner -> the company that holds it, shown beside the owner. Sets no tier.",
+  "owner_deals      owner or holder -> its content, licensing or partnership deals, each with its claim ids",
+  "                 and, for each claim, the address of a public primary source. Sets no tier.",
+  "  announced_by   needed on every entry that is another organisation's announcement and not a deal of the",
+  "                 owner or holder it is listed under: that organisation's name. The note must then open with",
+  "                 \"<that name> announced \", or the entry is not shown. It stands in a sentence of its own.",
+  "  platforms      the entry is shown only for a source on one of these platforms (names from platform_owner).",
+  "                 Without it, an entry is shown for every source of the owner or holder.",
+  "owner_checked    domains whose owner rests on the owner check of 1 December 2026. The other",
+  "                 publisher_owner entries come from the board's earlier registry. Sets no tier.",
   "",
   "⛔ EMPTY IS CORRECT WHERE IT IS EMPTY. An unlisted relationship has no numeric claim tier.",
   "Source class remains a separate field. Never fill an entry from recollection: every",
@@ -24,7 +35,12 @@
   "ai.meta.com": "Meta",
   "microsoft.com": "Microsoft",
   "blogs.nvidia.com": "Nvidia",
-  "aws.amazon.com": "Amazon"
+  "aws.amazon.com": "Amazon",
+  "arstechnica.com": "Condé Nast",
+  "techcrunch.com": "Regent",
+  "theverge.com": "PMX Global, LLC",
+  "chosun.com": "The Chosun Ilbo",
+  "coryalthoff.com": "Cory Althoff"
  },
 
  "entity_domains": {
@@ -55,5 +71,47 @@
   "Microsoft": ["Nadella"],
   "xAI": ["Musk", "Grok"],
   "Amazon": ["AWS", "Jassy"]
- }
+ },
+
+ "platform_owner": {
+  "twitter.com": {"platform": "X", "owner": "X Corp."},
+  "github.com": {"platform": "GitHub", "owner": "Microsoft"},
+  "geohot.github.io": {"platform": "GitHub Pages", "owner": "Microsoft"},
+  "verysane.ai": {"platform": "Substack", "owner": "Substack Inc."},
+  "weights-as-code.pages.dev": {"platform": "Cloudflare Pages", "owner": "Cloudflare, Inc."}
+ },
+
+ "owner_holder": {
+  "Condé Nast": "Advance",
+  "X Corp.": "SpaceX",
+  "PMX Global, LLC": "Penske Media Corporation"
+ },
+
+ "owner_deals": {
+  "Condé Nast": [
+   {"with": ["OpenAI"], "note": "content partnership with OpenAI (August 2024)", "claims": ["C37"], "sources": ["https://openai.com/index/conde-nast/"]},
+   {"with": ["Microsoft"], "note": "co-designs Microsoft's Publisher Content Marketplace (February 2026)", "claims": ["C40"], "sources": ["https://about.ads.microsoft.com/en/blog/post/february-2026/building-toward-a-sustainable-content-economy-for-the-agentic-web"]},
+   {"with": ["Apple"], "note": "news partnership with Apple for Siri (November 2026)", "claims": ["C38"], "sources": ["https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"]}
+  ],
+  "The Chosun Ilbo": [
+   {"with": ["Upstage"], "note": "joint agreement with Upstage on media AI (February 2025)", "claims": ["C74"], "sources": ["https://www.upstage.ai/news/upstage-chosun"]},
+   {"with": ["Apple"], "note": "news partnership with Apple for Siri, where Apple lists it as The Chosun Daily (November 2026)", "claims": ["C38"], "sources": ["https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"]}
+  ],
+  "SpaceX": [
+   {"with": ["Anthropic"], "note": "cloud services agreement with Anthropic for compute (May 2026)", "claims": ["C58", "C59"], "sources": ["https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/Project%20Apex%20-%20Australian%20Wrap%20and%20S-1%20-%20Final%20(Lodgement%204%20June%202026)%20-%20Compressed%20vF.pdf", "https://www.anthropic.com/news/higher-limits-spacex"]}
+  ],
+  "Microsoft": [
+   {"with": ["Anthropic", "Google", "OpenAI"], "announced_by": "GitHub", "platforms": ["GitHub", "GitHub Pages"], "note": "GitHub announced Anthropic's, Google's and OpenAI's models for GitHub Copilot (October 2024)", "claims": ["C103"], "sources": ["https://github.blog/news-insights/product-news/bringing-developer-choice-to-copilot/"]},
+   {"with": ["Anthropic"], "note": "strategic partnership with Anthropic (November 2025)", "claims": ["C102"], "sources": ["https://blogs.microsoft.com/blog/2025/11/18/microsoft-nvidia-and-anthropic-announce-strategic-partnerships/"]}
+  ],
+  "Cloudflare, Inc.": [
+   {"with": ["OpenAI"], "note": "launch partner for OpenAI's open models (August 2025)", "claims": ["C134"], "sources": ["https://blog.cloudflare.com/openai-gpt-oss-on-workers-ai/"]},
+   {"with": ["Anthropic", "Google", "Groq", "OpenAI", "xAI"], "note": "AI Gateway partnerships with Anthropic, Google, Groq, OpenAI and xAI (August 2025)", "claims": ["C136"], "sources": ["https://blog.cloudflare.com/ai-gateway-aug-2025-refresh/"]}
+  ]
+ },
+
+ "owner_checked": [
+  "arstechnica.com", "techcrunch.com", "theverge.com", "chosun.com", "coryalthoff.com",
+  "twitter.com", "github.com", "geohot.github.io", "verysane.ai", "weights-as-code.pages.dev"
+ ]
 }

@@ -2,6 +2,32 @@
 
 Dated, descriptive, newest first. Method changes and defects found, not every commit.
 
+## 2026-12-22
+
+GitHub's announcement of models for Copilot stands in a sentence of its own on the owner line of
+GitHub and GitHub Pages, and on no other source of Microsoft. An unpublished draft listed it under
+the deals of Microsoft, which did not make it. A test reads every recorded deal and fails when one
+would be dropped, or when an announcement does not name its announcer. The line reads "Deal of" for
+one deal and "Deals of" for more. The note above Latest says what the owner lines show and where the
+owners come from. This entry and the two below it were released together.
+
+## 2026-12-05
+
+The owner line uses “parent”, including The Verge's documented PMX Global and Penske Media
+Corporation relationship. Apple's Chosun English name and all three providers in GitHub's
+Copilot announcement are now attributed explicitly. Shared deals retain both parties.
+The plain-language note describes the existing publisher-owner grading rule. Claim tiers
+are unchanged on the frozen comparison feed.
+
+## 2026-12-02
+
+Each card whose source has a recorded owner shows an owner line under the source: the owner of
+an outlet, or a platform and its owner with the post's author apart, and the holder above an
+owner where one is recorded. Deals follow under the name of the party that made them, owner or
+holder. No claim tier value changes on the present feed. The owners reach the page in order:
+`article_evidence.py` writes them into each evidence record, then `build.py` renders them from
+there, so the page shows them only after both have run.
+
 ## 2026-11-05
 
 Sovereign Watch reports passage totals on the run line and qualifies persistent capture and
