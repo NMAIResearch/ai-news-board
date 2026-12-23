@@ -4,6 +4,7 @@ import json
 from html.parser import HTMLParser
 from pathlib import Path
 import re
+import shutil
 import subprocess
 import unittest
 
@@ -36,6 +37,7 @@ def execute_filters(page, nodes=None):
     return json.loads(result.stdout), nodes
 
 
+@unittest.skipUnless(shutil.which('node'), 'Node.js is required to run the filter script')
 class NewsFilterTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

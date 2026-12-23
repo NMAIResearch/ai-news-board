@@ -2,6 +2,28 @@
 
 Dated, descriptive, newest first. Method changes and defects found, not every commit.
 
+## 2026-12-23
+
+What the page claimed and could not back is mended.
+
+- **Too little text is no longer a finding.** A card said "No figures in this article" after 21
+  characters of it had been read. Below 500 characters it now says that too little text was read,
+  and the build refuses any other label. Of 630 stored labels of this kind, 89 rest on less.
+  Links are called "not checked" where nobody could check them.
+- **The figure labels use plain words,** and "nothing to compare them with" is grey, not red. One
+  sentence above the news says that machines made these labels and no person checked them.
+- **Epoch AI is a research institute on the cards too,** as in the board's own table, not a tool
+  vendor. Its tier goes from 4 to 2, and its posts now stay on the feed for up to 120 days, not 90.
+- **The release list says listings, not models.** The newest row was headed "Frontier release".
+- **Every rule record shows its date.** A changed document shows its newest record, with the
+  earlier ones folded under it. Day headings on the news are dates, not "Today".
+- **Prices:** failed indices are carried forward like shares, a bad second run no longer wipes the
+  day's prices, and the colour of a price follows its sign when the page refreshes itself.
+- **Names:** Meta, Snap and SEC count only as written, so "meta-analysis" names no company.
+- `refresh.sh` ends with an error when any stage failed. The README says that the revisit queue
+  has taken in nothing since 31 July 2026.
+- The page stores a colour theme only when a visitor chooses one.
+
 ## 2026-12-22
 
 GitHub's announcement of models for Copilot stands in a sentence of its own on the owner line of
@@ -10,6 +32,9 @@ the deals of Microsoft, which did not make it. A test reads every recorded deal 
 would be dropped, or when an announcement does not name its announcer. The line reads "Deal of" for
 one deal and "Deals of" for more. The note above Latest says what the owner lines show and where the
 owners come from. This entry and the two below it were released together.
+
+The evening rules run ends with an error only when a person has something to do. Coverage gaps that
+need nobody, such as a short outage of one source, still leave the sweep marked incomplete.
 
 ## 2026-12-05
 

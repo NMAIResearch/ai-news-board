@@ -16,11 +16,13 @@ thing was delivered is a judgement, and a model must not make it.
 
 THE CAP IS THE DESIGN, NOT A LIMITATION
 ---------------------------------------
-Intake runs ~6.7 new items/day (~200/month). An exhaustive queue would put 100+ items in
-front of a human every 90 days, which nobody sustains, and an abandoned ledger is worse than
-none because its gaps look like findings. So `--due` returns a RANKED, CAPPED slice: the
+Far more comes in than one person can revisit, and an abandoned ledger is worse than none
+because its gaps look like findings. So `--due` returns a RANKED, CAPPED slice: the
 default 5 is about 20 items a month. Everything else stays archived and searchable and never
 asks for attention.
+
+⚠️ THE QUEUE IS CLOSED TO NEW ITEMS since 31 July 2026: it selects by claim_type, which was
+retired that day, so every later item is "unclassified" and never becomes due.
 
 RANKING SIGNALS, all computable, no judgement:
     stated figure or date in the headline   a claim with a number is checkable later

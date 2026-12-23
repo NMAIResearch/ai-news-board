@@ -1,30 +1,51 @@
 # AI News Board
 
-A live board for AI news evidence, daily sovereign regulatory intake, search and market signals,
-and a source-separated coding-harness landscape. Publisher class, resolved claim relationships,
-figure-base evidence, citation links and typed research-context links remain separate. Figures
-are quoted verbatim from article text with their position recorded. Every machine label states
-its method, complete-span coverage, content hash and schema version.
-
-AI disclosure: AI models assisted with parts of this project. Machine and human evidence
-methods are identified separately. The models and their conflicts are named below.
+A public page with some of the day's AI news. For each story it shows what kind of source it
+comes from, who owns that source where we know it, and whether its numbers are compared with
+anything. It also lists new AI rules and notices from public bodies in the United States, the
+United Kingdom and the European Union. It is for anyone who wants to check AI news before
+repeating it. It does not say what is true.
 
 Live: https://nmairesearch.github.io/ai-news-board/
 Method changes and defects found, dated: [CHANGELOG.md](CHANGELOG.md)
 
-## Deploy, start to finish
+Figures are quoted word for word from the article, with their position recorded. Every machine
+label states its method, how much it covered, a content hash and a schema version, and no person
+has checked it unless the card says so.
+
+AI disclosure: AI models assisted with parts of this project. Machine and human evidence
+methods are identified separately. The models and their conflicts are named below.
+
+## Look at it or try it
+
+The live page needs no installation. For a copy of your own, with the data of its last update:
+
+    git clone https://github.com/NMAIResearch/ai-news-board
+    cd ai-news-board
+    python3 board_checks.py       # the data checks the page is built on
+
+Then open `index.html` in a browser. You need Python 3 and nothing else. A few tests also use
+Node.js and are skipped without it. There is a
+[prompt for an AI coding agent](#not-a-coder-ask-an-ai-coding-agent-to-set-it-up) too.
+
+## For the maintainer
+
+### Deploy, start to finish
 
 Four commands, in this order.
 
     git pull --rebase origin main    # 1. take CI's market commits FIRST
     ./refresh.sh                     # 2. fetch, label, build
-    git add -A && git commit         # 3. hook blocks a stale or failing build
+    python3 board_checks.py && git add -A && git commit   # 3. the check stops a broken board
     git push origin main             # 4. live in about a minute
 
 Warning: **Step 1 comes first, always.** A CI job pushes market data to origin twice a day. Refreshing
 before pulling is what strands a good run: the data is right locally and never reaches the board.
 
-**If step 2 fails**, nothing is committed and `index.html` is untouched. Fix and re-run step 2.
+**If step 2 ends with an error**, nothing is committed. Only a failed build stops the script at
+once, and `index.html` then stays as it was. After any other failed stage the script goes on, builds
+the page, names the failed stages at the end and ends with an error. Do not publish such a page:
+fix the stage and run step 2 again.
 
 **If step 1 conflicts on `data/market.json`**, you pulled after refreshing. Take your side and let
 step 2 rewrite it, rather than reasoning about which side is which:
@@ -40,12 +61,14 @@ Warning: **Never `git push --force`.** It deletes CI's market commits.
 
 **Check it went live:**
 
-    curl -s https://nmairesearch.github.io/ai-news-board/ | grep -o 'Page built[^<]*<[^>]*>[^<]*'
+    curl -s https://nmairesearch.github.io/ai-news-board/ | grep -oE 'Page built</span> <strong[^>]*>[^<]*'
+
+The line ends in the date and time the live page was built.
 
 ### Daily fail-closed publication
 
-`daily_publish.py` is the unattended route. The user timer runs it at 06:20, after the 06:00
-Sovereign Watch sweep. It publishes broad intake and machine labels as visibly unreviewed
+`daily_publish.py` is the unattended route. A timer runs it in the evening, after the Sovereign
+Watch sweep. It publishes broad intake and machine labels as visibly unreviewed
 records. Sovereign Watch stores source queue order separately from evaluated substantive
 priority. A failed or malformed evaluation is stored as unassessed and cannot inherit P1 or P2
 from its source. The route does not publish a human judgement, write to the private tracker, set
@@ -65,9 +88,22 @@ ignored by Git and are not published as board content.
 
 ### Sovereign Watch provenance states
 
+One sweep by hand:
+
+    SURVEILLANCE_LOCAL_PACKS=off python3 sovereign_watch.py --sweep
+
+It needs the network and Ollama with `qwen3.8:latest`, or another model named in
+`SURVEILLANCE_MODEL`. That is not the model that reads the news figures. The rule packs that the
+sweep also watches are private and not in this repository. `SURVEILLANCE_LOCAL_PACKS=off` says that
+you do not have them; the sweep then counts them as not checked and stays incomplete. Without that
+setting a missing pack folder is an error.
+
 The September intake repair records per-source fetch and parse status. An unavailable feed,
 malformed response, capped pagination, pending assessment or undelivered duty notification makes
-the sweep incomplete and exits non-zero. The board shows the last recorded sweep state; a timer
+the sweep incomplete. The command ends with an error only when a person has something to do, for
+example when a source has been silent for more than three days, the local model is out of reach,
+documents were set aside unread or wait for a person's reading, or a notice could not be shown. It
+prints each one. The board shows the last recorded sweep state; a timer
 alone is not evidence of coverage. An unavailable FTC feed is explicitly labelled limited.
 It still makes the sweep incomplete; a later valid feed with entries can restore source health.
 
@@ -190,10 +226,9 @@ elements in `article_evidence.json`. It does not run a separate general paper or
 Each row retains the originating article headline, and the panel states that link presence alone
 does not establish support for that headline.
 
-The step list below is what `refresh.sh` runs. Keep it for reading a single step in isolation
-or for re-running one after a failure. Warning: Running these by hand is how you end up publishing a
-`--plain` page or skipping `suggest_register_rows.py`, which is in the script but was missing
-from this list until 2026-08-07.
+The step list below is what `refresh.sh` runs, and a test compares the two. Keep it for reading a
+single step in isolation or for re-running one after a failure. Warning: Running these by hand is
+how you end up publishing a `--plain` page or skipping a step.
 
     python3 fetch_feeds.py        # pull BROAD AI news into feed_items.json (neutral intake)
     python3 fetch_vendor_news.py  # append vendor newsroom posts that publish no RSS
@@ -208,6 +243,7 @@ from this list until 2026-08-07.
     python3 archive.py            # permanent record + revisit queue
     python3 suggest_register_rows.py --write   # nominate candidate tracker rows, gitignored
     python3 fetch_market.py       # pull quotes into data/market.json (needs API keys)
+    python3 trend_monitor.py --write   # search and market signals
     python3 build.py              # writes index.html. LAST STEP: see the --plain warning below
 
 Optional check, after `extract_spans.py`:
@@ -227,7 +263,7 @@ and publication behind separate decisions.
 Clone https://github.com/NMAIResearch/ai-news-board into its own project directory and explain
 the board to me in plain language. Run python3 board_checks.py and python3 -m unittest discover
 -s tests before changing anything. The project uses the Python standard library and does not
-need package installation. Do not run ./refresh.sh, use Ollama, read or create API keys, rebuild
+need package installation; a few tests use Node.js and are skipped without it. Do not run ./refresh.sh, use Ollama, read or create API keys, rebuild
 index.html, delete files, commit, push or publish until you have shown me what each action would
 change and I approve that action. Never print a secret. If I only want to view the project, open
 the live board instead of running its data pipeline.
@@ -288,7 +324,9 @@ without reading the article or trusting the script. `label_items.py` then answer
 spans settle deterministically and asks a local model over Ollama only for the rest. The local
 model receives every extracted figure sentence. Batches are packed by prompt size, not by a
 fixed span count. An item above the prompt budget fails closed as unassessed rather than being
-sampled.
+sampled. So does an article of which fewer than 500 characters were read: in the stored texts,
+those were mostly video pages, failed pages and the first lines of longer articles. The number stands in
+`MIN_ARTICLE_CHARS` in `board_checks.py`, and the build refuses a figure label below it.
 
 The extractor prefers an `<article>` element over an outer `<main>`, trims known recommendation
 and comment tails from legacy cache records, removes repeated renders of the same sentence, and
@@ -349,7 +387,7 @@ recoverable from Git history.
 - **Source chips** labelled with publisher class and source tier. The aggregate source mix is
   shown once under Method and limits.
 - **denominator_stated**, Y / partial / N / n-a / unassessed, with method and complete-span
-  coverage.
+  coverage. The card says it in words, for example "Numbers: nothing to compare them with".
 - **Entity**, with the route that resolved it, or blank.
 - **Citation chain**, whether the article links to the primary document it describes. The
   label is "cites", never "restates": absence of a link is not evidence that reporting is
@@ -363,7 +401,8 @@ recoverable from Git history.
 
 ## Model releases
 
-Models that reached OpenRouter or the Hugging Face API in the last 60 days.
+Models that reached OpenRouter or the Hugging Face API in the last 60 days. The rows are listings:
+one model can appear more than once, for example as a GGUF or FP8 copy.
 
 Each row says whether the weights are published. This is an attribute of the release, not a
 grade. An API-only model is shipped, it is serving traffic and people are paying for it, it is
@@ -419,11 +458,16 @@ market move.
 The board's lens is announced against delivered, but a feed can only ever show the
 announcement. Measured over the git history of `feed_items.json`, 121 unique URLs were
 captured across 18 days and each fetch replaced the last, so nothing could be asked again
-later. `archive.py` keeps every item ever fetched and builds a ranked, capped revisit queue
-that asks the second question at a due date. Intake runs at roughly 6.7 items a day, so an
-uncapped queue was never sustainable.
+later. `archive.py` keeps every item ever fetched. It was also meant to build a ranked, capped
+revisit queue that asks the second question at a due date, because far more comes in than one
+person can revisit.
 
-Capture, the due date, the ranking and the cap are automated. The `outcome` is not. Whether a
+**The queue has taken in nothing new since 31 July 2026.** It chooses items by `claim_type`, and
+that field was retired on that day. The older items in it can still be listed with
+`python3 archive.py --due`. No outcome has been recorded so far.
+
+Capture is automated, and so are the due date, the ranking and the cap for those older items. The
+`outcome` is not. Whether a
 thing was delivered is the call, and a model must not make it.
 
 ## AI Watch registers
@@ -584,3 +628,8 @@ Government records identify source dates and current-status limits separately. T
 After rebuilding, run `python3 board_checks.py`. It compares both `AI_OUTLOOK.ics` and the complete marked Watch HTML with the current JSON and rejects missing, stale or duplicated output. The daily publisher runs this check after its build. Watch source changes and both generated outputs require a reviewed manual release; the daily publisher's feed-only allowlist is unchanged. The local Git hook does not enforce Watch parity, so an arbitrary manual commit is not covered by this check.
 
 `AI_OUTLOOK.ics -text` in `.gitattributes` preserves the generated calendar's exact bytes through Git. After an approved manual release, compare the live page and calendar bytes with the approved payload.
+
+## Licence
+
+[CC BY 4.0](LICENSE). Please credit NMAI Research and link to this repository. Headlines and
+sentences quoted from news sites and public bodies belong to their publishers and are not covered.

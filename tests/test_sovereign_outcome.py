@@ -54,6 +54,19 @@ class OutcomeTests(unittest.TestCase):
         record = next(iter(sw.load_store()['document_states'].values()))
         return f"Set aside unread after 3 failed passes ({cause}): {record['item']['title']}, {record['item']['url']}"
 
+    def test_a_copy_without_the_private_packs_can_say_so(self):
+        with patch.object(sw, 'sweep_local_regulations_packs', side_effect=FileNotFoundError('no packs')) as packs:
+            code, lines = self.run_command()
+            self.assertEqual(code, 1)
+            self.assertTrue([x for x in lines if x.startswith('FOR A PERSON: The local rule packs could not')])
+            packs.reset_mock()
+            with patch.object(sw, 'LOCAL_PACKS', False):
+                code, lines = self.run_command()
+            packs.assert_not_called()
+        self.assertEqual(code, 0, lines)
+        self.assertIn('Known: The local rule packs are switched off and were not checked.', lines)
+        self.assertEqual(sw.load_store()['last_run_status'], 'incomplete')
+
     def last_notice(self):
         args, kwargs = self.notify.call_args
         return args[0], args[1], kwargs.get('urgency')

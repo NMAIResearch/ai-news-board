@@ -47,6 +47,9 @@ from board_checks import (
 HERE = pathlib.Path(__file__).resolve().parent
 WORKSPACE_ROOT = HERE.parent
 REGULATIONS_DIR = WORKSPACE_ROOT / "AI Regulations"
+# The rule packs are private. A copy without them says so with SURVEILLANCE_LOCAL_PACKS=off.
+# ⛔ Never skip only because the folder is missing: on the machine that has them, that is a loss.
+LOCAL_PACKS = os.environ.get("SURVEILLANCE_LOCAL_PACKS", "on").strip().lower() != "off"
 DATA_DIR = HERE / "data"
 ALERTS_DIR = HERE / "alerts"
 LOGS_DIR = HERE / "logs"
@@ -875,7 +878,9 @@ def pass_findings(store, model_errors=(), set_aside=()) -> Tuple[List[str], List
             for_person.append(f"{name} has been silent for {silent} days, last good answer on {spoken_day(last)} ({why}).")
         else:
             known.append(f"{name} gave no good answer this time ({why}); last good answer on {spoken_day(last)}.")
-    if store["local_inputs_status"] != "ok":
+    if store["local_inputs_status"] == "not checked":
+        known.append("The local rule packs are switched off and were not checked.")
+    elif store["local_inputs_status"] != "ok":
         for_person.append(f"The local rule packs could not be checked ({store.get('local_inputs_error', 'no reason recorded')}).")
     if model_errors:
         for_person.append(f"The local model could not be reached ({', '.join(sorted(set(model_errors)))}).")
@@ -917,8 +922,8 @@ def run_surveillance_pass(model: str = DEFAULT_MODEL, trigger_rebuild: bool = Tr
                     if str(alert.get("assessment_error")).startswith(MODEL_OUT_OF_REACH)]
     set_aside = newly_set_aside(store, before, updates)
     try:
-        pack_changes = sweep_local_regulations_packs(store)
-        store["local_inputs_status"] = "ok"
+        pack_changes = sweep_local_regulations_packs(store) if LOCAL_PACKS else []
+        store["local_inputs_status"] = "ok" if LOCAL_PACKS else "not checked"
         store.pop("local_inputs_error", None)
     except (ValueError, OSError) as exc:
         pack_changes = []

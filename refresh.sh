@@ -22,6 +22,7 @@
 #   suggest_register_rows  nominates candidate tracker rows into a dated, gitignored file.
 #                     Writes nothing anyone publishes from, so it is safe to run every time.
 #   fetch_market      quotes; needs keys, skipped if absent
+#   trend_monitor     search and market signals; reads the quotes, so it follows them
 #   build             renders index.html
 #
 # ⛔ It does NOT commit or push. Review the page first: a feed pull brings in unreviewed
@@ -35,6 +36,10 @@ set -uo pipefail
 cd "$(dirname "$0")"
 
 step() { printf '\n\033[1m== %s\033[0m\n' "$1"; }
+# A failed stage does not stop the run: a board with one stale panel is still worth looking at.
+# It is named again at the end, and the run then ends with an error.
+FAILED=()
+fail() { echo "  ! $1"; FAILED+=("$1"); }
 LABEL=1
 [ "${1:-}" = "--no-label" ] && LABEL=0
 
@@ -46,7 +51,7 @@ LABEL=1
 # judgement about which side wins for data/market.json, which is not a script's call.
 step "0/15 pre-flight: origin divergence"
 if git rev-parse --git-dir >/dev/null 2>&1; then
-  git fetch -q origin 2>/dev/null || echo "  ! could not reach origin, continuing offline"
+  git fetch -q origin 2>/dev/null || fail "could not reach origin, continuing offline"
   behind=$(git rev-list --count HEAD..@{u} 2>/dev/null || echo 0)
   ahead=$(git rev-list --count @{u}..HEAD 2>/dev/null || echo 0)
   echo "  ahead $ahead, behind $behind"
@@ -59,40 +64,46 @@ else
   echo "  not a git repo, skipping"
 fi
 
-step "1/15 fetch feeds";      python3 fetch_feeds.py       || echo "  ! feed fetch failed, continuing with the existing feed"
-step "2/15 vendor newsrooms"; python3 fetch_vendor_news.py || echo "  ! vendor news failed"
-step "3/15 carry reviews";    python3 carry_reviews.py     || echo "  ! carry_reviews failed - CHECK BEFORE BUILDING, prior labels may be lost"
-step "4/15 apply ratings";    python3 apply_ratings.py     || echo "  ! apply_ratings failed"
-step "5/15 extract spans";    python3 extract_spans.py     || echo "  ! span extraction failed - affected labels remain unassessed"
+step "1/15 fetch feeds";      python3 fetch_feeds.py       || fail "feed fetch failed, continuing with the existing feed"
+step "2/15 vendor newsrooms"; python3 fetch_vendor_news.py || fail "vendor news failed"
+step "3/15 carry reviews";    python3 carry_reviews.py     || fail "carry_reviews failed - CHECK BEFORE BUILDING, prior labels may be lost"
+step "4/15 apply ratings";    python3 apply_ratings.py     || fail "apply_ratings failed"
+step "5/15 extract spans";    python3 extract_spans.py     || fail "span extraction failed - affected labels remain unassessed"
 
 step "6/15 label items"
 if [ "$LABEL" = "0" ]; then
-  python3 label_items.py --rules-only || echo "  ! deterministic label pass failed"
+  python3 label_items.py --rules-only || fail "deterministic label pass failed"
 elif ! curl -sf --max-time 3 http://localhost:11434/api/tags >/dev/null 2>&1; then
   echo "  ollama is not responding on :11434; running deterministic labels only"
-  python3 label_items.py --rules-only || echo "  ! deterministic label pass failed"
+  python3 label_items.py --rules-only || fail "deterministic label pass failed"
 else
-  python3 label_items.py || echo "  ! label pass failed"
+  python3 label_items.py || fail "label pass failed"
 fi
 
-step "7/15 persist labels";   python3 carry_reviews.py     || echo "  ! labels were not persisted"
-step "8/15 resolve entity";   python3 resolve_entity.py    || echo "  ! entity resolution failed"
-step "9/15 article evidence"; python3 article_evidence.py  || echo "  ! article evidence failed"
-step "10/15 fetch releases";  python3 fetch_releases.py    || echo "  ! release fetch failed"
-step "11/15 archive";         python3 archive.py           || echo "  ! archive failed"
+step "7/15 persist labels";   python3 carry_reviews.py     || fail "labels were not persisted"
+step "8/15 resolve entity";   python3 resolve_entity.py    || fail "entity resolution failed"
+step "9/15 article evidence"; python3 article_evidence.py  || fail "article evidence failed"
+step "10/15 fetch releases";  python3 fetch_releases.py    || fail "release fetch failed"
+step "11/15 archive";         python3 archive.py           || fail "archive failed"
 step "12/15 candidates";      python3 suggest_register_rows.py --write >/dev/null \
-                              || echo "  ! candidate scan failed"
+                              || fail "candidate scan failed"
 
 step "13/15 fetch market"
-if [ -f ~/.config/nmai/keys.env ]; then python3 fetch_market.py || echo "  ! market fetch failed"
+if [ -f ~/.config/nmai/keys.env ]; then python3 fetch_market.py || fail "market fetch failed"
 else echo "  skipped: no ~/.config/nmai/keys.env"; fi
-step "14/15 trend monitor";    python3 trend_monitor.py --write >/dev/null || echo "  ! trend monitor scan failed"
+step "14/15 trend monitor";    python3 trend_monitor.py --write >/dev/null || fail "trend monitor scan failed"
 
 step "15/15 build"
 # ⛔ Never pipe build.py into tail/head when chaining with &&. The pipeline's exit status is
 # the LAST command's, so a build that raises still reports success and a stale index.html
 # gets committed. Cost that mistake once, 2026-07-31.
 python3 build.py || { echo "  ! BUILD FAILED - do not commit, index.html is stale"; exit 1; }
+
+if [ "${#FAILED[@]}" -gt 0 ]; then
+  printf '\nThe page was built, but %s stage(s) failed. Nothing has been committed. Do not publish yet:\n' "${#FAILED[@]}"
+  printf '  ! %s\n' "${FAILED[@]}"
+  exit 1
+fi
 
 cat <<'EOF'
 
