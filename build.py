@@ -159,9 +159,8 @@ MACHINE_LABEL_NOTE = (f'<p class="machine-label-note" style="font-size:13px;colo
                       f'unless a card says "human checked". {METHOD_LINK}.</p>')
 # The code and the notes on how it is run, for the reader who wants to check or reuse it.
 CODE_URL = "https://github.com/NMAIResearch/ai-news-board"
-ABOUT_HTML = (f'<div class="about-page">AI disclosure: the research is the author\'s; this text was drafted '
-              f'with AI assistance and reviewed by the author. Machine and human evidence methods are '
-              f'identified per card.<br><a href="{CODE_URL}">Code and data</a> &middot; '
+ABOUT_HTML = (f'<div class="about-page">AI disclosure: AI models helped to make this page. The author directs the '
+              f'work. Machine and human evidence methods are identified per card.<br><a href="{CODE_URL}">Code and data</a> &middot; '
               f'<a href="{CODE_URL}#for-the-maintainer">How it is run</a></div>')
 # The method in plain words. It stands in both rendering modes.
 METHOD_HTML = (f'<div style="font-weight:600;color:{NAVY};margin:12px 0 4px">The cards under Latest</div>'
