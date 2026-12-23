@@ -27,6 +27,8 @@ What the page claimed and could not back is mended.
 - **The news comes first.** On a phone the first headline stood more than three screens down, and now
   stands on the first. The filters fold under the search box, the dates and the AI disclosure under
   "About this page", and Method stands below the news. On a wide window the first two are open.
+- **The radar has buttons for priority and region.** It opens on priority 1 to 4 and says how many
+  of its documents it shows. The full report on the last sweep folds under its time and state.
 - The page opens in plainer words, each source tier says what it is, and the page links its code.
 
 ## 2026-12-22

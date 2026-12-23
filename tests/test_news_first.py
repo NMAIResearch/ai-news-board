@@ -94,5 +94,47 @@ process.stdout.write(JSON.stringify(seen));""")
         self.assertEqual(seen, [False, True, True, False])
 
 
+class RadarFilterTests(unittest.TestCase):
+    ALERTS = [("European Union", "1"), ("United States", "4"), ("United States", "5"),
+              ("United Kingdom", "unassessed"), ("European Union", "5")]
+
+    def test_the_state_of_the_last_sweep_stays_in_view(self):
+        page = render_page()
+        banner = page.split("Global AI Regulatory Radar</h3>", 1)[1].split("<details", 1)[0]
+        self.assertRegex(banner, r"Last sweep: \d{4}-\d\d-\d\d \d\d:\d\d UTC; status: \w+")
+        self.assertIn("Machine output is not a legal finding.", banner)
+
+    @unittest.skipUnless(shutil.which("node"), "Node.js is required to run the page's scripts")
+    def test_priority_and_region_buttons_work_together(self):
+        page = render_page()
+        script = re.search(r"\(function\(\)\{\s*var box=document.getElementById\('radar-filter'\);.*?\}\)\(\);",
+                           page, re.S).group()
+        chips = [(m[0], m[1], "active" in m[2]) for m in (
+            (a, b, c) for c, a, b in re.findall(
+                r'<button type="button" class="(radar-chip[^"]*)" data-radar="(\w+)" data-values="([^"]*)"', page))]
+        seen = run_script(script, """
+const node = attrs => { const names = new Set(attrs.on ? ['active'] : []); let click; return {style: {},
+  getAttribute: k => attrs[k] ?? null, setAttribute: (k, v) => { attrs[k] = v; }, press: () => click(),
+  addEventListener: (_, f) => { click = f; },
+  classList: {contains: n => names.has(n), toggle: (n, on) => { on ? names.add(n) : names.delete(n); }}}; };
+const cards = ALERTS.map(([jur, pri]) => node({'data-jur': jur, 'data-pri': pri}));
+const chips = CHIPS.map(([kind, values, on]) => node({'data-radar': kind, 'data-values': values, on}));
+const count = {}, box = {hidden: true, querySelectorAll: () => chips};
+const document = {getElementById: id => id === 'radar-count' ? count : box, querySelectorAll: () => cards};
+SCRIPT
+const shown = () => cards.flatMap((c, i) => c.style.display === 'none' ? [] : [i]);
+const press = (kind, values) => { chips.find(c => c.getAttribute('data-radar') === kind &&
+  c.getAttribute('data-values') === values).press(); return shown(); };
+process.stdout.write(JSON.stringify([box.hidden, shown(), count.textContent, press('jur', 'European Union'),
+  press('pri', '5'), press('jur', ''), press('pri', 'unassessed'), press('pri', '')]));"""
+                          .replace("ALERTS", json.dumps(self.ALERTS)).replace("CHIPS", json.dumps(chips)))
+        self.assertEqual(seen, [False, [0, 1], "2 of 5 documents shown", [0], [4], [2, 4], [3], [0, 1, 2, 3, 4]])
+
+    def test_every_document_is_reached_by_a_button(self):
+        page = render_page()
+        reached = {v for _, values in build.RADAR_PRIORITIES for v in values.split()}
+        self.assertLessEqual(set(re.findall(r'class="radar-card" data-pri="(\w+)"', page)), reached)
+
+
 if __name__ == "__main__":
     unittest.main()

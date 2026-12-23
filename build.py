@@ -72,9 +72,9 @@ h1,h2,h3,h4{color:var(--heading);line-height:1.3;letter-spacing:-.025em}
 .search{padding:.6rem .8rem!important;border:1px solid var(--line)!important;background:var(--surface)!important;border-radius:8px!important;font-family:var(--sans)!important;font-size:.88rem!important;margin-bottom:14px!important}
 .view-toggle{background:var(--surface)!important;border:1px solid var(--line);padding:3px!important;border-radius:8px!important;margin-bottom:16px!important}
 .vmode-btn{border-radius:6px!important;font-family:var(--sans)!important;font-size:.8rem!important}
-.filter-chip{padding:5px 10px!important;border-radius:7px!important;font-family:var(--sans)!important;font-size:.78rem!important;font-weight:600!important;border:1px solid var(--line)!important;background:var(--surface)!important;color:var(--muted)!important}
-.filter-chip:hover{border-color:var(--accent)!important;color:var(--accent)!important}
-.filter-chip.active{background:var(--heading)!important;color:var(--bg)!important;border-color:var(--heading)!important}
+.filter-chip,.radar-chip{padding:5px 10px!important;border-radius:7px!important;font-family:var(--sans)!important;font-size:.78rem!important;font-weight:600!important;border:1px solid var(--line)!important;background:var(--surface)!important;color:var(--muted)!important}
+.filter-chip:hover,.radar-chip:hover{border-color:var(--accent)!important;color:var(--accent)!important}
+.filter-chip.active,.radar-chip.active{background:var(--heading)!important;color:var(--bg)!important;border-color:var(--heading)!important}
 .fgroup h4{font-size:.74rem!important;letter-spacing:.1em!important;text-transform:uppercase;color:var(--accent)!important;font-weight:650!important;margin:0 0 8px!important}
 .tierbtn{padding:.55rem .85rem!important;border:1px solid var(--line)!important;background:var(--surface)!important;color:var(--heading)!important;border-radius:8px!important;font-family:var(--sans)!important;font-size:.82rem!important;font-weight:600}
 .tierbtn:hover{border-color:var(--accent)!important;color:var(--accent)!important}
@@ -1136,6 +1136,29 @@ def newest_per_document(alerts):
     return [(versions[0], versions[1:]) for versions in groups.values()]
 
 
+# The radar's buttons: (label, the data-pri values it shows). The first is on when the page opens.
+RADAR_PRIORITIES = (("1 to 4", "1 2 3 4"), ("1 and 2", "1 2"), ("5", "5"), ("Not assessed", "unassessed"),
+                    ("All", ""))
+
+
+def radar_filter(newest):
+    """Buttons for priority and region. Without the script every record shows and no button does."""
+    def chips(kind, options):
+        return "".join(
+            f'<button type="button" class="radar-chip{" active" if i == 0 else ""}" '
+            f'data-radar="{kind}" data-values="{esc(values)}" aria-pressed="{"true" if i == 0 else "false"}">'
+            f'{esc(label)}</button>' for i, (label, values) in enumerate(options))
+    regions = sorted({a.get("jurisdiction") for a in newest if a.get("jurisdiction")})
+    row = 'style="display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:0 0 8px;font-size:13px"'
+    return (
+        f'<div id="radar-filter" hidden>'
+        f'<div {row} role="group" aria-label="Priority"><span>Priority, 1 is the highest:</span>'
+        f'{chips("pri", RADAR_PRIORITIES)}</div>'
+        f'<div {row} role="group" aria-label="Region"><span>Region:</span>'
+        f'{chips("jur", [("All", "")] + [(r, r) for r in regions])}</div>'
+        f'<p id="radar-count" role="status" style="font-size:13px;margin:0 0 14px"></p></div>')
+
+
 def sovereign_radar_tab(alerts=None, health=None):
     reg_alerts_path = os.path.join(HERE, "data", "regulatory_alerts.json")
 
@@ -1268,12 +1291,18 @@ def sovereign_radar_tab(alerts=None, health=None):
         else:
             health = {}
     health_text = run_health_text(health)
+    # The time and the state of the last sweep stay in view. The full report folds under them.
+    last_sweep = re.sub(r"T(\d\d:\d\d):[\d.]+\+00:00", r" \1 UTC", health_text.split(". ", 1)[0])
     health_text += " " + source_health_text(health)
     summary_banner = (
         f'<div style="border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:8px;padding:14px 18px;margin-bottom:20px;background:{PAPER};box-shadow:{SHADOW}">'
         f'<div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px">'
         f'<div><h3 style="margin:0 0 4px;font-size:17px;color:{NAVY}">Sovereign Watch: Global AI Regulatory Radar</h3>'
-        f'<div style="font-size:13px;color:{SLATE}">Daily public sovereign gazette records. Local jurisdiction-pack changes are monitored privately and do not enter this public bank. Source queue order, evaluated priority and human review are displayed separately. Machine output is not a legal finding. Older assessment priorities classify instrument type; versions 3 and 4 also require AI relevance. Version 4 records identify extracted text or passages only, with passages read and left; omitted text is unassessed. Not evaluated documents are listed by reason and are checked again.</div><div style="margin-top:8px;font-size:13px">{esc(health_text)}</div></div>'
+        f'<div style="font-size:14px;color:{BODY}">Notices from government bodies, read by machine for new AI rules. '
+        f'Machine output is not a legal finding. {esc(last_sweep)}.</div>'
+        f'<details style="font-size:13px;color:{SLATE};margin-top:8px"><summary style="cursor:pointer;color:{NAVY}">'
+        f'How to read the records, and what the last sweep left out</summary>'
+        f'<div style="margin-top:8px">Local jurisdiction-pack changes are monitored privately and do not enter this public bank. Source queue order, evaluated priority and human review are displayed separately. Older assessment priorities classify instrument type; versions 3 and 4 also require AI relevance. Version 4 records identify extracted text or passages only, with passages read and left; omitted text is unassessed. Not evaluated documents are listed by reason and are checked again.</div><div style="margin-top:8px;font-size:13px">{esc(health_text)}</div></details></div>'
         f'<div style="display:flex;gap:8px;font-size:12px">'
         f'<span style="padding:4px 8px;background:var(--pill-bg);border-radius:4px;color:var(--pill-fg)"><strong>{len(documents)}</strong> documents, {len(alerts)} records</span>'
         f'<span style="padding:4px 8px;background:var(--ok-bg);border-radius:4px;color:var(--ok-fg)">Daily pass</span>'
@@ -1282,7 +1311,7 @@ def sovereign_radar_tab(alerts=None, health=None):
 
     if not alerts:
         return summary_banner + f'<div style="padding:20px;background:{PAPER};border-radius:8px;border:1px solid {LINE}">No active sovereign radar alerts banked.</div>'
-    return summary_banner + f'<div class="radar-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(480px,1fr));gap:16px">{"".join(cards)}</div>'
+    return summary_banner + radar_filter([a for a, _ in documents]) + f'<div class="radar-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(480px,1fr));gap:16px">{"".join(cards)}</div>'
 
 
 def harnesses_tab(data=None):
@@ -2157,6 +2186,37 @@ def main():
       }
     });
   });
+})();
+
+(function(){
+  var box=document.getElementById('radar-filter');
+  if(!box)return;
+  // Earlier versions lie inside the card of their document and go with it.
+  var cards=[].slice.call(document.querySelectorAll('.radar-grid > .radar-card'));
+  var chips=[].slice.call(box.querySelectorAll('.radar-chip'));
+  var pick={pri:'',jur:''};
+  function apply(){
+    var shown=0;
+    cards.forEach(function(c){
+      var ok=(!pick.pri||pick.pri.split(' ').indexOf(c.getAttribute('data-pri'))>-1)&&
+             (!pick.jur||c.getAttribute('data-jur')===pick.jur);
+      c.style.display=ok?'':'none'; if(ok)shown++;
+    });
+    document.getElementById('radar-count').textContent=shown+' of '+cards.length+' documents shown';
+  }
+  function press(chip){
+    var kind=chip.getAttribute('data-radar');
+    pick[kind]=chip.getAttribute('data-values');
+    chips.forEach(function(c){
+      if(c.getAttribute('data-radar')!==kind)return;
+      c.classList.toggle('active',c===chip);
+      c.setAttribute('aria-pressed',c===chip?'true':'false');
+    });
+    apply();
+  }
+  chips.forEach(function(chip){chip.addEventListener('click',function(){press(chip);});});
+  box.hidden=false;
+  chips.filter(function(c){return c.classList.contains('active');}).forEach(press);
 })();
 
 (function(){
