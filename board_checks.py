@@ -15,10 +15,11 @@ UNASSESSED_ALERT_METHODS = {"unassessed", "legacy-unassessed"}
 HARNESS_SCHEMA_VERSION = 2
 
 # Below this many characters the board says nothing about an article's figures or links.
-# Read in the stored texts on 23 December 2026: under 500 characters stood video page
-# shells, a page that did not load, and the first lines of longer articles (IEEE Spectrum at
-# 412 and 415, The Daily Californian at 490). From 502 upwards the short texts were short pages,
-# read whole. A few complete notes under 500 also stay unassessed, which is the safe error.
+# Read in the stored texts on 23 December 2026: under 500 characters stood mostly link boxes to
+# other pages, video pages, failed pages and home pages, and the first lines of some longer
+# articles (IEEE Spectrum at 412 and 415, The Daily Californian at 490). Some complete notes
+# under 500 also stay unassessed, which is the safe error. Above 500 most short texts were short
+# notes read whole, but not all: a paywall preview of 670 characters (404 Media) passes.
 MIN_ARTICLE_CHARS = 500
 TOO_LITTLE_TEXT = "too little text was read"
 HARNESS_SOURCE_KINDS = {

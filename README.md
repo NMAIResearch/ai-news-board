@@ -325,7 +325,8 @@ spans settle deterministically and asks a local model over Ollama only for the r
 model receives every extracted figure sentence. Batches are packed by prompt size, not by a
 fixed span count. An item above the prompt budget fails closed as unassessed rather than being
 sampled. So does an article of which fewer than 500 characters were read: in the stored texts,
-those were mostly video pages, failed pages and the first lines of longer articles. The number stands in
+most of those were not the article itself but a link box to another page, a video page, a failed
+page or a home page. A longer paywall preview still counts as read. The number stands in
 `MIN_ARTICLE_CHARS` in `board_checks.py`, and the build refuses a figure label below it.
 
 The extractor prefers an `<article>` element over an outer `<main>`, trims known recommendation
