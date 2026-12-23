@@ -22,6 +22,12 @@ class EverydayWordTests(unittest.TestCase):
         self.assertEqual(names.resolve({"headline": "Meta opens its model"}, {}, self.registry),
                          ("Meta", "headline"))
 
+    def test_a_share_button_is_not_a_mention(self):
+        buttons = "Share this news article on:\n\nX\n\nFacebook\n\nLinkedIn\n\nShare on Facebook\nPrint"
+        self.assertEqual(names.mentions_of(buttons, self.registry), [])
+        self.assertEqual(names.mentions_of("The post on Facebook drew replies.", self.registry),
+                         [{"name": "Meta", "count": 1}])
+
     def test_other_names_are_found_in_any_spelling(self):
         self.assertEqual(names.mentions_of("openai and NVIDIA", self.registry),
                          [{"name": "OpenAI", "count": 1}, {"name": "Nvidia", "count": 1}])

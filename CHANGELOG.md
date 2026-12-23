@@ -20,6 +20,7 @@ What the page claimed and could not back is mended.
 - **Prices:** failed indices are carried forward like shares, a bad second run no longer wipes the
   day's prices, and the colour of a price follows its sign when the page refreshes itself.
 - **Names:** Meta, Snap and SEC count only as written, so "meta-analysis" names no company.
+  A Facebook share button above an article no longer makes its card say "Mentions Meta".
 - `refresh.sh` ends with an error when any stage failed. The README says that the revisit queue
   has taken in nothing since 31 July 2026.
 - The page stores a colour theme only when a visitor chooses one.

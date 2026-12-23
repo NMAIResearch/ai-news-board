@@ -70,6 +70,11 @@ GENERIC_TAG = re.compile(
     r"government federal register.*)$", re.I)
 
 
+# A share button is not a mention. MIT News and others put "Facebook" on a line of its own
+# above every article, and each such card said "Mentions Meta".
+SHARE_BUTTON = re.compile(r"^[ \t]*(?:share (?:on|to|via) )?(?:facebook|instagram)[ \t]*$", re.I | re.M)
+
+
 def mentions_of(text, reg, limit=6, exclude=()):
     """Registry organisations named anywhere in the article, with counts.
 
@@ -79,6 +84,7 @@ def mentions_of(text, reg, limit=6, exclude=()):
     feed the claim-relative tier or a market chip.
     """
     out = []
+    text = SHARE_BUTTON.sub("", text)
     for canon, forms in reg.get("orgs", {}).items():
         if canon in exclude:            # a publisher is not a mention in its own article
             continue
