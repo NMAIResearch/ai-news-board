@@ -11,7 +11,7 @@ fields. An automatic anchor is withheld when the topic evidence ties.
 
 Run:  python3 build.py   ->   writes index.html next to items.json
 """
-import json, os, html, re, urllib.parse
+import datetime, json, os, html, re, urllib.parse
 from article_evidence import recorded_owner_deal
 from watch_panel import load_watch, watch_fragment, calendar_ics
 
@@ -1013,24 +1013,39 @@ def fmt_date(s):
     return d.strftime("%d %b %Y")
 
 
+def day_words(first, last=None):
+    """'22 December 2026', or '16 to 20 December 2026' for a span of days."""
+    last = last or first
+    end = f"{last.day} {last:%B %Y}"
+    if first == last:
+        return end
+    if (first.year, first.month) == (last.year, last.month):
+        return f"{first.day} to {end}"
+    if first.year == last.year:
+        return f"{first.day} {first:%B} to {end}"
+    return f"{first.day} {first:%B %Y} to {end}"
+
+
 def day_heading(d, today):
-    """Coarse buckets, NOT one heading per day.
+    """Coarse buckets, NOT one heading per day, and always plain dates.
+
+    ⛔ Never "Today" or "Yesterday": the words are fixed in the page when it is built, and
+    from midnight on they are wrong.
 
     A per-day heading spans the full grid width, so a day with one item leaves the rest of
     the row empty. On 2026-07-30 that produced 14 headings for 36 items (2.6 items per day)
     and the middle column read as mostly whitespace. Four buckets keep the chronology
     legible and let cards fill their rows; each card already carries its own exact date.
     """
+    from datetime import timedelta
     delta = (today - d.date()).days
-    if delta <= 0:
-        return "Today"
-    if delta == 1:
-        return "Yesterday"
+    if delta <= 1:
+        return day_words(d.date())
     if delta < 7:
-        return "Earlier this week"
+        return day_words(today - timedelta(days=6), today - timedelta(days=2))
     if delta < 31:
-        return "Earlier this month"
-    return "Older"
+        return day_words(today - timedelta(days=30), today - timedelta(days=7))
+    return "Before " + day_words(today - timedelta(days=30))
 
 
 def group_by_day(items, registry, plain, mk, tmap, ev=None, spans=None):
@@ -1057,6 +1072,26 @@ def group_by_day(items, registry, plain, mk, tmap, ev=None, spans=None):
             f'<div class="feedgrid">{"".join(out)}</div>')
 
 
+def alert_day(alert):
+    """The day the board made this record, in words. It is not the date of the document."""
+    try:
+        return day_words(datetime.date.fromisoformat(str(alert.get("timestamp", ""))[:10]))
+    except ValueError:
+        return ""
+
+
+def newest_per_document(alerts):
+    """[(newest record, [its earlier versions])], newest document first.
+
+    A changed document gets a new record and the old one stays in the bank. Side by side
+    the two look equally current, so the page shows the newest and folds the rest.
+    """
+    groups = {}
+    for alert in sorted(alerts, key=lambda a: str(a.get("timestamp", "")), reverse=True):
+        groups.setdefault(alert.get("url") or id(alert), []).append(alert)
+    return [(versions[0], versions[1:]) for versions in groups.values()]
+
+
 def sovereign_radar_tab(alerts=None, health=None):
     reg_alerts_path = os.path.join(HERE, "data", "regulatory_alerts.json")
 
@@ -1068,8 +1103,7 @@ def sovereign_radar_tab(alerts=None, health=None):
     if alerts:
         validate_regulatory_alerts(alerts)
 
-    cards = []
-    for a in alerts:
+    def record_card(a, earlier_html=""):
         method = a.get("evaluation_method")
         priority = evaluated_alert_priority(a)
         withdrawal = a.get("assessment_withdrawal")
@@ -1147,13 +1181,18 @@ def sovereign_radar_tab(alerts=None, health=None):
 
         dur_html = f'<span style="font-size:11px;color:#94a3b8;margin-left:auto">{a.get("eval_duration_sec", 0)}s</span>' if a.get("eval_duration_sec") else ""
 
-        card = (
+        day = alert_day(a)
+        day_text = (f'{"Assessed" if has_valid_alert_evaluation(a) else "Recorded"} {day}'
+                    if day else "Date of the record not stated")
+
+        return (
             f'<div class="radar-card" data-pri="{priority_key}" data-jur="{esc(a.get("jurisdiction",""))}" style="border:1px solid {LINE};border-radius:8px;padding:14px 16px;background:{PAPER};margin-bottom:14px;box-shadow:{SHADOW}">'
             f'<div style="display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:8px">'
             f'<span style="display:inline-block;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:600;color:#fff;background:{badge_bg}">{badge_lbl}</span>'
             f'{duty_badge}'
             f'<span style="font-size:12px;font-weight:600;color:{NAVY};margin-left:6px">{esc(a.get("jurisdiction","Global"))}</span>'
             f'<span style="font-size:12px;color:{SLATE}">&middot; {esc(a.get("source","Gazette"))}</span>'
+            f'<span class="radar-date" style="font-size:12px;color:{SLATE}">&middot; {esc(day_text)}</span>'
             f'{dur_html}'
             f'</div>'
             f'<a href="{esc(a.get("url","#"))}" target="_blank" rel="noopener" style="font-size:15px;font-weight:600;color:{NAVY};text-decoration:none;display:block;margin-bottom:6px">{esc(a.get("title",""))} &#x2197;</a>'
@@ -1161,9 +1200,21 @@ def sovereign_radar_tab(alerts=None, health=None):
             f'<div style="font-size:13px;color:{BODY};line-height:1.5">{"Preserved withdrawn assessment: " if withdrawal else ""}{esc(a.get("summary_finding", a.get("summary","")))}</div>'
             f'{method_html}'
             f'{trigger_html}'
+            f'{earlier_html}'
             f'</div>'
         )
-        cards.append(card)
+
+    documents = newest_per_document(alerts)
+    cards = []
+    for newest, earlier in documents:
+        folded = ""
+        if earlier:
+            folded = (
+                f'<details class="radar-earlier" style="font-size:12px;margin-top:10px">'
+                f'<summary style="cursor:pointer;color:{NAVY}">Earlier versions of this record '
+                f'({len(earlier)})</summary><div style="margin-top:10px">'
+                + "".join(record_card(a) for a in earlier) + '</div></details>')
+        cards.append(record_card(newest, folded))
 
     if health is None:
         state_path = os.path.join(HERE, "data", "surveillance_store.json")
@@ -1180,8 +1231,8 @@ def sovereign_radar_tab(alerts=None, health=None):
         f'<div><h3 style="margin:0 0 4px;font-size:17px;color:{NAVY}">Sovereign Watch: Global AI Regulatory Radar</h3>'
         f'<div style="font-size:13px;color:{SLATE}">Daily public sovereign gazette records. Local jurisdiction-pack changes are monitored privately and do not enter this public bank. Source queue order, evaluated priority and human review are displayed separately. Machine output is not a legal finding. Older assessment priorities classify instrument type; versions 3 and 4 also require AI relevance. Version 4 records identify extracted text or passages only, with passages read and left; omitted text is unassessed. Not evaluated documents are listed by reason and are checked again.</div><div style="margin-top:8px;font-size:13px">{esc(health_text)}</div></div>'
         f'<div style="display:flex;gap:8px;font-size:12px">'
-        f'<span style="padding:4px 8px;background:var(--pill-bg);border-radius:4px;color:var(--pill-fg)"><strong>{len(alerts)}</strong> records</span>'
-        f'<span style="padding:4px 8px;background:var(--ok-bg);border-radius:4px;color:var(--ok-fg)"><strong>06:00</strong> scheduled pass</span>'
+        f'<span style="padding:4px 8px;background:var(--pill-bg);border-radius:4px;color:var(--pill-fg)"><strong>{len(documents)}</strong> documents, {len(alerts)} records</span>'
+        f'<span style="padding:4px 8px;background:var(--ok-bg);border-radius:4px;color:var(--ok-fg)">Daily pass</span>'
         f'</div></div></div>'
     )
 
@@ -2303,7 +2354,7 @@ def main():
   <div class="nav-bar-row">
     <div class="nav-tab-bar">
       <button class="nav-tab-btn active" data-target="tab-news">News evidence <span class="tab-badge">{len(items)}</span></button>
-      <button class="nav-tab-btn" data-target="tab-radar">Sovereign radar <span class="tab-badge radar-badge">{len(regulatory_alerts)}</span></button>
+      <button class="nav-tab-btn" data-target="tab-radar">Sovereign radar <span class="tab-badge radar-badge">{len(newest_per_document(regulatory_alerts))}</span></button>
       <button class="nav-tab-btn" data-target="tab-reference">Watch</button>
     </div>
     <a class="harness-jump" href="#tab-harnesses">Harness landscape <span class="tab-badge">{len(harness_data["sources"])}</span></a>
