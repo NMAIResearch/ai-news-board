@@ -36,7 +36,7 @@ MAX_AGE_DAYS = int(os.environ.get("FEED_MAX_AGE_DAYS", "30"))
 # items and every one was over 30 days old, Ofgem's was from 2024. A trade-press story is
 # stale in a month; a Federal Register policy statement or a NIST framework is not.
 MAX_AGE_BY_TYPE = {"primary-record": 180, "independent": 120,
-                   "tool-vendor": 90, "press-office": 30}
+                   "independent-analyst": 90, "tool-vendor": 90, "press-office": 30}
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "feed_items.json")
@@ -105,8 +105,9 @@ FEEDS = [
     ("https://www.csail.mit.edu/rss.xml", True),
     # ↻ [2026-07-31] tier 5, MIT's press office, deliberately NOT the same source as CSAIL
     ("https://news.mit.edu/rss/topic/artificial-intelligence2", False),
-    # ↻ [2026-07-31] tier 4 (tool or data vendor)
+    # ↻ [2026-07-31] tier 3, an independent analyst (listed as tier 4 until 23 December 2026)
     ("https://semianalysis.com/feed/", True),
+    # ↻ [2026-07-31] tier 4 (tool or data vendor)
     ("https://www.finops.org/feed/", True),
 ]
 
@@ -145,8 +146,10 @@ DOMAIN_TYPE = [
     ("epoch.ai", "independent"), ("epochai.substack.com", "independent"),
     # tier 5, an institution's PRESS OFFICE, kept separate from its research
     ("news.mit.edu", "press-office"),
+    # tier 3, as the table in tier_map.json says
+    ("semianalysis.com", "independent-analyst"),
     # tier 4, sells data, research access or tooling on the topics it reports
-    ("semianalysis.com", "tool-vendor"), ("finops.org", "tool-vendor"),
+    ("finops.org", "tool-vendor"),
     # a project publishing its own policy is a vendor-own claim, not trade press
     ("openjdk.org", "vendor-own"),
 ]

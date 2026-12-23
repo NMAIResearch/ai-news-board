@@ -176,7 +176,7 @@ METHOD_HTML = (f'<div style="font-weight:600;color:{NAVY};margin:12px 0 4px">The
 SOURCE_TIER = {
     1: "primary record",
     2: "research or academic source",
-    3: "trade press, aggregator or unclassified publisher",
+    3: "trade press, independent analyst, aggregator or unclassified publisher",
     4: "tool or data vendor",
     5: "vendor publication or press office",
 }

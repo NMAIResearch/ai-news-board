@@ -14,6 +14,8 @@ The page claimed some things that it could not back. These are mended.
   sentence above the news says that machines made these labels and no person checked them.
 - **Epoch AI is a research institute on the cards too,** as in the board's own table, not a tool
   vendor. Its tier goes from 4 to 2, and its posts now stay on the feed for up to 120 days, not 90.
+- **SemiAnalysis is an independent analyst in the address list too,** as in the board's own table,
+  not a tool vendor. Its tier goes from 4 to 3. No card on today's page comes from it.
 - **The release list says listings, not models.** The newest row was headed "Frontier release".
 - **Every rule record shows its date.** A changed document shows its newest record, with the
   earlier ones folded under it. Day headings on the news are dates, not "Today".

@@ -540,8 +540,8 @@ sources, 180 for primary ones. A flat 30-day cutoff deletes the regulator feeds 
 ## Tier registries
 
 Source tier classifies the publisher domain: 1 primary record, 2 research or academic source,
-3 trade press, aggregator or unclassified publisher, 4 tool or data vendor, and 5 vendor
-publication or press office. It is not a trust score. A separate claim tier is emitted only
+3 trade press, independent analyst, aggregator or unclassified publisher, 4 tool or data vendor,
+and 5 vendor publication or press office. It is not a trust score. A separate claim tier is emitted only
 when a recorded publisher or owner relationship to the subject resolves.
 
 `stake_map.json` supplies the owner line on each card whose source has a recorded
