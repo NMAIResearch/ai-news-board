@@ -1137,8 +1137,9 @@ def newest_per_document(alerts):
 
 
 # The radar's buttons: (label, the data-pri values it shows). The first is on when the page opens.
-RADAR_PRIORITIES = (("1 to 4", "1 2 3 4"), ("1 and 2", "1 2"), ("5", "5"), ("Not assessed", "unassessed"),
-                    ("All", ""))
+# It holds the records that nobody has assessed: they may matter, so only priority 5 waits.
+RADAR_PRIORITIES = (("1 to 4 and not assessed", "1 2 3 4 unassessed"), ("1 and 2", "1 2"), ("5", "5"),
+                    ("Not assessed", "unassessed"), ("All", ""))
 
 
 def radar_filter(newest):
