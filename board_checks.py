@@ -13,6 +13,14 @@ ALERT_SCHEMA_VERSION = 2
 EVALUATED_ALERT_METHODS = {"local-model", "administrative-noise-rule", "human"}
 UNASSESSED_ALERT_METHODS = {"unassessed", "legacy-unassessed"}
 HARNESS_SCHEMA_VERSION = 2
+
+# Below this many characters the board says nothing about an article's figures or links.
+# Read in the stored texts on 23 December 2026: under 500 characters stood video page
+# shells, a page that did not load, and the first lines of longer articles (IEEE Spectrum at
+# 412 and 415, The Daily Californian at 490). From 502 upwards the short texts were short pages,
+# read whole. A few complete notes under 500 also stay unassessed, which is the safe error.
+MIN_ARTICLE_CHARS = 500
+TOO_LITTLE_TEXT = "too little text was read"
 HARNESS_SOURCE_KINDS = {
     "usage-ranking",
     "multi-source-catalogue",
@@ -35,6 +43,26 @@ class BoardIntegrityError(ValueError):
 def _url_of(item):
     return next((source.get("url", "") for source in item.get("sources", [])
                  if source.get("url")), "")
+
+
+def has_readable_article(rec):
+    """A successful download is not a read article: enough text has to be there."""
+    return bool(rec and rec.get("fetch") == "ok"
+                and isinstance(rec.get("n_chars"), int)
+                and not isinstance(rec.get("n_chars"), bool)
+                and rec["n_chars"] >= MIN_ARTICLE_CHARS)
+
+
+def unreadable_reason(rec):
+    """Why no label can rest on this record, in words the card can show."""
+    if rec is None:
+        return "no stored article"
+    if rec.get("fetch") != "ok":
+        return f"article not fetched ({rec.get('fetch')})"
+    if not rec.get("n_chars"):
+        return "empty article text; assessment unavailable"
+    return (f"{TOO_LITTLE_TEXT}: {rec['n_chars']} characters, "
+            f"and the board asks for at least {MIN_ARTICLE_CHARS}")
 
 
 def validate_board(items, spans, evidence, registry, source_types):
@@ -80,6 +108,8 @@ def validate_board(items, spans, evidence, registry, source_types):
         if method in {"rule", "local-model"}:
             if rec.get("fetch") != "ok":
                 errors.append(f"{label}: {method} label has no fetched article evidence")
+            elif not has_readable_article(rec):
+                errors.append(f"{label}: {method} label rests on {rec.get('n_chars')} characters")
             if seen != span_total or stated_total != span_total:
                 errors.append(
                     f"{label}: {method} coverage {seen}/{stated_total} does not cover "

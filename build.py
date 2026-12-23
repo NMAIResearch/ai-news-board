@@ -124,13 +124,18 @@ TIER = {
     4: ("#cc7a33", "Tool or data vendor (product benefits from the framing)"),
     5: ("#b23b2e", "Party selling the thing the claim is about (own topic)"),
 }
-# Plain-English labels, matching the wording used in the page description. "denominator"
-# is the analytical term and stays in the method panel; a card should read without it.
-DENOM = {"y": ("#2f7d4f", "Figures: base stated"),
-         "partial": ("#cc7a33", "Figures: base partly stated"),
-         "n": ("#b23b2e", "Figures: no base stated"),
-         "n/a": ("#64748b", "No figures in this article"),
-         "?": ("#94a3b8", "Figures not assessed")}
+# Plain-English labels. "denominator" is the analytical term and stays in the method panel; a
+# card should read without it. ⛔ "n" stays grey: red reads as "false", and it only says that
+# a reader has nothing to hold the numbers against.
+DENOM = {"y": ("#2f7d4f", "Numbers: compared with something"),
+         "partial": ("#cc7a33", "Numbers: some compared with something"),
+         "n": ("#64748b", "Numbers: nothing to compare them with"),
+         "n/a": ("#64748b", "Numbers: none found in the text"),
+         "?": ("#64748b", "Numbers: not assessed")}
+# One sentence above the news cards keeps the front page's promise for all of them.
+MACHINE_LABEL_NOTE = (f'<p class="machine-label-note" style="font-size:13px;color:{BODY};margin:0 0 12px">'
+                      f'The labels about numbers are made by machine. No person has checked them, '
+                      f'unless a card says "human checked".</p>')
 SOURCE_TIER = {
     1: "primary record",
     2: "research or academic source",
@@ -140,7 +145,9 @@ SOURCE_TIER = {
 }
 from topic_matcher import load_registry, match_item
 from board_checks import (
+    TOO_LITTLE_TEXT,
     evaluated_alert_priority,
+    has_readable_article,
     has_valid_alert_evaluation,
     validate_board,
     validate_harnesses,
@@ -339,7 +346,21 @@ def market_strip(mk):
         f'</div></details></section>')
 
 
-def chain_block(chain):
+def links_unchecked(rec):
+    """Why the article's links were not looked at, or "" when they were.
+
+    article_evidence.py reads links only from a marked article element. Without one, or
+    without a read article, "no cited source found" would report a search nobody made.
+    """
+    if not has_readable_article(rec):
+        return "too little of the article was read."
+    if rec.get("links_scope") != "article":
+        return ("the page does not mark which part is the article, so its links could belong "
+                "to other stories.")
+    return ""
+
+
+def chain_block(chain, unchecked=""):
     """Citation edges between board items, or an explicit statement that none was found.
 
     ⛔ The label is "cites", never "restates". The evidence is that one article LINKS TO
@@ -352,6 +373,9 @@ def chain_block(chain):
     """
     cites = chain.get("cites") or []
     cited = chain.get("cited_by") or []
+    if unchecked and not cites and not cited:
+        return (f'<div style="margin:10px 0 2px;font-size:12px;color:{SLATE}">'
+                f'Links not checked: {esc(unchecked)}</div>')
     if not cites and not cited:
         return (f'<div style="margin:10px 0 2px;font-size:12px;color:{SLATE}" '
                 f'title="Absence of a link is not evidence of first-hand reporting.">'
@@ -534,7 +558,7 @@ def owner_note(counts):
             f"that owner's own claim. {origin}</div>")
 
 
-def item_card(it, registry, plain=False, mk=None, tmap=None, ev=None):
+def item_card(it, registry, plain=False, mk=None, tmap=None, ev=None, spans=None):
     tiers = {}
     chips = []
     for s in it["sources"]:
@@ -560,7 +584,7 @@ def item_card(it, registry, plain=False, mk=None, tmap=None, ev=None):
         headline_html = (f'<a href="{esc(src_url)}" target="_blank" rel="noopener noreferrer" '
                          f'style="color:{NAVY};text-decoration:none">{esc(it["headline"])}</a>')
     d = it["denominator_stated"].strip().lower()
-    dcol, dlabel = DENOM.get(d, DENOM["n"])
+    dcol, dlabel = DENOM.get(d, DENOM["?"])
     # ⛔ claim_type RETIRED 2026-07-31, his call. Not rendered. Measured on 38 items with two
     # readers at full coverage: kappa 0.52 on headlines, 0.56 given the article opening plus
     # figure spans. Article context did not fix it, and there is no ground truth to score
@@ -569,17 +593,21 @@ def item_card(it, registry, plain=False, mk=None, tmap=None, ev=None):
     method = it.get("evidence_method", "unassessed")
     coverage = it.get("evidence_coverage") or {}
     why = it.get("label_evidence", "")
-    if it.get("label_source") == "human":
+    if d == "?" and why.startswith(TOO_LITTLE_TEXT):
+        dlabel += f", {TOO_LITTLE_TEXT}"
+    if it.get("_example"):
+        method_label, method_col = "label set when the example was chosen", SLATE
+    elif it.get("label_source") == "human":
         method_label, method_col = "human checked", TIER[2][0]
     elif it.get("review_stale"):
         method_label, method_col = "review stale", TIER[4][0]
     elif method == "rule":
-        method_label, method_col = "figures: rule", SLATE
+        method_label, method_col = "label: fixed rule", SLATE
     elif method == "local-model":
-        method_label, method_col = "figures: local model", SLATE
+        method_label, method_col = "label: local model", SLATE
     else:
-        method_label, method_col = "figures: unassessed", SLATE
-    flag = (f'<span style="display:inline-block;padding:2px 8px;margin-left:6px;'
+        method_label, method_col = "", SLATE    # the label itself says "not assessed"
+    flag = "" if not method_label else (f'<span style="display:inline-block;padding:2px 8px;margin-left:6px;'
             f'border-radius:4px;font-size:11px;color:#fff;background:{method_col}">'
             f'{esc(method_label)}</span>')
     # reliability mark (second axis, from sources.md via apply_ratings.py)
@@ -620,7 +648,8 @@ def item_card(it, registry, plain=False, mk=None, tmap=None, ev=None):
                      f'Mentions {esc(" &middot; ".join(ments))}</div>'.replace("&amp;middot;", "&middot;"))
     evrec = (ev or {}).get(src_url) or {}
     owner_html = owner_line(evrec.get("ownership"))
-    chain_html = "" if (plain or not src_url) else chain_block(evrec.get("chain", {}))
+    chain_html = "" if (plain or not src_url) else chain_block(
+        evrec.get("chain", {}), "" if spans is None else links_unchecked(spans.get(src_url)))
     mchip = market_chip(it.get("entity", ""), mk or {}, tmap or {})
     anchor_rows = []
     anchor_match = it.get("_anchor_match")
@@ -686,11 +715,20 @@ def item_card(it, registry, plain=False, mk=None, tmap=None, ev=None):
     for cand in it.get("_topic_candidates", []):
         hits = ", ".join(f'{e.get("match")} ({e.get("basis")})' for e in cand.get("evidence", [])[:3])
         topic_evidence.append(f'{cand.get("label")}: {hits}')
+    if it.get("_example"):
+        numbers_note = "the label was set when the example was chosen."
+    else:
+        numbers_note = f'{esc(why or "not assessed")}.'
+        if coverage.get("total"):
+            numbers_note += (f' Coverage {esc(coverage.get("seen", 0))}/{esc(coverage["total"])} '
+                             f'figure-sentences.')
+        if method == "local-model":
+            numbers_note += (" A word search counted the sentences that matched. The label above is "
+                             "the local model&#x27;s own reading, and the two can disagree.")
     provenance = (
         f'<details class="evidence-drawer" style="font-size:11px;color:{SLATE};margin-top:10px;padding-top:6px;border-top:1px dashed {LINE}">'
         f'<summary style="cursor:pointer;color:{NAVY};font-weight:600">Evidence and provenance &middot; inspect</summary>'
-        f'<div style="margin-top:6px;line-height:1.4"><strong>Figures:</strong> {esc(why or "not assessed")}. '
-        f'Coverage {esc(coverage.get("seen", 0))}/{esc(coverage.get("total", 0))} figure-sentences.'
+        f'<div style="margin-top:6px;line-height:1.4"><strong>Numbers:</strong> {numbers_note}'
         f'</div><div style="margin-top:3px"><strong>Source relationship:</strong> {esc(relationship)}.</div>'
         + (f'<div style="margin-top:3px"><strong>Topics:</strong> {esc("; ".join(topic_evidence))}</div>' if topic_evidence else "")
         + (f'<div style="margin-top:3px"><strong>Anchor:</strong> Withheld because multiple candidates tied.</div>'
@@ -995,7 +1033,7 @@ def day_heading(d, today):
     return "Older"
 
 
-def group_by_day(items, registry, plain, mk, tmap, ev=None):
+def group_by_day(items, registry, plain, mk, tmap, ev=None, spans=None):
     """Render items under day headings. Items are already sorted newest first.
 
     Undated items render under "Date not stated" at the end rather than being dropped or
@@ -1014,7 +1052,7 @@ def group_by_day(items, registry, plain, mk, tmap, ev=None):
                 f'text-transform:uppercase;letter-spacing:.04em;margin:18px 0 8px;'
                 f'padding-bottom:4px;border-bottom:1px solid {LINE}">{esc(head)}</div>')
             current = head
-        out.append(item_card(it, registry, plain, mk, tmap, ev))
+        out.append(item_card(it, registry, plain, mk, tmap, ev, spans))
     return (f'<p id="feed-empty" role="status" hidden>No items match these filters.</p>'
             f'<div class="feedgrid">{"".join(out)}</div>')
 
@@ -1256,7 +1294,7 @@ def main():
     if mk:
         mk["strip_equities"] = load_json(os.path.join(HERE, "ticker_map.json"))["strip"]["equities"]
     registry = load_registry()
-    reviewed = [dict(it, reviewed=it.get("reviewed", True)) for it in data["items"]]
+    reviewed = [dict(it, reviewed=it.get("reviewed", True), _example=True) for it in data["items"]]
     for it in reviewed:
         it["topics"] = [it["topic"]] if it.get("topic") else []
 
@@ -1722,8 +1760,9 @@ def main():
             f'Figure labels record complete-span coverage and method. Automatic anchors abstain '
             f'on tied candidates. Article-linked primaries are links, not implied endorsements. '
             f'</div>'
+            + MACHINE_LABEL_NOTE
             + owner_note_html
-            + group_by_day(incoming, registry, plain, mk, tmap, ev))
+            + group_by_day(incoming, registry, plain, mk, tmap, ev, _spans))
     # Collapsed: reference material sitting in a news position. It is nine static cards
     # under a live feed, so it opens on demand rather than lengthening every scroll.
     seed_block = (

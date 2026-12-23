@@ -122,12 +122,12 @@ class FigureLabelTests(unittest.TestCase):
         self.assertNotEqual(old, new)
 
     def test_no_spans_is_na(self):
-        rec = {"fetch": "ok", "n_chars": 200, "spans": []}
+        rec = {"fetch": "ok", "n_chars": 800, "spans": []}
         self.assertEqual(tier1_denominator(rec),
-                         ("n/a", "no figure in 200 chars of article text", True))
+                         ("n/a", "no figure in 800 chars of article text", True))
 
     def test_incomplete_rules_escalate_complete_set(self):
-        rec = {"fetch": "ok", "n_chars": 200, "spans": [
+        rec = {"fetch": "ok", "n_chars": 800, "spans": [
             {"sentence": "40% of 100 users", "base_cue": True},
             {"sentence": "$4 billion", "base_cue": False},
         ]}

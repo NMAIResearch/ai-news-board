@@ -28,6 +28,7 @@ import json
 import os
 import time
 
+from board_checks import has_readable_article, unreadable_reason
 from llm_client import DENOM, HOST, MODEL, NUM_CTX, NUM_PREDICT, call, parse_labels, retry_call
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -64,19 +65,10 @@ INSTRUCT = (
 )
 
 
-def has_readable_article(rec):
-    """HTTP success alone does not establish that article text was captured."""
-    return bool(rec and rec.get("fetch") == "ok"
-                and isinstance(rec.get("n_chars"), int)
-                and not isinstance(rec.get("n_chars"), bool)
-                and rec["n_chars"] > 0)
-
-
 def tier1_denominator(rec):
     """(value, evidence, settled) from spans alone. settled=False means ask a model."""
     if not has_readable_article(rec):
-        why = "no article" if rec is None else (rec.get("fetch") if rec.get("fetch") != "ok" else "empty article text")
-        return None, f"article not fetched ({why})", False
+        return None, unreadable_reason(rec), False
     spans = rec["spans"]
     if not spans:
         return "n/a", f"no figure in {rec['n_chars']} chars of article text", True
@@ -109,6 +101,20 @@ def current_machine_label(item, record):
                 and record.get("evidence_hash")
                 and item.get("content_hash") == record.get("content_hash")
                 and item.get("evidence_hash") == record.get("evidence_hash"))
+
+
+def mark_unreadable(item, rec):
+    """Say that nothing was assessed, and why, instead of a finding about the article."""
+    total = len((rec or {}).get("spans", []))
+    item["denominator_stated"] = "?"
+    item["evidence_method"] = "unassessed"
+    item["evidence_coverage"] = {"seen": 0, "total": total}
+    item["label_evidence"] = unreadable_reason(rec)
+    item["content_hash"] = (rec or {}).get("content_hash", "")
+    item["evidence_hash"] = (rec or {}).get("evidence_hash", "")
+    item["label_schema_version"] = LABEL_SCHEMA_VERSION
+    item["auto_labelled"] = True
+    item["label_source"] = "deterministic"
 
 
 def do_report(items):
@@ -165,18 +171,7 @@ def main():
         it.pop("auto_labelled_by", None)
         it.pop("review_stale", None)
         if not has_readable_article(rec):
-            why = "no stored article" if rec is None else (
-                f"article not fetched ({rec.get('fetch')})"
-                if rec.get("fetch") != "ok" else "empty article text; assessment unavailable")
-            it["denominator_stated"] = "?"
-            it["evidence_method"] = "unassessed"
-            it["evidence_coverage"] = {"seen": 0, "total": 0}
-            it["label_evidence"] = why
-            it["content_hash"] = (rec or {}).get("content_hash", "")
-            it["evidence_hash"] = (rec or {}).get("evidence_hash", "")
-            it["label_schema_version"] = LABEL_SCHEMA_VERSION
-            it["auto_labelled"] = True
-            it["label_source"] = "deterministic"
+            mark_unreadable(it, rec)
             continue
         body = (text.get(url_of(it)) or {}).get("text", "")
         block_chars = len(item_block(1, it, rec, body[:LEAD_CHARS])) + 20
