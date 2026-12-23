@@ -170,7 +170,7 @@ PRINCIPALS = [
     ("Zuckerberg", "Meta"), ("Altman", "OpenAI"), ("Amodei", "Anthropic"),
     ("Huang", "Nvidia"), ("Musk", "xAI"), ("Pichai", "Google"),
     ("Hassabis", "Google DeepMind"), ("Nadella", "Microsoft"),
-    ("Jassy", "Amazon"), ("Cook", "Apple"), ("Benioff", "Salesforce"),
+    ("Jassy", "Amazon"), ("Tim Cook", "Apple"), ("Benioff", "Salesforce"),
     ("LeCun", "Meta"), ("Sutskever", "OpenAI"),
 ]
 

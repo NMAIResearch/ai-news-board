@@ -30,7 +30,10 @@ REG = os.path.join(HERE, "org_registry.json")
 
 
 def load(p, d=None):
-    return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else (d or {})
+    if not os.path.exists(p):
+        return d or {}
+    with open(p, encoding="utf-8") as handle:
+        return json.load(handle)
 
 
 def url_of(it):
@@ -40,12 +43,20 @@ def url_of(it):
     return ""
 
 
+def name_pattern(form, reg):
+    """How one name is looked for. "Snap", "SEC" and "Meta" are everyday words in small
+    letters ("snap a photo", "30 sec", "meta-analysis"), so they count only as written."""
+    if form in reg.get("as_written", []):
+        return re.compile(r"\b" + re.escape(form) + r"\b(?!-\w)")
+    return re.compile(r"\b" + re.escape(form) + r"\b", re.I)
+
+
 def find_in(text, reg):
     """(position, canonical) for every registry surface form present in text."""
     hits = []
     for canon, forms in reg["orgs"].items():
         for f in forms:
-            m = re.search(r"\b" + re.escape(f) + r"\b", text, re.I)
+            m = name_pattern(f, reg).search(text)
             if m:
                 hits.append((m.start(), -len(f), canon))
     return hits
@@ -71,7 +82,7 @@ def mentions_of(text, reg, limit=6, exclude=()):
     for canon, forms in reg.get("orgs", {}).items():
         if canon in exclude:            # a publisher is not a mention in its own article
             continue
-        n = sum(len(re.findall(r"\b" + re.escape(f) + r"\b", text, re.I)) for f in forms)
+        n = sum(len(name_pattern(f, reg).findall(text)) for f in forms)
         if n:
             out.append({"name": canon, "count": n})
     return sorted(out, key=lambda m: -m["count"])[:limit]

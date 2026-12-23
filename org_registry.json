@@ -6,6 +6,8 @@
   "products      product or model name -> the organisation that ships it.",
   "site_org      domain -> the organisation whose own site it is. Used only when the",
   "              headline names no other organisation.",
+  "as_written    names that are also everyday words. They count only with these capitals",
+  "              and not as the first half of a compound such as meta-analysis.",
   "",
   "⛔ EMPTY IS A VALID ANSWER AND A COMMON ONE. A piece about a labour market, a lawsuit",
   "trend or a research field has no subject organisation. Forcing one produced 'Artists',",
@@ -55,7 +57,7 @@
   ],
   "Apple": [
    "Apple",
-   "Cook"
+   "Tim Cook"
   ],
   "xAI": [
    "xAI",
@@ -132,6 +134,11 @@
    "BLS"
   ]
  },
+ "as_written": [
+  "Meta",
+  "Snap",
+  "SEC"
+ ],
  "products": {
   "Gemini": "Google DeepMind",
   "Gemini Robotics": "Google DeepMind",
