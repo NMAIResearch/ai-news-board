@@ -527,8 +527,8 @@ so no API key reaches the browser.
 The public board takes BROAD AI news (RSS). It does not run through any personal interest
 watchlist: a topic watchlist is the right tool for private lead-hunting, but on a public page
 it would bias which AI news appears. What it does reuse is a local source-ratings file, which
-rates *who a source is* rather than the topic, so it is neutral. Source class and track record (trusted or caution from `sources.md`) remain
-separate, so past accuracy is not confused with publisher type.
+rates *who a source is* rather than the topic, so it is neutral. Source class and track record (from `sources.md`) remain
+separate, so past accuracy is not confused with publisher type. A card shows only a caution, with its reason.
 `watch_routine.py` is left untouched; `apply_ratings.py` is a separate read-only adapter over
 `sources.md`.
 

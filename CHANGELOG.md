@@ -16,6 +16,8 @@ The page claimed some things that it could not back. These are mended.
   vendor. Its tier goes from 4 to 2, and its posts now stay on the feed for up to 120 days, not 90.
 - **SemiAnalysis is an independent analyst in the address list too,** as in the board's own table,
   not a tool vendor. Its tier goes from 4 to 3. No card on today's page comes from it.
+- **The green mark "track record: trusted" is gone.** It came from a private list that no reader can
+  check, and it stood on 18 of 91 news cards. A caution keeps its mark, because it gives its reason.
 - **The release list says listings, not models.** The newest row was headed "Frontier release".
 - **Every rule record shows its date.** A changed document shows its newest record, with the
   earlier ones folded under it. Day headings on the news are dates, not "Today".

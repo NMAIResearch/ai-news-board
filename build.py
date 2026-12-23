@@ -659,14 +659,10 @@ def item_card(it, registry, plain=False, mk=None, tmap=None, ev=None, spans=None
     flag = "" if not method_label else (f'<span style="display:inline-block;padding:2px 8px;margin-left:6px;'
             f'border-radius:4px;font-size:11px;color:#fff;background:{method_col}">'
             f'{esc(method_label)}</span>')
-    # reliability mark (second axis, from sources.md via apply_ratings.py)
-    rating = it.get("rating", "")
+    # Track record (second axis, from sources.md via apply_ratings.py). Only a caution is shown, because
+    # it gives its reason. A good rating stays in the data: no reader could check a mark made from it.
     rmark = ""
-    if rating == "trusted":
-        rmark = (f'<span title="rated trusted in sources.md" style="display:inline-block;'
-                 f'padding:2px 8px;margin-left:6px;border-radius:4px;font-size:11px;'
-                 f'color:#fff;background:{TIER[2][0]}">track record: trusted</span>')
-    elif rating == "caution":
+    if it.get("rating") == "caution":
         note = it.get("rating_note", "known recurring error to check")
         rmark = (f'<span title="{esc(note)}" style="display:inline-block;padding:2px 8px;'
                  f'margin-left:6px;border-radius:4px;font-size:11px;color:#fff;'

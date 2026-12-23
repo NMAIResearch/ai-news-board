@@ -2,6 +2,7 @@
 
 import unittest
 
+import build
 from apply_ratings import rate, source_identity
 from article_evidence import claim_relative_tier
 from board_checks import BoardIntegrityError, validate_board, validate_tier_contract
@@ -50,6 +51,26 @@ class RatingIdentityTests(unittest.TestCase):
         item = {"sources": [{"name": "Google DeepMind",
                              "url": "https://deepmind.google/blog/example"}]}
         self.assertEqual(rate(source_identity(item), self.sources)[0], "trusted")
+
+
+class RatingMarkTests(unittest.TestCase):
+    @staticmethod
+    def card(**rating):
+        return build.item_card({"headline": "Example", "denominator_stated": "N", "entity": "", "sources": [
+            {"name": "press.example", "url": "https://press.example/a",
+             "source_type": "trade-press", "source_tier": 3}], **rating}, {})
+
+    def test_a_source_rated_trusted_gets_no_mark(self):
+        unrated = self.card()
+        self.assertNotIn("track record", unrated)
+        self.assertEqual(self.card(rating="trusted"), unrated)
+        self.assertEqual(self.card(rating="trusted", rating_note="a private remark"), unrated)
+
+    def test_a_source_rated_caution_gets_its_mark_and_its_reason(self):
+        shown = self.card(rating="caution", rating_note="mixes up <MW> and MWh")
+        self.assertIn('<span title="mixes up &lt;MW&gt; and MWh" ', shown)
+        self.assertEqual(shown.count(f'background:{build.TIER[4][0]}">track record: caution</span>'), 1)
+        self.assertIn('title="known recurring error to check"', self.card(rating="caution"))
 
 
 class TopicMatcherTests(unittest.TestCase):

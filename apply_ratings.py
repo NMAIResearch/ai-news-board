@@ -14,7 +14,7 @@ Reliability (track record) is a SECOND axis, orthogonal to source class and any 
 claim relationship:
 the two are kept separate so a source's past accuracy is not confused with its
 incentive on a given claim. Blocked sources are dropped;
-trusted get a star, caution get a warning plus the note. Matches on source name +
+the page marks only a caution, with its note. Matches on source name +
 URL (domain/author), never on the headline, so an article that merely mentions a
 blocked name is not dropped.
 
