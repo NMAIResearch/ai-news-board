@@ -166,10 +166,12 @@ ABOUT_HTML = (f'<div class="about-page">AI disclosure: the research is the autho
 METHOD_HTML = (f'<div style="font-weight:600;color:{NAVY};margin:12px 0 4px">The cards under Latest</div>'
                f'<p style="font-size:14px;color:{BODY};margin:0 0 10px">The newest stories come first, from '
                f'feeds that we chose. The mark with the publisher\'s name says what kind of source it is. We '
-               f'read that from the web address, and it is no grade for the story. The claim itself gets a '
+               f'read that from the web address, and it is no grade for the story or its '
+               f'publisher. The claim itself gets a '
                f'tier only where our records show how the publisher is linked to the company in the story. '
-               f'A link to related research appears only when one topic fits best. The board shows where a '
-               f'claim is weak. It does not say what is true.</p>')
+               f'A link to related research appears only when one topic fits best. The board shows '
+               f'things that can make a claim weaker, such as a number with nothing to compare it with. '
+               f'It does not say what is true.</p>')
 SOURCE_TIER = {
     1: "primary record",
     2: "research or academic source",
@@ -932,12 +934,9 @@ def legend():
         f'<span style="display:inline-block;width:14px;height:14px;border-radius:3px;'
         f'background:{TIER[t][0]};margin-right:8px"></span>Tier {t}: '
         f'{esc(lbl)}</div>' for t, lbl in SOURCE_TIER.items())
-    caveat = (f'<div style="font-size:11px;color:{SLATE};margin-top:8px">This is a publisher '
-              f'class, not a trust score or a claim-relative relationship. Claim tiers are '
-              f'withheld unless the publisher relationship to the subject resolves.</div>')
     return (f'<div style="border:1px solid {LINE};border-radius:8px;padding:12px 14px;'
             f'margin:0 0 18px;background:{PAPER}"><div style="font-weight:600;color:{NAVY};'
-            f'margin-bottom:6px">Source-class key</div>{rows}{caveat}</div>')
+            f'margin-bottom:6px">Source-class key</div>{rows}</div>')
 
 
 def gov_conflict_panel(gc):
@@ -1430,10 +1429,8 @@ def main():
     if tm and not plain:
         contest = tm.get("contest", {})
         disclosures = [
-            "Source-class tier is set from the publisher domain. It is not a truth or quality verdict.",
             "Research Protocol intake may carry source_class_tier as routing metadata only. It cannot accept, reject or prioritise a claim.",
-            "A numeric claim tier appears only where a recorded owner or publisher relationship to the subject resolves. Otherwise the relationship remains unresolved.",
-            "Automatic topics may be plural. A portfolio anchor appears only when one candidate clears its threshold without a tie.",
+            "A story can have more than one topic.",
             "ArXiv, DOI and official links found in an article are typed as article-linked primaries. A link is not treated as proof that the document supports the headline.",
         ]
         dl = "".join(f'<li style="margin:3px 0">{esc(x)}</li>' for x in disclosures)
