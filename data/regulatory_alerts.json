@@ -1,5 +1,81 @@
 [
   {
+    "id": "alert_082ab11a5725df6784b88ea7",
+    "timestamp": "2026-12-23T18:12:23.288955+00:00",
+    "alert_schema_version": 2,
+    "source": "US Federal Register (AI Rules & Notices)",
+    "jurisdiction": "United States",
+    "title": "Whistleblower Incentives and Protections",
+    "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
+    "source_queue_priority": 1,
+    "substantive_priority": 5,
+    "is_operator_duty_shift": false,
+    "duty_type": "none",
+    "statutory_reference": "31 U.S.C. 5323(b)",
+    "summary": "This is a US FinCEN final rule establishing a whistleblower programme for reporting financial crimes. It contains no direct obligations on AI operators. AI is referenced only in the context of commenters expressing concern that artificial intelligence could be used to generate large volumes of frivolous whistleblower submissions, and FinCEN does not impose any AI-specific duty. The rule is a financial-crime enforcement mechanism with no current binding obligation relevant to AI operators.",
+    "denominator_disclosed": "partial",
+    "actionable_trigger": "No action required for AI operators. Monitor only if FinCEN whistleblower programme expands to cover AI-related financial misconduct reporting.",
+    "evaluation_method": "local-model",
+    "model": "qwen4:35b-a3b-q4_K_M",
+    "reviewed": false,
+    "source_sha256": "010ae111f2180231d8a0d4f7ebf793ee8c90ed88d702ad835f96b48f5ab59a0b",
+    "source_text_sha256": "f7d693e225d8d6eb8a3bf428a969689e9aa5b371811df48fe7014fcba102d662",
+    "assessment_version": 4,
+    "assessment_coverage": {
+      "scope": "passages only",
+      "selection_status": "selected",
+      "selector": "ai-keywords-v2",
+      "text_chars": 320735,
+      "ranges": [
+        [
+          0,
+          681
+        ],
+        [
+          50191,
+          51345
+        ],
+        [
+          76423,
+          77822
+        ],
+        [
+          100069,
+          101329
+        ],
+        [
+          106428,
+          107701
+        ],
+        [
+          143405,
+          144482
+        ],
+        [
+          145590,
+          146761
+        ],
+        [
+          302238,
+          303366
+        ],
+        [
+          312283,
+          313356
+        ]
+      ],
+      "passages_total": 9,
+      "passages_read": 9,
+      "passages_left": 0,
+      "selected_text_sha256": "8c631773a5d09f6e3e90e8bd757bb8702b6f718b45a63e642a6371aabf5ac919"
+    },
+    "source_capture_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/23/2026-26205.html",
+    "document_status": "binding",
+    "ai_relevance": "not_relevant",
+    "evidence_quote": "One commenter supported FinCEN's effort to permit anonymous reporting but argued that allowing anonymous submissions without attorney representation could undermine the integrity of the Whistleblower Program, potentially increasing the risk of frivolous, fabricated, or artificial intelligence-generated submissions.",
+    "assessment_error": null
+  },
+  {
     "id": "alert_ae04e4ef9641d170b36ae265",
     "timestamp": "2026-12-20T18:00:51.329160+00:00",
     "alert_schema_version": 2,
