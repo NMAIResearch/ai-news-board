@@ -101,13 +101,13 @@ FEEDS = [
     ("https://cset.georgetown.edu/feed/", True),
     ("https://ainowinstitute.org/feed", False),
     ("https://bair.berkeley.edu/blog/feed.xml", False),
+    ("https://epochai.substack.com/feed", False),
     ("https://www.csail.mit.edu/rss.xml", True),
     # ↻ [2026-07-31] tier 5, MIT's press office, deliberately NOT the same source as CSAIL
     ("https://news.mit.edu/rss/topic/artificial-intelligence2", False),
     # ↻ [2026-07-31] tier 4 (tool or data vendor)
     ("https://semianalysis.com/feed/", True),
     ("https://www.finops.org/feed/", True),
-    ("https://epochai.substack.com/feed", False),
 ]
 
 # Checked 2026-07-30, do NOT re-add without re-testing: hai.stanford.edu (malformed XML),
@@ -141,11 +141,12 @@ DOMAIN_TYPE = [
     # tier 2, research institutes and academic labs (credibility-aligned)
     ("cset.georgetown.edu", "independent"), ("ainowinstitute.org", "independent"),
     ("bair.berkeley.edu", "independent"), ("csail.mit.edu", "independent"),
+    # "a data-first research nonprofit" by its own page, epoch.ai/about, read 23 December 2026
+    ("epoch.ai", "independent"), ("epochai.substack.com", "independent"),
     # tier 5, an institution's PRESS OFFICE, kept separate from its research
     ("news.mit.edu", "press-office"),
     # tier 4, sells data, research access or tooling on the topics it reports
     ("semianalysis.com", "tool-vendor"), ("finops.org", "tool-vendor"),
-    ("epoch.ai", "tool-vendor"), ("epochai.substack.com", "tool-vendor"),
     # a project publishing its own policy is a vendor-own claim, not trade press
     ("openjdk.org", "vendor-own"),
 ]
