@@ -403,7 +403,8 @@ recoverable from Git history.
 ## Model releases
 
 Models that reached OpenRouter or the Hugging Face API in the last 60 days. The rows are listings:
-one model can appear more than once, for example as a GGUF or FP8 copy.
+one model can appear more than once, for example as a smaller or repackaged copy for other
+hardware.
 
 Each row says whether the weights are published. This is an attribute of the release, not a
 grade. An API-only model is shipped, it is serving traffic and people are paying for it, it is

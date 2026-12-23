@@ -60,7 +60,31 @@ class NewsFirstTests(unittest.TestCase):
         self.assertEqual(between.count("<p"), 2)    # the note, and the hidden 'No items match'
         self.assertGreater(self.page.index('<details id="method"'), self.page.index('class="feedgrid"'))
         self.assertIn('<a href="#method">', between)
-        self.assertIn(".exec-strip{grid-template-columns:1fr!important;order:1}", self.page)
+
+    def test_on_a_phone_the_summary_cards_stand_right_after_the_news_for_eye_and_keyboard(self):
+        # Written twice, and the styles show one: an order set by styles alone leaves the keyboard behind.
+        above, after = (m.start() for m in re.finditer('<div class="exec-strip ', self.page))
+        self.assertLess(above, self.page.index(">Latest</h2>"))
+        self.assertIn('<article class="card"', self.page[self.page.index(">Latest</h2>"):after])
+        self.assertLess(after, self.page.index(">Anchored examples "))
+        self.assertNotIn('<article class="card"', self.page[after:self.page.index(">Anchored examples ")])
+        self.assertNotRegex(self.page, r"\.(exec-strip|main)[^{}]*\{[^}]*\border:")
+        self.assertIn("\n.exec-strip.after-news{display:none!important}", self.page)
+        narrow = self.page.split("@media(max-width:850px){", 1)[1].split("\n", 1)[0]
+        self.assertIn(".exec-strip.above-news{display:none!important}.exec-strip.after-news{display:grid!important;"
+                      "margin-top:22px!important}",
+                      narrow)
+        cards = [self.page[start:].split(end, 1)[0].count('<div class="exec-card"')
+                 for start, end in ((above, ">Latest</h2>"), (after, ">Anchored examples "))]
+        self.assertGreater(cards[0], 0)
+        self.assertEqual(*cards)
+
+    def test_the_release_panel_and_the_readme_name_a_copy_in_plain_words(self):
+        words = "for example as a smaller or repackaged copy for other hardware."
+        readme = re.sub(r"\s+", " ", (Path(build.HERE) / "README.md").read_text(encoding="utf-8"))
+        for text in (self.page, readme):
+            self.assertIn("one model can appear more than once, " + words, text.lower())
+            self.assertNotIn("GGUF or FP8", text)
 
     def test_the_method_keeps_the_plain_words_and_the_owner_note_without_the_tiers(self):
         self.assertIn("method", self.held["owner-note"])

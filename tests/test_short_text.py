@@ -4,7 +4,7 @@ import unittest
 import build
 import label_items as labels
 from board_checks import (MIN_ARTICLE_CHARS, BoardIntegrityError, has_readable_article,
-                          validate_board)
+                          unreadable_reason, validate_board)
 
 
 def record(chars, spans=()):
@@ -55,6 +55,16 @@ class ShortTextTests(unittest.TestCase):
             card = build.item_card(item(), {}, spans={"https://press.example/a": rec})
             self.assertEqual("No cited source found" in card, checked)
             self.assertEqual("Links not checked" in card, not checked)
+
+    def test_the_reason_for_unchecked_links_agrees_with_the_drawer_beneath_it(self):
+        for rec, reason, drawer in (
+                (None, "no copy of the article is stored.", "no stored article"),
+                (dict(record(800), fetch="http-403"), "the article was not fetched.", "article not fetched (http-403)"),
+                (dict(record(0), fetch="timeout"), "the article was not fetched.", "article not fetched (timeout)"),
+                (record(77), "too little of the article was read.", "too little text was read: 77 characters")):
+            with self.subTest(reason=drawer):
+                self.assertEqual(build.links_unchecked(rec), reason)
+                self.assertIn(drawer, unreadable_reason(rec))
 
 
 if __name__ == "__main__":

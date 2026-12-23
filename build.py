@@ -80,6 +80,7 @@ h1,h2,h3,h4{color:var(--heading);line-height:1.3;letter-spacing:-.025em}
 .tierbtn{padding:.55rem .85rem!important;border:1px solid var(--line)!important;background:var(--surface)!important;color:var(--heading)!important;border-radius:8px!important;font-family:var(--sans)!important;font-size:.82rem!important;font-weight:600}
 .tierbtn:hover{border-color:var(--accent)!important;color:var(--accent)!important}
 .exec-strip{gap:16px!important;margin:0 0 22px!important}
+.exec-strip.after-news{display:none!important}
 .freshness-strip summary,.filters>summary{cursor:pointer;color:var(--heading);font-weight:600}
 .freshness-strip summary>span{font-weight:400}.about-word{color:var(--accent)}
 .freshness-strip[open] .about-word{display:none}
@@ -105,7 +106,7 @@ h1,h2,h3,h4{color:var(--heading);line-height:1.3;letter-spacing:-.025em}
 a,button,.btn{transition:color .18s var(--ease),background-color .18s var(--ease),border-color .18s var(--ease),box-shadow .25s var(--ease),transform .25s var(--ease)}
 @media(prefers-reduced-motion:reduce){a,button,.btn,.card,.exec-card,.radar-card{transition:none!important}.card:hover,.exec-card:hover,.radar-card:hover{transform:none!important}}
 @media(max-width:1100px){.layout{grid-template-columns:220px minmax(0,1fr)!important}.rail{position:static;grid-column:1/-1;max-height:none;overflow:visible;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
-@media(max-width:850px){.site-header{flex-wrap:wrap;gap:15px}.site-nav{order:3;width:100%;gap:4px 25px}.theme-toggle-btn{margin-left:auto}.layout{grid-template-columns:1fr!important}.side,.rail{position:static;max-height:none;overflow:visible}.side{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.side .search,.side .filters,.side .railcard{grid-column:1/-1}.exec-strip{grid-template-columns:1fr!important;order:1}.main{display:flex;flex-direction:column}}
+@media(max-width:850px){.site-header{flex-wrap:wrap;gap:15px}.site-nav{order:3;width:100%;gap:4px 25px}.theme-toggle-btn{margin-left:auto}.layout{grid-template-columns:1fr!important}.side,.rail{position:static;max-height:none;overflow:visible}.side{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.side .search,.side .filters,.side .railcard{grid-column:1/-1}.exec-strip{grid-template-columns:1fr!important}.exec-strip.above-news{display:none!important}.exec-strip.after-news{display:grid!important;margin-top:22px!important}}
 @media(max-width:620px){body{font-size:16px}.site-header{padding:14px 20px 8px;gap:6px 15px}.wrap{padding:0 20px 48px!important}.header-bar{padding:12px 0 8px!important}.header-kicker{display:none}.header-title{font-size:1.3rem!important;margin:0 0 6px!important}.header-copy{font-size:.9rem!important;line-height:1.45!important}.freshness-strip{margin:0 0 8px!important;padding:6px 12px!important;line-height:1.45;font-size:.76rem!important}.nav-bar-row{margin:8px 0 10px;padding-bottom:0;border-bottom:0}.nav-bar-row .harness-jump{display:none}.below-news .harness-jump{display:inline-flex}.latest-head{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.freshness-strip:not([open]) .age{display:none}.freshness-strip:not([open]) summary>span{margin-right:8px!important}.layout{gap:8px!important}.side{padding:0;border:0;background:none;gap:0}.side .search{margin-bottom:8px!important}.machine-label-note{line-height:1.45;margin:0 0 4px!important}.dayhead{margin:6px 0 0!important;padding:0 0 4px!important}.feedgrid{gap:12px!important}.feedgrid .card{padding:14px 18px!important}.theme-toggle-btn{font-size:.72rem!important;padding:.45rem .7rem!important;min-height:38px}.site-nav{gap:2px 20px}.site-nav a{font-size:.85rem}.nav-vault{display:none}.side{grid-template-columns:1fr!important}.rail{display:block}.nav-tab-bar{width:100%}.nav-tab-btn{flex:1 1 auto;justify-content:center;padding:8px 7px!important;gap:5px;font-size:.82rem!important}.radar-grid{grid-template-columns:1fr!important}.govconflict table,.tierui table,.aiwatch table{display:block;overflow-x:auto;max-width:100%}}
 @media(max-width:380px){.brand{width:176px;height:30px}.site-header{padding:14px 16px 8px}.wrap{padding:0 16px 48px!important}.nav-tab-btn{padding:8px 5px!important;gap:4px}}
 </style>"""
@@ -393,8 +394,13 @@ def links_unchecked(rec):
     """Why the article's links were not looked at, or "" when they were.
 
     article_evidence.py reads links only from a marked article element. Without one, or
-    without a read article, "no cited source found" would report a search nobody made.
+    without a read article, "no cited source found" would report a search nobody made. The
+    reasons agree with board_checks.unreadable_reason, which the card's drawer shows.
     """
+    if rec is None:
+        return "no copy of the article is stored."
+    if rec.get("fetch") != "ok":
+        return "the article was not fetched."
     if not has_readable_article(rec):
         return "too little of the article was read."
     if rec.get("links_scope") != "article":
@@ -1785,7 +1791,7 @@ def main():
         f'<button class="rail-nav-btn" data-rail-target="pane-sources" style="flex:1;padding:8px 2px;border:none;background:transparent;color:{SLATE};border-radius:6px;font-size:11px;font-weight:600;cursor:pointer">Sources ({len(primary_sources)})</button>'
         f'</div>'
         f'<div id="pane-releases" class="rail-pane active" style="display:block;padding:12px 14px;max-height:calc(100vh - 120px);overflow-y:auto">'
-        f'<div style="font-size:12px;color:{SLATE};margin-bottom:8px"><strong>{len(rrows)} listings</strong> in the last {rd.get("window_days", 60)} days, newest first. One model can appear more than once, for example as a GGUF or FP8 copy.</div>'
+        f'<div style="font-size:12px;color:{SLATE};margin-bottom:8px"><strong>{len(rrows)} listings</strong> in the last {rd.get("window_days", 60)} days, newest first. One model can appear more than once, for example as a smaller or repackaged copy for other hardware.</div>'
         + release_rows_html
         + f'<details style="font-size:11px;color:{SLATE};margin-top:10px">'
         f'<summary style="cursor:pointer;color:{NAVY}">Sourcing &amp; method limits</summary>'
@@ -1835,10 +1841,13 @@ def main():
             f'{esc(drop.get("ticker", ""))} {drop.get("change_pct", 0):+.1f}% as of '
             f'{esc(drop.get("asof", "date not stated"))}</div></div>'
         )
-    exec_strip_html = (
-        f'<div class="exec-strip" style="display:grid;grid-template-columns:'
+    # It stands above the news, and on a phone right after it: the styles show one of the two. An
+    # order set by styles alone would leave the keyboard and a screen reader in the old order.
+    above_news, after_news = (
+        f'<div class="exec-strip {place}" style="display:grid;grid-template-columns:'
         f'repeat({max(1, len(exec_cards))},1fr);gap:12px;margin:0 0 20px">'
         f'{"".join(exec_cards)}</div>' if exec_cards else ""
+        for place in ("above-news", "after-news")
     )
 
     # board-level aggregates (over everything)
@@ -1881,7 +1890,7 @@ def main():
         f'<div class="feedgrid">'
         + "".join(item_card(it, registry, plain, mk, tmap, ev) for it in reviewed)
         + '</div></details>')
-    cards = feed_block + seed_block
+    cards = feed_block + after_news + seed_block
 
     # Source-tier UI is optional: --plain drops the key, registry and source bar.
     legend_html = "" if plain else legend()
@@ -2471,7 +2480,7 @@ def main():
       </aside>
       {WIDE_OPEN_SCRIPT}
       <main class="main">
-        {exec_strip_html}
+        {above_news}
         {plain_note}
         {cards}
         {about_html}
