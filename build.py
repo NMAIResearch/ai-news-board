@@ -2482,7 +2482,7 @@ def main():
           <div style="margin-top:12px">{market_strip(mk)}</div>
         </details>
         <div style="font-size:12px;color:{SLATE};margin-top:24px;border-top:1px solid {LINE};padding-top:14px">
-          Conflict of interest: the maker is an independent researcher. An Anthropic model helped build the original method and tiers. An OpenAI model later changed the matching, tier and provenance infrastructure. OpenAI is a subject on this board, so that work is a direct conflict and is disclosed rather than treated as an independent check. Anthropic and OpenAI remain subjects under the same published rules. Independent analysis, not investment advice.<br><br>
+          Conflict of interest: an Anthropic model helped build the original method and tiers. An OpenAI model later changed the matching, tier and provenance infrastructure. OpenAI is a subject on this board, so that work is a direct conflict and is disclosed rather than treated as an independent check. Anthropic and OpenAI remain subjects under the same published rules. Independent analysis, not investment advice.<br><br>
           Corrections welcome on any judgement here, and they are marked in place with their reason:
           <a href="mailto:NMAIResearch@proton.me" style="color:{NAVY}">NMAIResearch@proton.me</a>
         </div>

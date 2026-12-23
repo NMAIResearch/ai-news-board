@@ -90,6 +90,7 @@ class NewsFirstTests(unittest.TestCase):
     def test_the_disclosure_claims_no_review_of_a_page_made_each_day(self):
         self.assertIn("AI disclosure: AI models helped to make this page. The author directs the work.", build.ABOUT_HTML)
         self.assertNotIn("by the author", build.ABOUT_HTML)
+        self.assertNotIn("the maker is", self.page)
 
     def test_the_page_links_its_code_and_keeps_its_disclosure(self):
         box = self.page.split('class="freshness-strip"', 1)[1].split("</details>", 1)[0]

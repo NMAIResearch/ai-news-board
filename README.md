@@ -603,8 +603,7 @@ been reviewed, and which private register rows may be published.
 
 ## Conflict of interest
 
-The maker is an independent researcher. An Anthropic model helped build the original method and
-tiers. An OpenAI model implemented the current source-class split, label provenance, anchor rules,
+An Anthropic model helped build the original method and tiers. An OpenAI model implemented the current source-class split, label provenance, anchor rules,
 harness presentation and related integrity gates. OpenAI is a subject on the board and Codex is
 covered by the named harness sources, so this work is a direct conflict and is not an independent
 check of OpenAI-related output. Anthropic and OpenAI remain subjects under the same published
