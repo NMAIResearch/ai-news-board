@@ -1,7 +1,7 @@
 # AI News Board
 
 A public page with some of the day's AI news. For each story it shows what kind of source it
-comes from, who owns that source where we know it, and whether its numbers are compared with
+comes from, who owns that source, if known, and whether its numbers are compared with
 anything. It also lists new AI rules and notices from public bodies in the United States, the
 United Kingdom and the European Union. It is for anyone who wants to check AI news before
 repeating it. It does not say what is true.

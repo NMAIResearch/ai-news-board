@@ -166,10 +166,10 @@ ABOUT_HTML = (f'<div class="about-page">AI disclosure: AI models helped to make 
 # The method in plain words. It stands in both rendering modes.
 METHOD_HTML = (f'<div style="font-weight:600;color:{NAVY};margin:12px 0 4px">The cards under Latest</div>'
                f'<p style="font-size:14px;color:{BODY};margin:0 0 10px">The newest stories come first, from '
-               f'feeds that we chose. The mark with the publisher\'s name says what kind of source it is. We '
-               f'read that from the web address. It does not grade the story or its '
-               f'publisher. The claim itself gets a '
-               f'tier only where our records show how the publisher is linked to the company in the story. '
+               f'feeds chosen for this board. The mark with the publisher\'s name says what kind of source it is. '
+               f'That is read from the web address. It does not grade the story or its '
+               f'publisher. The claim itself gets a tier only where the board\'s records show how the '
+               f'publisher is linked to the company in the story. '
                f'A link to related research appears only when one topic fits best. The board shows '
                f'things that can make a claim weaker, such as a number with nothing to compare it with. '
                f'It does not say what is true.</p>')
@@ -597,12 +597,12 @@ def owner_note(counts):
     if 0 < registry < total:
         rest = "the other one" if registry == 1 else f"the other {registry}"
         origin = (f"For {total - registry} of them the owner was checked on 1 December 2026, "
-                  f"for {rest} it comes from our older records.")
+                  f"for {rest} it comes from the board's older records.")
     elif registry:
-        origin = f"The {'owner comes' if total == 1 else 'owners come'} from our older records."
+        origin = f"The {'owner comes' if total == 1 else 'owners come'} from the board's older records."
     else:
         origin = f"The {'owner was' if total == 1 else 'owners were'} checked on 1 December 2026."
-    return (f"{start}{say} who owns the source and, where we have a record, that owner's deals with "
+    return (f"{start}{say} who owns the source and, where there is a record, that owner's deals with "
             f"AI companies. When an outlet reports on its own owner, the board grades the story as "
             f"that owner's own claim. {origin}</div>")
 

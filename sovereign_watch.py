@@ -871,7 +871,7 @@ def pass_findings(store, model_errors=(), set_aside=()) -> Tuple[List[str], List
         if identity not in targets:
             known.append(f"{name} is no longer asked; last good answer on {spoken_day(last)}.")
         elif targets[identity].get("refuses_us"):
-            known.append(f"{name} refuses us, as known; last good answer on {spoken_day(last)}.")
+            known.append(f"{name} refuses the request, as known; last good answer on {spoken_day(last)}.")
         elif silent is None:
             for_person.append(f"{name} has never given a good answer ({why}).")
         elif silent > SILENT_DAYS:

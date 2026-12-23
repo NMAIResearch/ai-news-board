@@ -126,7 +126,7 @@ class OutcomeTests(unittest.TestCase):
         with patch.object(sw, 'REGULATORY_TARGETS', [dict(fixtures.TARGET, refuses_us='seen by a person')]):
             code, lines = self.run_command()
         self.assertEqual(code, 0)
-        self.assertIn(f'Known: Fixture authority refuses us, as known; last good answer on {self.spoken}.', lines)
+        self.assertIn(f'Known: Fixture authority refuses the request, as known; last good answer on {self.spoken}.', lines)
         self.assertEqual(sw.load_store()['last_run_status'], 'incomplete')
         self.assertEqual(self.run_command()[0], 1)
 

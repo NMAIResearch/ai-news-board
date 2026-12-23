@@ -469,19 +469,19 @@ class OwnerCountTests(unittest.TestCase):
 
     def test_note_word_for_word(self):
         self.assertEqual(build.owner_note({"lines": 42, "registry": 15}), note_html(
-            "42 of these cards say who owns the source and, where we have a record, that owner's deals with "
+            "42 of these cards say who owns the source and, where there is a record, that owner's deals with "
             "AI companies. When an outlet reports on its own owner, the board grades the story as that owner's "
             "own claim. For 27 of them the owner was checked on 1 December 2026, for the other 15 it comes "
-            "from our older records."))
+            "from the board's older records."))
 
     def test_single_card_and_summary_variants(self):
         for lines, registry, first, last in (
             (1, 0, "1 of these cards says who owns the source", "The owner was checked on 1 December 2026."),
-            (1, 1, "1 of these cards says who owns the source", "The owner comes from our older records."),
+            (1, 1, "1 of these cards says who owns the source", "The owner comes from the board's older records."),
             (2, 0, "2 of these cards say who owns the source", "The owners were checked on 1 December 2026."),
-            (2, 2, "2 of these cards say who owns the source", "The owners come from our older records."),
+            (2, 2, "2 of these cards say who owns the source", "The owners come from the board's older records."),
             (2, 1, "2 of these cards say who owns the source",
-             "For 1 of them the owner was checked on 1 December 2026, for the other one it comes from our older records."),
+             "For 1 of them the owner was checked on 1 December 2026, for the other one it comes from the board's older records."),
         ):
             with self.subTest(lines=lines, registry=registry):
                 note = html.unescape(build.owner_note({"lines": lines, "registry": registry}))
