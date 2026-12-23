@@ -1424,16 +1424,11 @@ def main():
     # ⛔ Never add benchmark scores here. That is a leaderboard, and a percentage with no
     # stated denominator is the defect this board flags elsewhere.
     rel_path = os.path.join(HERE, "releases.json")
-    releases_html = ""
     rd = {"releases": [], "counts": {}, "window_days": 60, "disclosure": ""}
     rrows = []
-    c = {}
     if os.path.isfile(rel_path):
         rd = load_json(rel_path)
-        # 10, not 16. In the right rail a 16-row list is tall enough to push Primary
-        # sources below the fold of the rail's own scroll, which re-buries the panel this
-        # layout exists to surface. The count in the heading still states the true total.
-        for r in rd.get("releases", [])[:10]:
+        for r in rd.get("releases", []):
             closed = r.get("evidence") == "closed"
             # ⛔ Keep this badge neutral. Motive-tier colours here read as a grade.
             badge_col = SLATE
@@ -1448,22 +1443,15 @@ def main():
                 f'background:{badge_col}">{badge}</span></div>'
                 f'<a href="{esc(r.get("url",""))}" style="color:{NAVY};font-weight:600;'
                 f'font-size:13px;text-decoration:none">{esc(r.get("model",""))}</a></div>')
-        c = rd.get("counts", {})
-        if rrows:
-            releases_html = (
-                f'<details open style="border:1px solid {LINE};border-left:4px solid {NAVY};'
-                f'border-radius:8px;padding:12px 16px;margin:0 0 12px;background:{PAPER}">'
-                f'<summary style="color:{NAVY};font-size:15px;font-weight:600;cursor:pointer">'
-                f'Model releases <span style="font-weight:400;color:{SLATE};font-size:12px">'
-                f'({c.get("total", len(rrows))})</span></summary>'
-                f'<div style="font-size:13px;color:{SLATE};margin:6px 0 8px">'
-                f'<strong>{c.get("total", len(rrows))} models</strong> in the last '
-                f'{rd.get("window_days", 60)} days.</div>'
-                + "".join(rrows)
-                + f'<details style="font-size:11px;color:{SLATE};margin-top:8px">'
-                f'<summary style="cursor:pointer;color:{NAVY}">Sourcing, and what a release '
-                f'list cannot show</summary><div style="margin-top:6px;line-height:1.5">'
-                f'{esc(rd.get("disclosure",""))}</div></details></details>')
+
+    # Ten rows stand open and the rest are one click away, so the total is never a number the
+    # reader cannot follow. ⛔ Rows are LISTINGS, not models: repackaged copies of one model
+    # are rows of their own here, so never call the total a number of models.
+    release_rows_html = "".join(rrows[:10])
+    if len(rrows) > 10:
+        release_rows_html += (
+            f'<details style="font-size:12px;margin-top:8px"><summary style="cursor:pointer;color:{NAVY}">'
+            f'Show the other {len(rrows) - 10}</summary>{"".join(rrows[10:])}</details>')
 
     # Upcoming & announced models: pre-release milestones, restricted previews and target dates
     up_path = os.path.join(HERE, "upcoming_models.json")
@@ -1675,8 +1663,8 @@ def main():
         f'<button class="rail-nav-btn" data-rail-target="pane-sources" style="flex:1;padding:8px 2px;border:none;background:transparent;color:{SLATE};border-radius:6px;font-size:11px;font-weight:600;cursor:pointer">Sources ({len(primary_sources)})</button>'
         f'</div>'
         f'<div id="pane-releases" class="rail-pane active" style="display:block;padding:12px 14px;max-height:calc(100vh - 120px);overflow-y:auto">'
-        f'<div style="font-size:12px;color:{SLATE};margin-bottom:8px"><strong>{c.get("total", len(rrows))} models</strong> deployed in the last {rd.get("window_days", 60)} days.</div>'
-        + "".join(rrows)
+        f'<div style="font-size:12px;color:{SLATE};margin-bottom:8px"><strong>{len(rrows)} listings</strong> in the last {rd.get("window_days", 60)} days, newest first. One model can appear more than once, for example as a GGUF or FP8 copy.</div>'
+        + release_rows_html
         + f'<details style="font-size:11px;color:{SLATE};margin-top:10px">'
         f'<summary style="cursor:pointer;color:{NAVY}">Sourcing &amp; method limits</summary>'
         f'<div style="margin-top:6px;line-height:1.4">{esc(rd.get("disclosure",""))}</div></details>'
@@ -1702,7 +1690,7 @@ def main():
     if rel_first:
         exec_cards.append(
             f'<div class="exec-card" style="border:1px solid {LINE};border-left:4px solid {NAVY};border-radius:8px;padding:10px 14px;background:{PAPER};box-shadow:{SHADOW}">'
-            f'<div style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:{SLATE};margin-bottom:3px">Frontier release</div>'
+            f'<div style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:{SLATE};margin-bottom:3px">Newest model listing</div>'
             f'<div style="font-size:13px;font-weight:600;color:{NAVY};line-height:1.3">'
             f'{esc(rel_first.get("model", ""))} <span style="font-size:11px;font-weight:400;color:{SLATE}">'
             f'({esc(rel_first.get("lab", ""))} &middot; {esc(rel_first.get("date", ""))})'
