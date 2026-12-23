@@ -167,7 +167,7 @@ ABOUT_HTML = (f'<div class="about-page">AI disclosure: the research is the autho
 METHOD_HTML = (f'<div style="font-weight:600;color:{NAVY};margin:12px 0 4px">The cards under Latest</div>'
                f'<p style="font-size:14px;color:{BODY};margin:0 0 10px">The newest stories come first, from '
                f'feeds that we chose. The mark with the publisher\'s name says what kind of source it is. We '
-               f'read that from the web address, and it is no grade for the story or its '
+               f'read that from the web address. It does not grade the story or its '
                f'publisher. The claim itself gets a '
                f'tier only where our records show how the publisher is linked to the company in the story. '
                f'A link to related research appears only when one topic fits best. The board shows '
@@ -2459,7 +2459,7 @@ def main():
   <div class="nav-bar-row">
     <div class="nav-tab-bar">
       <button class="nav-tab-btn active" data-target="tab-news">News <span class="tab-badge">{len(items)}</span></button>
-      <button class="nav-tab-btn" data-target="tab-radar">Sovereign radar <span class="tab-badge radar-badge">{len(newest_per_document(regulatory_alerts))}</span></button>
+      <button class="nav-tab-btn" data-target="tab-radar">Sovereign Watch <span class="tab-badge radar-badge">{len(newest_per_document(regulatory_alerts))}</span></button>
       <button class="nav-tab-btn" data-target="tab-reference">Watch</button>
     </div>
     {harness_jump}

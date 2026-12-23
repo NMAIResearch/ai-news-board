@@ -69,7 +69,7 @@ class NewsFirstTests(unittest.TestCase):
 
     def test_the_method_says_each_limit_once(self):
         method = self.page.split('<details id="method"', 1)[1].split('<table', 1)[0]
-        self.assertEqual(method.count("no grade for the story or its publisher"), 1)
+        self.assertEqual(method.count("It does not grade the story or its publisher."), 1)
         for repeat in ("not a trust score", "not a truth or quality verdict", "Claim tiers are withheld",
                        "A numeric claim tier appears", "shows where a claim is weak"):
             self.assertNotIn(repeat, method)
@@ -93,6 +93,11 @@ class NewsFirstTests(unittest.TestCase):
                       f'href="{build.CODE_URL}#for-the-maintainer"'):
             self.assertIn(words, box)
         self.assertIn("## For the maintainer", (Path(build.HERE) / "README.md").read_text(encoding="utf-8"))
+
+    def test_the_tab_has_the_name_of_the_page_title(self):
+        tab = re.search(r'data-target="tab-radar">([^<]+)<', self.page).group(1).strip()
+        self.assertEqual(tab, "Sovereign Watch")
+        self.assertIn(tab, re.search(r"<title>(.*?)</title>", self.page).group(1))
 
     def test_every_tier_box_says_what_the_tier_is(self):
         for tier in re.findall(r'class="f-tier" value="(\d)"', self.page):
