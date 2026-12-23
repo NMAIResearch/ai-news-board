@@ -30,6 +30,7 @@ function cell(attributes) {
     classList: {contains(name) { return (attributes.class || '').split(' ').includes(name); }},
     getAttribute(name) { return attributes[name] || null; },
     setAttribute(name, value) { attributes[name] = value; },
+    style: {},
     querySelector(selector) { return fields[selector] || null; },
   };
 }
@@ -56,7 +57,8 @@ function snapshot() {
       percentage: el.fields['.mktpct'].textContent,
       vintage: el.fields['.mktvintage'].textContent,
       vintageTitle: el.fields['.mktvintage'].title || '',
-      carried: el.fields['.mktcarried'].textContent};
+      carried: el.fields['.mktcarried'].textContent,
+      background: el.style.background || '', colour: el.fields['.mktpct'].style.color || ''};
   }
   return {reference: reference.textContent, indices: indices.map(read), equities: equities.map(read)};
 }
@@ -141,7 +143,33 @@ class MarketRefreshTests(unittest.TestCase):
         self.assertEqual(unavailable, unchanged)
 
 
+    def test_the_colour_turns_with_the_sign(self):
+        up, down, unknown = self.payload(), self.payload(), self.payload()
+        down["equities"]["TEST"]["change_pct"] = -4.72
+        unknown["equities"]["TEST"]["change_pct"] = None
+        red, green, none = build.TIER[5][0], build.DENOM["y"][0], build.SLATE
+        shown = refresh_market(self.script, [down, up, unknown])
+        self.assertEqual([s["equities"][2]["background"] for s in shown], [red, green, none])
+        self.assertEqual([s["equities"][0]["colour"] for s in shown], [red, green, none])
+        self.assertEqual(shown[0]["equities"][2]["colour"], "")
+
+
 class MarketMarkerTests(unittest.TestCase):
+    QUOTE = {"value": 100, "asof": "2026-11-03", "change_pct": 1, "label": "Example index"}
+
+    def test_the_strip_stands_when_only_shares_or_only_indices_are_there(self):
+        shares = build.market_strip({"indices": {}, "equities": {"TEST": self.QUOTE},
+                                     "strip_equities": ["TEST"]})
+        self.assertIn('data-mkt="TEST"', shares)
+        self.assertIn('data-mkt-idx="spx"', build.market_strip({"indices": {"spx": self.QUOTE}}))
+        self.assertEqual(build.market_strip({"indices": {}, "equities": {}}), "")
+
+    def test_an_index_carried_forward_says_so(self):
+        for stale in (False, True):
+            strip = build.market_strip({"indices": {"spx": dict(self.QUOTE, stale=stale)}})
+            self.assertEqual("previous close carried forward" in strip, stale)
+            self.assertIn('class="mktcarried"', strip)
+
     def test_date_marker_exists_for_both_fresh_and_older_strip_cells(self):
         for date in ("2026-11-03", "2026-11-04", ""):
             with self.subTest(date=date):

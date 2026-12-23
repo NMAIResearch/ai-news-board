@@ -283,13 +283,20 @@ def _vintage(q, ref):
             f'title="{esc(title)}">{esc(" " + a[5:]) if older else ""}</span>')
 
 
+def _carried(q):
+    """The visible mark of a price that could not be renewed. Empty for a fresh one, so the
+    page's script can fill it later."""
+    return (f'<span class="mktcarried" style="color:{SLATE};font-size:10px">'
+            f'{" &middot; previous close carried forward" if q.get("stale") else ""}</span>')
+
+
 def market_strip(mk):
     """The header strip. Indices are a trading day behind and say so."""
-    if not mk or not mk.get("indices"):
+    if not mk or not (mk.get("indices") or mk.get("equities")):
         return ""
     ref = _asof_rule(mk)
     cells = []
-    for key, q in mk["indices"].items():
+    for key, q in (mk.get("indices") or {}).items():
         pct = q.get("change_pct")
         col = SLATE if pct is None else (TIER[5][0] if pct < 0 else DENOM["y"][0])
         cells.append(
@@ -300,9 +307,9 @@ def market_strip(mk):
             f'<span class="mktval" style="color:{BODY};font-weight:600">'
             f'{money(q["value"], q.get("dp", 2), q.get("prefix", ""))}</span> '
             f'<span class="mktpct" style="color:{col}">'
-            f'{"" if pct is None else f"{pct:+.2f}%"}</span>{_vintage(q, ref)}</span>')
+            f'{"" if pct is None else f"{pct:+.2f}%"}</span>{_vintage(q, ref)}{_carried(q)}</span>')
     for sym in (mk.get("strip_equities") or []):
-        q = mk["equities"].get(sym)
+        q = (mk.get("equities") or {}).get(sym)
         if not q:
             continue
         pct = q.get("change_pct")
@@ -313,7 +320,7 @@ def market_strip(mk):
             f'<span class="mktval" style="color:{BODY};font-weight:600">'
             f'{money(q["value"])}</span> '
             f'<span class="mktpct" style="color:{col}">'
-            f'{"" if pct is None else f"{pct:+.2f}%"}</span>{_vintage(q, ref)}</span>')
+            f'{"" if pct is None else f"{pct:+.2f}%"}</span>{_vintage(q, ref)}{_carried(q)}</span>')
 
     asof = esc(ref)
     return (
@@ -2241,10 +2248,10 @@ def main():
       if (p) {
         p.textContent = (q.change_pct === null || q.change_pct === undefined)
           ? "" : (q.change_pct >= 0 ? "+" : "") + q.change_pct.toFixed(2) + "%";
-        if (!el.classList.contains("mktchip")) {
-          p.style.color = (q.change_pct === null || q.change_pct === undefined)
-            ? MUTED : (q.change_pct < 0 ? NEG : POS);
-        }
+        var tone = (q.change_pct === null || q.change_pct === undefined)
+          ? MUTED : (q.change_pct < 0 ? NEG : POS);
+        if (el.classList.contains("mktchip")) el.style.background = tone;
+        else p.style.color = tone;
       }
       vintage(el, q, ref);
       if (el.classList.contains("mktchip")) {
@@ -2290,6 +2297,10 @@ def main():
   setInterval(paintAges, 60000);
 })();
 </script>"""
+    # The refresh paints with the same colours as the build. ⛔ An unknown colour is ignored
+    # by the browser without a word, so an unfilled placeholder leaves the old colour standing.
+    for mark, colour in (("__NEG__", TIER[5][0]), ("__POS__", DENOM["y"][0]), ("__MUTED__", SLATE)):
+        script_block = script_block.replace(mark, colour)
     script_block += """
 <script>
 (function(){

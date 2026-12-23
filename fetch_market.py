@@ -170,16 +170,17 @@ def main():
                 errors[sym] = f"{type(e).__name__}: {e}"
         time.sleep(1.1)  # stay inside 60 calls/minute rather than relying on the retry
 
-    # Only if BOTH providers failed. A partial pull must never overwrite a complete one:
+    # Shares and indices alike. For a share, only if BOTH providers failed. A partial pull must never overwrite a complete one:
     # a transient outage in CI would otherwise publish a strip with holes in it. Carry the
     # last known value forward and mark it stale, so the page can say the quote is old.
     if errors and OUT.exists():
         try:
-            prev = json.loads(OUT.read_text()).get("equities", {})
-            for sym in list(errors):
-                if sym in prev:
-                    equities[sym] = dict(prev[sym], stale=True)
-                    errors[sym] += " (carried forward from the previous run)"
+            prev = json.loads(OUT.read_text())
+            for name, fresh in (("equities", equities), ("indices", indices)):
+                for key, quote in (prev.get(name) or {}).items():
+                    if key in errors and key not in fresh:
+                        fresh[key] = dict(quote, stale=True)
+                        errors[key] += " (carried forward from the previous run)"
         except (json.JSONDecodeError, OSError):
             pass
 
@@ -188,7 +189,9 @@ def main():
     hist = json.loads(HISTORY.read_text()) if HISTORY.exists() else {}
     today = datetime.now(timezone.utc).date().isoformat()
     # Carried-forward quotes are not a fresh observation and must not enter the history.
-    hist[today] = {s: q["value"] for s, q in equities.items() if not q.get("stale")}
+    # A second run on one day adds to the first: a failed quote must not wipe a good one.
+    hist[today] = {**hist.get(today, {}),
+                   **{s: q["value"] for s, q in equities.items() if not q.get("stale")}}
     hist = {d: hist[d] for d in sorted(hist)[-400:]}
     HISTORY.write_text(json.dumps(hist, separators=(",", ":"), sort_keys=True) + "\n")
 
