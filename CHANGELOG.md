@@ -24,6 +24,10 @@ What the page claimed and could not back is mended.
 - `refresh.sh` ends with an error when any stage failed. The README says that the revisit queue
   has taken in nothing since 31 July 2026.
 - The page stores a colour theme only when a visitor chooses one.
+- **The news comes first.** On a phone the first headline stood more than three screens down, and now
+  stands on the first. The filters fold under the search box, the dates and the AI disclosure under
+  "About this page", and Method stands below the news. On a wide window the first two are open.
+- The page opens in plainer words, each source tier says what it is, and the page links its code.
 
 ## 2026-12-22
 

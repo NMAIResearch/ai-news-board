@@ -386,7 +386,7 @@ recoverable from Git history.
 ## What each item shows
 
 - **Source chips** labelled with publisher class and source tier. The aggregate source mix is
-  shown once under Method and limits.
+  shown once under Method.
 - **denominator_stated**, Y / partial / N / n-a / unassessed, with method and complete-span
   coverage. The card says it in words, for example "Numbers: nothing to compare them with".
 - **Entity**, with the route that resolved it, or blank.
@@ -562,7 +562,7 @@ publisher's name and identifies The Chosun Daily as the English name used in App
 
 `owner_checked` marks records checked on 1 December 2026. The older records retain their
 separate origin. Claim tiers read `publisher_owner` and `stakes`. Parent, platform-owner and deal data do not set a claim tier. When a story is about the recorded owner of its own publisher,
-the board grades it as that owner's own claim. The note above Latest counts the cards under
+the board grades it as that owner's own claim. The note under Method counts the cards under
 Latest, for each build. A feed with incoming stories and no owner lines shows a short zero-owner note.
 A feed without incoming stories omits Latest and its note.
 

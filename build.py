@@ -79,6 +79,12 @@ h1,h2,h3,h4{color:var(--heading);line-height:1.3;letter-spacing:-.025em}
 .tierbtn{padding:.55rem .85rem!important;border:1px solid var(--line)!important;background:var(--surface)!important;color:var(--heading)!important;border-radius:8px!important;font-family:var(--sans)!important;font-size:.82rem!important;font-weight:600}
 .tierbtn:hover{border-color:var(--accent)!important;color:var(--accent)!important}
 .exec-strip{gap:16px!important;margin:0 0 22px!important}
+.freshness-strip summary,.filters>summary{cursor:pointer;color:var(--heading);font-weight:600}
+.freshness-strip summary>span{font-weight:400}.about-word{color:var(--accent)}
+.freshness-strip[open] .about-word{display:none}
+.about-dates{display:flex;flex-wrap:wrap;gap:4px 0;margin-top:6px}.about-page{color:var(--muted);margin-top:6px}
+.filters>summary{font-size:.88rem;min-height:32px}.filters .count{font-weight:400;font-size:.78rem;margin:0 0 0 6px}
+.filter-body{margin-top:10px}
 .exec-card{border:1px solid var(--line)!important;border-top:3px solid var(--accent)!important;border-radius:12px!important;padding:16px 18px!important;background:var(--surface)!important;box-shadow:none!important;transition:box-shadow .25s var(--ease),transform .25s var(--ease)}
 .exec-card:hover{box-shadow:var(--shadow)!important;transform:translateY(-2px)}
 .feedgrid{display:flex!important;flex-direction:column;gap:14px;border-top:0!important}
@@ -89,7 +95,7 @@ h1,h2,h3,h4{color:var(--heading);line-height:1.3;letter-spacing:-.025em}
 .rail-container{border:1px solid var(--line)!important;border-top:3px solid var(--accent)!important;border-radius:12px!important;background:var(--surface)!important;box-shadow:none!important}
 .rail-nav{background:var(--raised)!important;border-bottom:1px solid var(--line)!important;padding:4px!important;gap:4px!important}
 .rail-nav-btn{border-radius:7px!important;font-family:var(--sans)!important;font-size:.76rem!important;font-weight:650!important}
-.railcard,.tierui,.govconflict,.aiwatch,.watch-row{border:1px solid var(--line)!important;border-radius:12px!important;background:var(--surface)!important;box-shadow:none!important}
+.railcard,.tierui,.method,.govconflict,.aiwatch,.watch-row{border:1px solid var(--line)!important;border-radius:12px!important;background:var(--surface)!important;box-shadow:none!important}
 .reference-notice{padding:14px 18px!important;border:1px solid var(--line);border-left:3px solid var(--accent)!important;border-radius:10px;background:var(--raised)!important;color:var(--muted)!important;font-size:.88rem!important}
 .radar-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr))!important;gap:18px!important}
 .radar-card{border:1px solid var(--line)!important;border-top:3px solid var(--accent)!important;border-radius:12px!important;padding:18px 20px!important;background:var(--surface)!important;box-shadow:none!important;margin-bottom:0!important}
@@ -98,8 +104,9 @@ h1,h2,h3,h4{color:var(--heading);line-height:1.3;letter-spacing:-.025em}
 a,button,.btn{transition:color .18s var(--ease),background-color .18s var(--ease),border-color .18s var(--ease),box-shadow .25s var(--ease),transform .25s var(--ease)}
 @media(prefers-reduced-motion:reduce){a,button,.btn,.card,.exec-card,.radar-card{transition:none!important}.card:hover,.exec-card:hover,.radar-card:hover{transform:none!important}}
 @media(max-width:1100px){.layout{grid-template-columns:220px minmax(0,1fr)!important}.rail{position:static;grid-column:1/-1;max-height:none;overflow:visible;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
-@media(max-width:850px){.site-header{flex-wrap:wrap;gap:15px}.site-nav{order:3;width:100%;gap:4px 25px}.theme-toggle-btn{margin-left:auto}.layout{grid-template-columns:1fr!important}.side,.rail{position:static;max-height:none;overflow:visible}.side{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.side .search,.side .view-toggle,.side .railcard{grid-column:1/-1}.exec-strip{grid-template-columns:1fr!important}}
-@media(max-width:620px){body{font-size:16px}.site-header{padding:20px}.wrap{padding:0 20px 48px!important}.header-bar{padding:32px 0 22px!important}.header-copy{font-size:1rem!important}.theme-toggle-btn{font-size:.72rem!important;padding:.45rem .7rem!important;min-height:38px}.site-nav{gap:2px 20px}.site-nav a{font-size:.85rem}.nav-vault{display:none}.side{grid-template-columns:1fr!important}.rail{display:block}.nav-tab-bar{width:100%}.nav-tab-btn{flex:1;justify-content:center;padding:8px 10px!important;font-size:.82rem!important}.radar-grid{grid-template-columns:1fr!important}.govconflict table,.tierui table,.aiwatch table{display:block;overflow-x:auto;max-width:100%}}
+@media(max-width:850px){.site-header{flex-wrap:wrap;gap:15px}.site-nav{order:3;width:100%;gap:4px 25px}.theme-toggle-btn{margin-left:auto}.layout{grid-template-columns:1fr!important}.side,.rail{position:static;max-height:none;overflow:visible}.side{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.side .search,.side .filters,.side .railcard{grid-column:1/-1}.exec-strip{grid-template-columns:1fr!important;order:1}.main{display:flex;flex-direction:column}}
+@media(max-width:620px){body{font-size:16px}.site-header{padding:14px 20px 8px;gap:6px 15px}.wrap{padding:0 20px 48px!important}.header-bar{padding:12px 0 8px!important}.header-kicker{display:none}.header-title{font-size:1.5rem!important;margin:0 0 6px!important}.header-copy{font-size:.9rem!important;line-height:1.45!important}.freshness-strip{margin:0 0 8px!important;padding:6px 12px!important;line-height:1.45}.nav-bar-row{margin:8px 0 10px;padding-bottom:4px;gap:2px}.harness-jump{border:0;padding:2px 0;background:none}.layout{gap:14px!important}.side{padding:0;border:0;background:none;gap:0}.side .search{margin-bottom:8px!important}.machine-label-note{line-height:1.45;margin:0 0 4px!important}.dayhead{margin:6px 0 0!important;padding:0 0 4px!important}.feedgrid{gap:12px!important}.feedgrid .card{padding:14px 18px!important}.theme-toggle-btn{font-size:.72rem!important;padding:.45rem .7rem!important;min-height:38px}.site-nav{gap:2px 20px}.site-nav a{font-size:.85rem}.nav-vault{display:none}.side{grid-template-columns:1fr!important}.rail{display:block}.nav-tab-bar{width:100%}.nav-tab-btn{flex:1 1 auto;justify-content:center;padding:8px 7px!important;gap:5px;font-size:.82rem!important}.radar-grid{grid-template-columns:1fr!important}.govconflict table,.tierui table,.aiwatch table{display:block;overflow-x:auto;max-width:100%}}
+@media(max-width:380px){.brand{width:176px;height:30px}.site-header{padding:14px 16px 8px}.wrap{padding:0 16px 48px!important}.nav-tab-btn{padding:8px 5px!important;gap:4px}}
 </style>"""
 
 SITE_HEADER_HTML = """<header class="site-header"><div><a class="brand" href="https://nmairesearch.com/">NMAI Research</a>
@@ -112,6 +119,18 @@ SITE_HEADER_HTML = """<header class="site-header"><div><a class="brand" href="ht
 THEME_INIT_NEW = ("if (t) { document.documentElement.setAttribute('data-theme', t); } "
                   "else if (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) "
                   "{ document.documentElement.setAttribute('data-theme', 'dark'); }")
+
+# Panels marked data-wide-open are closed as written. A window wider than a phone or a small
+# tablet opens them. It runs right behind the panels, before the news is drawn.
+WIDE_OPEN_SCRIPT = """<script>
+(function(){
+  var wide = window.matchMedia('(min-width:851px)');
+  var panels = document.querySelectorAll('details[data-wide-open]');
+  function fit(){ panels.forEach(function(d){ d.open = wide.matches; }); }
+  fit();
+  if(wide.addEventListener) wide.addEventListener('change', fit);
+})();
+</script>"""
 
 # distance tier (canonical house scale, from the Source Incentive Map + working
 # tracker): 1 = LEAST incentive to shade the claim ... 5 = the party selling the
@@ -133,9 +152,24 @@ DENOM = {"y": ("#2f7d4f", "Numbers: compared with something"),
          "n/a": ("#64748b", "Numbers: none found in the text"),
          "?": ("#64748b", "Numbers: not assessed")}
 # One sentence above the news cards keeps the front page's promise for all of them.
+METHOD_LINK = '<a href="#method">How the cards work</a>'
 MACHINE_LABEL_NOTE = (f'<p class="machine-label-note" style="font-size:13px;color:{BODY};margin:0 0 12px">'
                       f'The labels about numbers are made by machine. No person has checked them, '
-                      f'unless a card says "human checked".</p>')
+                      f'unless a card says "human checked". {METHOD_LINK}.</p>')
+# The code and the notes on how it is run, for the reader who wants to check or reuse it.
+CODE_URL = "https://github.com/NMAIResearch/ai-news-board"
+ABOUT_HTML = (f'<div class="about-page">AI disclosure: the research is the author\'s; this text was drafted '
+              f'with AI assistance and reviewed by the author. Machine and human evidence methods are '
+              f'identified per card.<br><a href="{CODE_URL}">Code and data</a> &middot; '
+              f'<a href="{CODE_URL}#for-the-maintainer">How it is run</a></div>')
+# The method in plain words. It stands in both rendering modes.
+METHOD_HTML = (f'<div style="font-weight:600;color:{NAVY};margin:12px 0 4px">The cards under Latest</div>'
+               f'<p style="font-size:14px;color:{BODY};margin:0 0 10px">The newest stories come first, from '
+               f'feeds that we chose. The mark with the publisher\'s name says what kind of source it is. We '
+               f'read that from the web address, and it is no grade for the story. The claim itself gets a '
+               f'tier only where our records show how the publisher is linked to the company in the story. '
+               f'A link to related research appears only when one topic fits best. The board shows where a '
+               f'claim is weak. It does not say what is true.</p>')
 SOURCE_TIER = {
     1: "primary record",
     2: "research or academic source",
@@ -759,8 +793,11 @@ def item_card(it, registry, plain=False, mk=None, tmap=None, ev=None, spans=None
     </article>"""
 
 
-def freshness(built, fetched, mk, reg, releases=None):
+def freshness(built, fetched, mk, reg, releases=None, about=""):
     """Show daily input timestamps separately from the page build timestamp.
+
+    The date of the news is the line that stays in view. The other dates, and `about`, fold
+    under it on a phone, so that the first headline comes within the first screen.
 
     The retained reg argument is for caller compatibility. Curated reference dates belong
     to the historical panels and are never evidence that daily intake ran.
@@ -812,10 +849,10 @@ def freshness(built, fetched, mk, reg, releases=None):
                      f'<strong style="color:{BODY}">{esc(shown)}</strong>{age}</span>')
     if not parts:
         return ""
-    return (f'<div class="freshness-strip" style="font-size:12px;margin:0 0 14px;padding:7px 12px;border:1px solid '
-            f'{LINE};border-radius:6px;background:{PAPER}">'
-            f'<span style="color:{NAVY};font-weight:600;margin-right:10px">Freshness</span>'
-            f'{"".join(parts)}</div>')
+    return (f'<details class="freshness-strip" data-wide-open style="font-size:12px;margin:0 0 14px;'
+            f'padding:7px 12px;border:1px solid {LINE};border-radius:6px;background:{PAPER}">'
+            f'<summary>{parts[0]} <span class="about-word">About this page</span></summary>'
+            f'<div class="about-dates">{"".join(parts[1:])}</div>{about}</details>')
 
 
 def reference_notice(label, date):
@@ -1800,14 +1837,7 @@ def main():
     if incoming:
         feed_block = (
             f'<h2 style="color:{NAVY};font-size:18px;margin:0 0 4px">Latest</h2>'
-            f'<div style="color:{SLATE};font-size:13px;margin-bottom:12px">'
-            f'Live pull, newest first. Source class comes from the publisher domain; a numeric '
-            f'claim tier appears only where the publisher relationship to the subject resolves. '
-            f'Figure labels record complete-span coverage and method. Automatic anchors abstain '
-            f'on tied candidates. Article-linked primaries are links, not implied endorsements. '
-            f'</div>'
             + MACHINE_LABEL_NOTE
-            + owner_note_html
             + group_by_day(incoming, registry, plain, mk, tmap, ev, _spans))
     # Collapsed: reference material sitting in a news position. It is nine static cards
     # under a live feed, so it opens on demand rather than lengthening every scroll.
@@ -1843,15 +1873,16 @@ def main():
         f'<th style="text-align:right;padding:4px 10px;color:{SLATE}">Items</th></tr></thead>'
         f'<tbody>{movers}</tbody></table></div>')
 
-    # the four explainer panels are collapsed into one closed panel so the reader
-    # reaches the news cards immediately (they were stacked open and congested the top)
-    about_html = ("" if plain else
-        f'<details class="tierui" style="border:1px solid {LINE};border-radius:8px;'
-        f'padding:10px 14px;margin:0 0 18px;background:{PAPER}">'
-        f'<summary style="font-weight:600;color:{NAVY};cursor:pointer">'
-        f'Method &middot; source classes, claim relationships and anchor rules</summary>'
-        f'<div style="margin-top:12px">{legend_html}{neutrality_html}{tiermap_html}{sourcemix_html}</div>'
-        f'</details>')
+    # Method stands under the news in one closed panel, and the line above the news links to it.
+    # The plain words and the owner note stay when the source tiers are switched off.
+    registry_html = "" if plain else (
+        f'<div class="tierui" style="border:0!important;margin-top:12px">'
+        f'{legend_html}{neutrality_html}{tiermap_html}{sourcemix_html}</div>')
+    about_html = (
+        f'<details id="method" class="method" style="border:1px solid {LINE};border-radius:8px;'
+        f'padding:10px 14px;margin:28px 0 18px;background:{PAPER}">'
+        f'<summary style="font-weight:600;color:{NAVY};cursor:pointer">Method</summary>'
+        f'{METHOD_HTML}{owner_note_html if incoming else ""}{registry_html}</details>')
 
     # disclosed-conflict panel: the US government's three hats on AI (gov_conflict.json).
     # Shown in both modes: conflict disclosure is independent of source classification.
@@ -1892,7 +1923,7 @@ def main():
     tier_boxes = "".join(
         f'<label><input type="checkbox" class="f-tier" value="{t}" checked> '
         f'<span style="display:inline-block;width:10px;height:10px;border-radius:2px;'
-        f'background:{TIER[t][0]};margin-right:4px"></span>Tier {t}</label>'
+        f'background:{TIER[t][0]};margin-right:4px"></span>Tier {t}: {esc(SOURCE_TIER[t])}</label>'
         for t in sorted(tiers_present))
     btn_label = "Show source tiers" if plain else "Hide source tiers"
     # Model releases and the primary-paper panel live in the RIGHT RAIL (.rail), level with
@@ -1908,10 +1939,8 @@ def main():
     # ⛔ Do not move either panel back into the main column in either direction.
     # ⚠️ The ids and classes below are the JS contract (#q, .f-topic, .f-tier, #conflictonly,
     # #tiertoggle, #count). Renaming any of them silently breaks filtering.
-    # Controls live in the left column. The template wraps this and the deflation register
-    # together in <aside class="side">.
-    # ⚠️ The ids and classes here are the JS contract (#q, .f-topic, .f-tier, #conflictonly,
-    # #tiertoggle, #count). Renaming any of them silently breaks filtering.
+    # Controls live in the left column, in <aside class="side">. Search stays in view; the rest
+    # folds, closed as written and opened on a wide window by WIDE_OPEN_SCRIPT.
     category_chips_html = (
         f'<div class="filter-chips" style="display:flex;flex-wrap:wrap;gap:5px;margin:8px 0 14px">'
         f'<button class="filter-chip active" data-chip="all">All</button>'
@@ -1930,7 +1959,9 @@ def main():
     )
 
     sidebar_html = (
-        f'<input id="q" class="search" type="search" placeholder="Search feed and sources...">'
+        f'<input id="q" class="search" type="search" aria-label="Search the news" placeholder="Search feed and sources...">'
+        f'<details class="filters" data-wide-open><summary>Filter the news '
+        f'<span id="count" class="count"></span></summary><div class="filter-body">'
         f'{view_toggle_html}'
         f'<div class="fgroup"><h4>Domain Quick Filters</h4>{category_chips_html}</div>'
         f'<div class="fgroup"><h4>Topics</h4>{topic_boxes}</div>'
@@ -1938,7 +1969,7 @@ def main():
         f'<div class="fgroup"><label><input type="checkbox" id="conflictonly"> '
         f'Disclosed conflict only</label></div>'
         f'<button id="tiertoggle" class="tierbtn">{btn_label}</button>'
-        f'<div id="count" class="count"></div>')
+        f'</div></details>')
 
     style_block = f"""<style>
   :root {{
@@ -1991,8 +2022,7 @@ def main():
   .header-title{{color:var(--heading);margin:2px 0 0;font-size:20px;line-height:1.15}}
   .header-copy{{color:var(--text-muted);font-size:12px;max-width:780px;margin-top:4px}}
   .header-actions{{display:flex;align-items:center;gap:8px}}
-  .freshness-strip{{display:flex;flex-wrap:wrap;gap:4px 0}}
-  .freshness-strip > span{{white-space:normal!important}}
+  .freshness-strip span{{white-space:normal!important}}
   .reference-notice{{padding:12px 16px;border-left:3px solid var(--accent);background:var(--bg-card);color:var(--text-muted);font-size:13px}}
   .layout > *, .card, .rail-container{{min-width:0;overflow-wrap:anywhere}}
   .theme-toggle-btn{{font-family:var(--mono);font-size:10px;padding:6px 9px;border-radius:2px;border:1px solid var(--border-bright);background:var(--bg-card);color:var(--text);cursor:pointer;display:inline-flex;align-items:center;gap:5px}}
@@ -2049,6 +2079,11 @@ def main():
     link.addEventListener('click', function(){
       var button = document.querySelector('.nav-tab-btn[data-target="tab-reference"]');
       if(button){ button.click(); button.focus(); }
+    });
+  });
+  document.querySelectorAll('a[href="#method"]').forEach(function(link){
+    link.addEventListener('click', function(){
+      document.getElementById('method').open = true;
     });
   });
   tabBtns.forEach(function(btn){
@@ -2353,18 +2388,15 @@ def main():
       <div class="header-kicker">Live evidence monitor</div>
       <h1 class="header-title">AI News Board &amp; Sovereign Watch</h1>
       <div class="header-copy">
-        AI news evidence, daily sovereign regulatory intake, search and market signals, and a source-separated coding-harness landscape. Each panel states the limits of what its evidence can establish.
+        AI news, new AI rules and notices from governments, search and market signals, and sources on AI coding tools. Each part says what it cannot show.
       </div>
     </div>
   </div>
-  <div style="font-size:12px;color:var(--text-dim);margin:0 0 14px;max-width:900px">
-    AI disclosure: the research is the author's; this text was drafted with AI assistance and reviewed by the author. Machine and human evidence methods are identified per card.
-  </div>
-  {freshness(built, fetched, mk, _reg if os.path.isfile(reg_path) else {}, rd)}
+  {freshness(built, fetched, mk, _reg if os.path.isfile(reg_path) else {}, rd, ABOUT_HTML)}
 
   <div class="nav-bar-row">
     <div class="nav-tab-bar">
-      <button class="nav-tab-btn active" data-target="tab-news">News evidence <span class="tab-badge">{len(items)}</span></button>
+      <button class="nav-tab-btn active" data-target="tab-news">News <span class="tab-badge">{len(items)}</span></button>
       <button class="nav-tab-btn" data-target="tab-radar">Sovereign radar <span class="tab-badge radar-badge">{len(newest_per_document(regulatory_alerts))}</span></button>
       <button class="nav-tab-btn" data-target="tab-reference">Watch</button>
     </div>
@@ -2376,18 +2408,18 @@ def main():
       <aside class="side">
         {sidebar_html}
       </aside>
+      {WIDE_OPEN_SCRIPT}
       <main class="main">
         {exec_strip_html}
         {plain_note}
-        <p><button class="watch-jump" data-watch-jump>Watch: upcoming evidence, financing and government interests</button></p>
-        {about_html}
         {cards}
+        {about_html}
+        <p><button class="watch-jump" data-watch-jump>Watch: upcoming evidence, financing and government interests</button></p>
         <details class="secondary">
           <summary style="color:{NAVY};font-weight:600;cursor:pointer">Market quotes</summary>
           <div style="margin-top:12px">{market_strip(mk)}</div>
         </details>
         <div style="font-size:12px;color:{SLATE};margin-top:24px;border-top:1px solid {LINE};padding-top:14px">
-          Method: source class comes from the executable public registry. A numeric claim tier is withheld unless the publisher relationship to the subject resolves. Figure labels state their method and complete-span coverage. Research-context links require one winning topic rule; tied candidates abstain. Feed selection is editorial and disclosed. This surfaces a structural weakness of a claim; it does not adjudicate truth.<br><br>
           Conflict of interest: the maker is an independent researcher. An Anthropic model helped build the original method and tiers. An OpenAI model later changed the matching, tier and provenance infrastructure. OpenAI is a subject on this board, so that work is a direct conflict and is disclosed rather than treated as an independent check. Anthropic and OpenAI remain subjects under the same published rules. Independent analysis, not investment advice.<br><br>
           Corrections welcome on any judgement here, and they are marked in place with their reason:
           <a href="mailto:NMAIResearch@proton.me" style="color:{NAVY}">NMAIResearch@proton.me</a>
