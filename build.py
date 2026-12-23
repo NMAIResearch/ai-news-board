@@ -2308,9 +2308,9 @@ def main():
   var btn = document.getElementById('themeToggle');
   var lbl = document.getElementById('themeLabel');
   var ico = document.getElementById('themeIcon');
-  function apply(theme){
+  function apply(theme, chosen){
     html.setAttribute('data-theme', theme);
-    try { localStorage.setItem('nmai-theme', theme); } catch(e){}
+    if(chosen){ try { localStorage.setItem('nmai-theme', theme); } catch(e){} }
     if(lbl && ico){
       if(theme === 'dark'){ lbl.textContent = 'THEME: DARK'; ico.textContent = '◐'; }
       else { lbl.textContent = 'THEME: LIGHT'; ico.textContent = '◑'; }
@@ -2321,7 +2321,7 @@ def main():
   if(btn){
     btn.addEventListener('click', function(){
       var now = html.getAttribute('data-theme') || 'light';
-      apply(now === 'dark' ? 'light' : 'dark');
+      apply(now === 'dark' ? 'light' : 'dark', true);
     });
   }
 })();

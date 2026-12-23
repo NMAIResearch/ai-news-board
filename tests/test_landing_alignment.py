@@ -2,8 +2,11 @@
 
 import contextlib
 import io
+import json
 import re
 from pathlib import Path
+import shutil
+import subprocess
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -81,6 +84,23 @@ class LandingAlignmentTests(unittest.TestCase):
         fallback = script.index("prefers-color-scheme: dark")
         self.assertLess(stored, fallback)
         self.assertIn("else if", script[stored:fallback])
+
+
+@unittest.skipUnless(shutil.which("node"), "Node.js is required to run the theme script")
+class ThemeChoiceTests(unittest.TestCase):
+    def test_a_theme_is_stored_only_when_the_visitor_presses_the_button(self):
+        script = re.search(r"\(function\(\)\{\s*var html = document.documentElement;.*?\}\)\(\);",
+                           render_page(), re.S).group()
+        runner = """
+const saved = [], look = {}; let press;
+const document = {documentElement: {getAttribute: k => look[k], setAttribute: (k, v) => { look[k] = v; }},
+  getElementById: id => id === 'themeToggle' ? {addEventListener: (_, f) => { press = f; }} : {}};
+const localStorage = {setItem: (k, v) => saved.push(v)};
+""" + script + """
+const onLoad = saved.length; press(); press();
+process.stdout.write(JSON.stringify([onLoad, saved]));"""
+        out = subprocess.run(["node", "-e", runner], capture_output=True, text=True, check=True, timeout=10)
+        self.assertEqual(json.loads(out.stdout), [0, ["dark", "light"]])
 
 
 if __name__ == "__main__":
