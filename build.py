@@ -648,7 +648,7 @@ def item_card(it, registry, plain=False, mk=None, tmap=None, ev=None, spans=None
     elif method == "rule":
         method_label, method_col = "label: fixed rule", SLATE
     elif method == "local-model":
-        method_label, method_col = "label: local model", SLATE
+        method_label, method_col = "label: AI model", SLATE
     else:
         method_label, method_col = "", SLATE    # the label itself says "not assessed"
     flag = "" if not method_label else (f'<span style="display:inline-block;padding:2px 8px;margin-left:6px;'
@@ -767,8 +767,8 @@ def item_card(it, registry, plain=False, mk=None, tmap=None, ev=None, spans=None
             numbers_note += (f' Coverage {esc(coverage.get("seen", 0))}/{esc(coverage["total"])} '
                              f'figure-sentences.')
         if method == "local-model":
-            numbers_note += (" A word search counted the sentences that matched. The label above is "
-                             "the local model&#x27;s own reading, and the two can disagree.")
+            numbers_note += (" A word search counted the sentences that matched. The label above comes "
+                             "from an AI model that read the sentences itself, so the two can disagree.")
     provenance = (
         f'<details class="evidence-drawer" style="font-size:11px;color:{SLATE};margin-top:10px;padding-top:6px;border-top:1px dashed {LINE}">'
         f'<summary style="cursor:pointer;color:{NAVY};font-weight:600">Evidence and provenance &middot; inspect</summary>'

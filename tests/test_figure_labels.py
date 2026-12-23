@@ -44,7 +44,11 @@ class FigureLabelWordingTests(unittest.TestCase):
 
     def test_the_drawer_explains_why_count_and_label_can_disagree(self):
         words = "the two can disagree"
-        self.assertIn(words, card(evidence_method="local-model"))
+        shown = card(evidence_method="local-model")
+        self.assertIn(words, shown)
+        self.assertIn("comes from an AI model that read the sentences itself", shown)
+        self.assertIn(">label: AI model</span>", shown)
+        self.assertNotIn("local model", shown)
         self.assertNotIn(words, card(evidence_method="rule"))
 
 

@@ -324,10 +324,10 @@ without reading the article or trusting the script. `label_items.py` then answer
 spans settle deterministically and asks a local model over Ollama only for the rest. The local
 model receives every extracted figure sentence. Batches are packed by prompt size, not by a
 fixed span count. An item above the prompt budget fails closed as unassessed rather than being
-sampled. So does an article of which fewer than 500 characters were read: in the stored texts,
-most of those were not the article itself but a link box to another page, a video page, a failed
-page or a home page. A longer paywall preview still counts as read. The number stands in
-`MIN_ARTICLE_CHARS` in `board_checks.py`, and the build refuses a figure label below it.
+sampled. An article is also left unassessed when fewer than 500 characters of it were read. Most of
+the stored texts that short were not the article itself, but a link box to another page, a video
+page, a failed page or a home page. A longer paywall preview still counts as read. The number
+stands in `MIN_ARTICLE_CHARS` in `board_checks.py`, and the build refuses a figure label below it.
 
 The extractor prefers an `<article>` element over an outer `<main>`, trims known recommendation
 and comment tails from legacy cache records, removes repeated renders of the same sentence, and
@@ -459,9 +459,9 @@ market move.
 The board's lens is announced against delivered, but a feed can only ever show the
 announcement. Measured over the git history of `feed_items.json`, 121 unique URLs were
 captured across 18 days and each fetch replaced the last, so nothing could be asked again
-later. `archive.py` keeps every item ever fetched. It was also meant to build a ranked, capped
-revisit queue that asks the second question at a due date, because far more comes in than one
-person can revisit.
+later. `archive.py` keeps every item ever fetched. It was also meant to build a revisit
+queue: a ranked list of items to look at again on a set date, to see whether the thing was
+delivered. The list is capped, because far more comes in than one person can revisit.
 
 **The queue has taken in nothing new since 31 July 2026.** It chooses items by `claim_type`, and
 that field was retired on that day. The older items in it can still be listed with

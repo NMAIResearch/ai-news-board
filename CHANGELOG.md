@@ -4,7 +4,7 @@ Dated, descriptive, newest first. Method changes and defects found, not every co
 
 ## 2026-12-23
 
-What the page claimed and could not back is mended.
+The page claimed some things that it could not back. These are mended.
 
 - **Too little text is no longer a finding.** A card said "No figures in this article" after 21
   characters of it had been read. Below 500 characters it now says that too little text was read,
@@ -43,8 +43,9 @@ would be dropped, or when an announcement does not name its announcer. The line 
 one deal and "Deals of" for more. The note above Latest says what the owner lines show and where the
 owners come from. This entry and the two below it were released together.
 
-The evening rules run ends with an error only when a person has something to do. Coverage gaps that
-need nobody, such as a short outage of one source, still leave the sweep marked incomplete.
+The evening Sovereign Watch sweep ends with an error only when a person has something to do.
+Coverage gaps that need nobody, such as a short outage of one source, still leave the sweep marked
+incomplete.
 
 ## 2026-12-05
 
