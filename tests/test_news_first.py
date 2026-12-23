@@ -67,6 +67,26 @@ class NewsFirstTests(unittest.TestCase):
         self.assertNotIn("tierui", self.held["owner-note"])
         self.assertEqual(self.page.count("It does not say what is true."), 1)
 
+    def test_the_method_says_each_limit_once(self):
+        method = self.page.split('<details id="method"', 1)[1].split('<table', 1)[0]
+        self.assertEqual(method.count("no grade for the story or its publisher"), 1)
+        for repeat in ("not a trust score", "not a truth or quality verdict", "Claim tiers are withheld",
+                       "A numeric claim tier appears", "shows where a claim is weak"):
+            self.assertNotIn(repeat, method)
+        self.assertIn("Research Protocol intake", method)
+        self.assertIn("article-linked primaries", method)
+
+    def test_on_a_phone_the_harness_link_and_the_word_latest_make_room_for_the_news(self):
+        phone = self.page.split("@media(max-width:620px){body{", 1)[1].split("\n", 1)[0]
+        self.assertIn(".nav-bar-row .harness-jump{display:none}.below-news .harness-jump{display:inline-flex}",
+                      phone)
+        self.assertIn(".latest-head{position:absolute;", phone)
+        self.assertIn("\n.below-news .harness-jump{display:none}", self.page)
+        beside, below = (m.start() for m in re.finditer('<a class="harness-jump"', self.page))
+        news = self.page.index('class="feedgrid"')
+        self.assertLess(beside, news)
+        self.assertGreater(below, news)
+
     def test_the_page_links_its_code_and_keeps_its_disclosure(self):
         box = self.page.split('class="freshness-strip"', 1)[1].split("</details>", 1)[0]
         for words in ("AI disclosure:", "News feed", "Page built", f'href="{build.CODE_URL}"',
@@ -128,7 +148,12 @@ const press = (kind, values) => { chips.find(c => c.getAttribute('data-radar') =
 process.stdout.write(JSON.stringify([box.hidden, shown(), count.textContent, press('jur', 'European Union'),
   press('pri', '5'), press('jur', ''), press('pri', 'unassessed'), press('pri', '')]));"""
                           .replace("ALERTS", json.dumps(self.ALERTS)).replace("CHIPS", json.dumps(chips)))
-        self.assertEqual(seen, [False, [0, 1], "2 of 5 documents shown", [0], [4], [2, 4], [3], [0, 1, 2, 3, 4]])
+        self.assertEqual(seen, [False, [0, 1, 3], "3 of 5 documents shown", [0], [4], [2, 4], [3], [0, 1, 2, 3, 4]])
+
+    def test_the_radar_opens_with_the_documents_nobody_assessed(self):
+        label, values = build.RADAR_PRIORITIES[0]
+        self.assertIn("unassessed", values.split())
+        self.assertIn("not assessed", label)
 
     def test_every_document_is_reached_by_a_button(self):
         page = render_page()

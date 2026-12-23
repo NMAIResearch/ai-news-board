@@ -64,6 +64,7 @@ h1,h2,h3,h4{color:var(--heading);line-height:1.3;letter-spacing:-.025em}
 .tab-badge{padding:1px 7px!important;border-radius:999px!important;font-size:.74rem!important;font-weight:650!important;background:var(--surface);color:var(--heading);border:1px solid var(--line)}
 .nav-tab-btn.active .tab-badge{background:rgba(128,128,128,.22)!important;color:var(--bg)!important;border-color:transparent}
 .harness-jump{display:inline-flex;align-items:center;gap:6px;font-size:.88rem;font-weight:600;color:var(--accent);text-decoration:none;padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:var(--surface)}
+.below-news .harness-jump{display:none}
 .harness-jump:hover{border-color:var(--accent);box-shadow:var(--shadow)}
 .harness-jump::after{content:"\\2193";font-size:.85em}
 .layout{display:grid;grid-template-columns:236px minmax(0,1fr) 276px!important;gap:24px!important;align-items:start}
@@ -105,7 +106,7 @@ a,button,.btn{transition:color .18s var(--ease),background-color .18s var(--ease
 @media(prefers-reduced-motion:reduce){a,button,.btn,.card,.exec-card,.radar-card{transition:none!important}.card:hover,.exec-card:hover,.radar-card:hover{transform:none!important}}
 @media(max-width:1100px){.layout{grid-template-columns:220px minmax(0,1fr)!important}.rail{position:static;grid-column:1/-1;max-height:none;overflow:visible;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
 @media(max-width:850px){.site-header{flex-wrap:wrap;gap:15px}.site-nav{order:3;width:100%;gap:4px 25px}.theme-toggle-btn{margin-left:auto}.layout{grid-template-columns:1fr!important}.side,.rail{position:static;max-height:none;overflow:visible}.side{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.side .search,.side .filters,.side .railcard{grid-column:1/-1}.exec-strip{grid-template-columns:1fr!important;order:1}.main{display:flex;flex-direction:column}}
-@media(max-width:620px){body{font-size:16px}.site-header{padding:14px 20px 8px;gap:6px 15px}.wrap{padding:0 20px 48px!important}.header-bar{padding:12px 0 8px!important}.header-kicker{display:none}.header-title{font-size:1.5rem!important;margin:0 0 6px!important}.header-copy{font-size:.9rem!important;line-height:1.45!important}.freshness-strip{margin:0 0 8px!important;padding:6px 12px!important;line-height:1.45}.nav-bar-row{margin:8px 0 10px;padding-bottom:4px;gap:2px}.harness-jump{border:0;padding:2px 0;background:none}.layout{gap:14px!important}.side{padding:0;border:0;background:none;gap:0}.side .search{margin-bottom:8px!important}.machine-label-note{line-height:1.45;margin:0 0 4px!important}.dayhead{margin:6px 0 0!important;padding:0 0 4px!important}.feedgrid{gap:12px!important}.feedgrid .card{padding:14px 18px!important}.theme-toggle-btn{font-size:.72rem!important;padding:.45rem .7rem!important;min-height:38px}.site-nav{gap:2px 20px}.site-nav a{font-size:.85rem}.nav-vault{display:none}.side{grid-template-columns:1fr!important}.rail{display:block}.nav-tab-bar{width:100%}.nav-tab-btn{flex:1 1 auto;justify-content:center;padding:8px 7px!important;gap:5px;font-size:.82rem!important}.radar-grid{grid-template-columns:1fr!important}.govconflict table,.tierui table,.aiwatch table{display:block;overflow-x:auto;max-width:100%}}
+@media(max-width:620px){body{font-size:16px}.site-header{padding:14px 20px 8px;gap:6px 15px}.wrap{padding:0 20px 48px!important}.header-bar{padding:12px 0 8px!important}.header-kicker{display:none}.header-title{font-size:1.3rem!important;margin:0 0 6px!important}.header-copy{font-size:.9rem!important;line-height:1.45!important}.freshness-strip{margin:0 0 8px!important;padding:6px 12px!important;line-height:1.45;font-size:.76rem!important}.nav-bar-row{margin:8px 0 10px;padding-bottom:0;border-bottom:0}.nav-bar-row .harness-jump{display:none}.below-news .harness-jump{display:inline-flex}.latest-head{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.freshness-strip:not([open]) .age{display:none}.freshness-strip:not([open]) summary>span{margin-right:8px!important}.layout{gap:8px!important}.side{padding:0;border:0;background:none;gap:0}.side .search{margin-bottom:8px!important}.machine-label-note{line-height:1.45;margin:0 0 4px!important}.dayhead{margin:6px 0 0!important;padding:0 0 4px!important}.feedgrid{gap:12px!important}.feedgrid .card{padding:14px 18px!important}.theme-toggle-btn{font-size:.72rem!important;padding:.45rem .7rem!important;min-height:38px}.site-nav{gap:2px 20px}.site-nav a{font-size:.85rem}.nav-vault{display:none}.side{grid-template-columns:1fr!important}.rail{display:block}.nav-tab-bar{width:100%}.nav-tab-btn{flex:1 1 auto;justify-content:center;padding:8px 7px!important;gap:5px;font-size:.82rem!important}.radar-grid{grid-template-columns:1fr!important}.govconflict table,.tierui table,.aiwatch table{display:block;overflow-x:auto;max-width:100%}}
 @media(max-width:380px){.brand{width:176px;height:30px}.site-header{padding:14px 16px 8px}.wrap{padding:0 16px 48px!important}.nav-tab-btn{padding:8px 5px!important;gap:4px}}
 </style>"""
 
@@ -1863,7 +1864,7 @@ def main():
     feed_block = ""
     if incoming:
         feed_block = (
-            f'<h2 style="color:{NAVY};font-size:18px;margin:0 0 4px">Latest</h2>'
+            f'<h2 class="latest-head" style="color:{NAVY};font-size:18px;margin:0 0 4px">Latest</h2>'
             + MACHINE_LABEL_NOTE
             + group_by_day(incoming, registry, plain, mk, tmap, ev, _spans))
     # Collapsed: reference material sitting in a news position. It is nine static cards
@@ -2428,6 +2429,9 @@ def main():
     harness_path = os.path.join(HERE, "harnesses.json")
     harness_data = load_json(harness_path)
     validate_harnesses(harness_data)
+    # It stands beside the tabs, and on a phone below the news: the styles show one of the two.
+    harness_jump = (f'<a class="harness-jump" href="#tab-harnesses">Harness landscape '
+                    f'<span class="tab-badge">{len(harness_data["sources"])}</span></a>')
 
     doc = f"""<!doctype html><html lang="en-GB" data-theme="light"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -2458,7 +2462,7 @@ def main():
       <button class="nav-tab-btn" data-target="tab-radar">Sovereign radar <span class="tab-badge radar-badge">{len(newest_per_document(regulatory_alerts))}</span></button>
       <button class="nav-tab-btn" data-target="tab-reference">Watch</button>
     </div>
-    <a class="harness-jump" href="#tab-harnesses">Harness landscape <span class="tab-badge">{len(harness_data["sources"])}</span></a>
+    {harness_jump}
   </div>
 
   <div id="tab-news" class="tab-pane active" style="display:block">
@@ -2472,6 +2476,7 @@ def main():
         {plain_note}
         {cards}
         {about_html}
+        <p class="below-news">{harness_jump}</p>
         <p><button class="watch-jump" data-watch-jump>Watch: upcoming evidence, financing and government interests</button></p>
         <details class="secondary">
           <summary style="color:{NAVY};font-weight:600;cursor:pointer">Market quotes</summary>
