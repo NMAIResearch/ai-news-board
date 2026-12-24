@@ -1,12 +1,24 @@
 {
- "generated": "2026-12-23 18:23 UTC",
+ "generated": "2026-12-24 18:21 UTC",
  "window_days": 60,
  "counts": {
-  "total": 101,
+  "total": 103,
   "closed": 38,
-  "open_weights": 63
+  "open_weights": 65
  },
  "releases": [
+  {
+   "lab": "Tencent",
+   "model": "Tencent: Hy4.1 flash",
+   "id": "tencent/hy4.1-flash",
+   "date": "2026-12-24",
+   "url": "https://openrouter.ai/tencent/hy4.1-flash",
+   "context_length": 1048576,
+   "evidence": "open-weights",
+   "evidence_note": "weights published at huggingface.co/tencent/Hy4.1-flash; downloadable and hashable",
+   "hf_id": "tencent/Hy4.1-flash",
+   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
+  },
   {
    "lab": "Nvidia",
    "model": "NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
@@ -653,6 +665,18 @@
    "evidence": "open-weights",
    "evidence_note": "weights on Hugging Face; downloadable and hashable",
    "hf_id": "zai-org/GLM-5.4-BF16",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
+   "lab": "Z.ai",
+   "model": "GLM-5.4-FP8",
+   "id": "zai-org/GLM-5.4-FP8",
+   "date": "2026-12-01",
+   "url": "https://huggingface.co/zai-org/GLM-5.4-FP8",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "zai-org/GLM-5.4-FP8",
    "source": "Hugging Face API; date is repo creation, not necessarily release"
   },
   {
