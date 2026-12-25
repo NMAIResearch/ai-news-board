@@ -2,6 +2,13 @@
 
 Dated, descriptive, newest first. Method changes and defects found, not every commit.
 
+## 2026-12-25
+
+- **The newest items as plain text.** `latest.txt` holds the news and new models of the last 14 days and the notices of
+  the last 7, about 20 KB. The page is over a megabyte, so a program that reads only its start misses most of the news.
+  `build.py` writes both in one run, and the daily publisher sends both.
+- The page has a description, for search engines and AI assistants.
+
 ## 2026-12-23
 
 The page claimed some things that it could not back. These are mended.

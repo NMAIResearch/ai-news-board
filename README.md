@@ -28,6 +28,9 @@ Then open `index.html` in a browser. You need Python 3 and nothing else. A few t
 Node.js and are skipped without it. There is a
 [prompt for an AI coding agent](#not-a-coder-ask-an-ai-coding-agent-to-set-it-up) too.
 
+`latest.txt` holds the newest items as plain text, about 20 KB, for readers without scripts, for programs and for AI
+assistants. `build.py` writes it together with the page.
+
 ## For the maintainer
 
 ### Deploy, start to finish
@@ -244,7 +247,7 @@ how you end up publishing a `--plain` page or skipping a step.
     python3 suggest_register_rows.py --write   # nominate candidate tracker rows, gitignored
     python3 fetch_market.py       # pull quotes into data/market.json (needs API keys)
     python3 trend_monitor.py --write   # search and market signals
-    python3 build.py              # writes index.html. LAST STEP: see the --plain warning below
+    python3 build.py              # writes index.html and latest.txt. LAST STEP: see the --plain warning below
 
 Optional check, after `extract_spans.py`:
 

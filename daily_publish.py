@@ -29,6 +29,7 @@ PRE_SWEEP_PATTERNS = (
     "data/regulatory_alerts.json",
     "data/surveillance_store.json",
     "index.html",
+    "latest.txt",
 )
 
 PUBLISH_PATTERNS = (
@@ -38,6 +39,7 @@ PUBLISH_PATTERNS = (
     "data/*.json",
     "feed_items.json",
     "index.html",
+    "latest.txt",
     "releases.json",
     "reviews_store.json",
     "upcoming_models.json",

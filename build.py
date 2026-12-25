@@ -191,6 +191,7 @@ from board_checks import (
     validate_regulatory_alerts,
 )
 from url_identity import canonical_url
+from text_version import latest_text
 from sovereign_intake import coverage_text, source_health_text, run_health_text, public_url
 
 
@@ -2440,6 +2441,9 @@ def main():
     doc = f"""<!doctype html><html lang="en-GB" data-theme="light"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AI News Board, Sovereign Watch and Harness Landscape</title>
+<meta name="description" content="AI news with the kind of each source, new AI rules and notices from governments, new models and sources on AI coding tools. Updated daily, with a short plain text version.">
+<link rel="canonical" href="https://nmairesearch.com/ai-news-board/">
+<link rel="alternate" type="text/plain" href="latest.txt" title="The newest items as plain text">
 <script>
 (function(){{
   try {{
@@ -2454,7 +2458,7 @@ def main():
       <div class="header-kicker">Live evidence monitor</div>
       <h1 class="header-title">AI News Board &amp; Sovereign Watch</h1>
       <div class="header-copy">
-        AI news, new AI rules and notices from governments, search and market signals, and sources on AI coding tools. Each part says what it cannot show.
+        AI news, new AI rules and notices from governments, search and market signals, and sources on AI coding tools. Each part says what it cannot show. The newest items are also here <a href="latest.txt" style="color:inherit">as plain text</a>.
       </div>
     </div>
   </div>
@@ -2525,7 +2529,11 @@ def main():
 </body></html>"""
     doc = "\n".join(line.rstrip() for line in doc.splitlines())
     from pathlib import Path
+    # made before any file is written, so that a fault here leaves the old page and the old text as they are
+    latest = latest_text(items, rd.get("releases", []), [newest for newest, _ in newest_per_document(regulatory_alerts)], built,
+                         parse_date, None if plain else {kind: spec["label"] for kind, spec in tm.get("source_types", {}).items()})
     Path(OUT).with_name("AI_OUTLOOK.ics").write_bytes(watch_ics)
+    Path(OUT).with_name("latest.txt").write_text(latest, encoding="utf-8")
     with open(OUT, "w", encoding="utf-8") as handle:
         handle.write(doc)
     mode = "plain (source tier OFF)" if plain else "source-tiered"
