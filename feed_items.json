@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-24 18:20 UTC",
+ "fetched": "2026-12-25 18:13 UTC",
  "items": [
   {
    "entity": "",
@@ -17,19 +17,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 1,
     "total": 1
    },
-   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "496924524a767644edd1a75617777bec10965ca434218c8d353a19961f0cb98e",
    "evidence_hash": "be76083c2a21941f697765925d9e3e639569632691d7b8c3fc09c638b061cddb",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Meta",
@@ -42,6 +42,52 @@
    ],
    "publisher_topic": "cybersecurity",
    "entity_basis": "unresolved"
+  },
+  {
+   "entity": "OpenAI",
+   "headline": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "date": "Thu, 24 Dec 2026",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "partial",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "techcrunch.com",
+     "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 3,
+    "total": 3
+   },
+   "label_evidence": "model read all 3 figure-sentence(s); 1 of 3 figure-sentence(s) matched a base cue",
+   "content_hash": "e76eab6e00a6c727cd33370901c29d0fb678fb73cb84380d4c7ceca4ca703be3",
+   "evidence_hash": "b83b9ea0f07e9ebd1b49cf27287e9f9fbe6cded00b5a48b2db0ad6dfd21add23",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "OpenAI",
+     "count": 16
+    },
+    {
+     "name": "Anthropic",
+     "count": 1
+    },
+    {
+     "name": "Hugging Face",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "OpenAI",
+   "entity_basis": "headline"
   },
   {
    "entity": "",
@@ -59,19 +105,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 2,
     "total": 2
    },
-   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "fe739af8b2cadecc516864183f0e462c65dd9f72239bff500ad8c2311f0915d1",
    "evidence_hash": "6150232615b4e03351afe2c683826b9641b844393bc2d66adc55091b92193492",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Anthropic",
@@ -117,19 +163,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model returned an invalid denominator label",
    "evidence_method": "unassessed",
    "evidence_coverage": {
     "seen": 0,
     "total": 1
    },
-   "label_evidence": "model returned an invalid denominator label",
+   "label_schema_version": 2,
    "content_hash": "4e19684b2cd66af42a95e6860314f4fc4fbe868b58cdb48e8277cb52792b58a5",
    "evidence_hash": "ec4756106d75ef2dfeb7fb67e347b5115ba9eeb643eeea7788a5cf341eac9334",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Apple",
@@ -163,18 +209,18 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "label_evidence": "no figure in 2345 chars of article text",
    "evidence_method": "rule",
    "evidence_coverage": {
     "seen": 0,
     "total": 0
    },
-   "label_evidence": "no figure in 2345 chars of article text",
+   "label_schema_version": 2,
    "content_hash": "fba43aff6a67b790a610ede207abd4398a56a0cd9ee8f8f4b9b86de0f5dbcc08",
    "evidence_hash": "ed55aff5a69c2692e53835fb6b741f0af87c647b63ffbe6efacd4ba9591ffd00",
-   "label_schema_version": 2,
-   "auto_labelled": true,
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "OpenAI",
@@ -208,19 +254,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 3,
     "total": 3
    },
-   "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "06e3bc01686f6d1706762cfaf17a91c2f161bdedca5b9e3c8c4835e148ab8d62",
    "evidence_hash": "5fe48e1b8e950ac315c2bd89c4898b07ad8ea5a5f5f5c9196ff9f1b4283abc33",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Anthropic",
@@ -376,46 +422,61 @@
    "entity_basis": "unresolved"
   },
   {
-   "entity": "",
-   "headline": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-   "date": "Tue, 22 Dec 2026",
+   "entity": "Nvidia",
+   "headline": "Jensen Huang and the dark side of the founder myth",
+   "date": "2026-12-25T08:19",
    "topic": "",
    "claim_type": "unclassified",
-   "denominator_stated": "N",
+   "denominator_stated": "Y",
    "reviewed": false,
    "sources": [
     {
-     "name": "techcrunch.com",
-     "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+     "name": "theverge.com",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
      "source_type": "trade-press",
      "source_tier": 3
     }
    ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 3,
-    "total": 3
-   },
-   "label_schema_version": 2,
-   "content_hash": "c2db2368d6d9dbeb027f155d116c0ac4b9c644e57bc89b5d093d058409c3dc6d",
-   "evidence_hash": "aaf58ec31c5ae5a3bef88e599c3b32ebd51b3d2d5a7c6c11af85c89fb9b11688",
-   "label_source": "machine",
    "rating": "ok",
+   "evidence_method": "rule",
+   "evidence_coverage": {
+    "seen": 1,
+    "total": 1
+   },
+   "label_evidence": "all 1 figure-sentence(s) state a base",
+   "content_hash": "f7ac79ac855e8b1c6246bf968dadff86e15f95f853c3c8d8aff0b0ef5de0e1b7",
+   "evidence_hash": "6d222cb840d260860d588002ff02d3ecc1eea7f718a71403a2b13d78e68ae132",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "label_source": "machine",
    "mentions": [
     {
-     "name": "Google",
-     "count": 1
+     "name": "Nvidia",
+     "count": 66
+    },
+    {
+     "name": "Microsoft",
+     "count": 6
+    },
+    {
+     "name": "xAI",
+     "count": 6
+    },
+    {
+     "name": "Meta",
+     "count": 5
     },
     {
      "name": "Apple",
-     "count": 1
+     "count": 5
+    },
+    {
+     "name": "OpenAI",
+     "count": 4
     }
    ],
-   "publisher_topic": "Apps",
-   "entity_basis": "unresolved"
+   "publisher_topic": "Internet Culture",
+   "entity_basis": "headline"
   },
   {
    "entity": "",
@@ -433,19 +494,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 6 figure-sentence(s); 2 of 6 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 6,
     "total": 6
    },
-   "label_evidence": "model read all 6 figure-sentence(s); 2 of 6 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "9ba1b756d879493ef5eb44ee40977731c62534893beae080f04ca57fc0d7b46c",
    "evidence_hash": "8e08a7bade3fd87398fe46c32c28fa30280eaabe697f43bd9a577d7253de51f5",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Meta",
@@ -479,19 +540,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 2,
     "total": 2
    },
-   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "f5de7d19c7b84c8bbd732e3be902ac8c9dc0b4d4463908564fd7ae83832c33ef",
    "evidence_hash": "e98538c8d610d55946d6dfc5f09b42dc1dc2e51737da527b266a67bf77d42af7",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Meta",
@@ -521,19 +582,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 7 figure-sentence(s); 3 of 7 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 7,
     "total": 7
    },
-   "label_evidence": "model read all 7 figure-sentence(s); 3 of 7 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "d793737dd3ebc4379e183c5d9d3c8daff2868e80434074f20762335fba6089db",
    "evidence_hash": "a030884bf28a6f94c497ec947f29bb1ca5f322e123489f78eeedf33d3e648ce7",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "FCC",
@@ -571,18 +632,18 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "label_evidence": "no figure in 2385 chars of article text",
    "evidence_method": "rule",
    "evidence_coverage": {
     "seen": 0,
     "total": 0
    },
-   "label_evidence": "no figure in 2385 chars of article text",
+   "label_schema_version": 2,
    "content_hash": "2f558692d54d3b42ead436505a6ef853384d17c7b1d95a36c32a52ff4fc4b608",
    "evidence_hash": "bbc7ad4619f68894832fe25dc29d77934487e1a71e374c2e6cd468c1e938bff3",
-   "label_schema_version": 2,
-   "auto_labelled": true,
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "OpenAI",
@@ -663,6 +724,7 @@
     }
    ],
    "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
    "label_evidence": "model read all 9 figure-sentence(s); 0 of 9 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
@@ -674,7 +736,6 @@
    "evidence_hash": "5ec4ca76298655893631af5aac45ee3fcb5af9001b036096e519bd407850d411",
    "label_source": "machine",
    "rating": "ok",
-   "auto_labelled_by": "gemma4:12b",
    "mentions": [
     {
      "name": "Anthropic",
@@ -785,39 +846,6 @@
    "entity_basis": "headline"
   },
   {
-   "entity": "",
-   "headline": "No human in the loop",
-   "date": "2026-12-23T18:13",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "partial",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "theverge.com",
-     "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 27 figure-sentence(s); 2 of 27 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 27,
-    "total": 27
-   },
-   "label_schema_version": 2,
-   "content_hash": "590cd067028f384c026b4914afc9b9bae03bc5aef7aa0c41db05f1987f98353f",
-   "evidence_hash": "c277deb05b1b67fd13d61d273cffee24cb9158c8dadba8ae97d43fc2169f7a13",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [],
-   "publisher_topic": "",
-   "entity_basis": "unresolved"
-  },
-  {
    "entity": "Google",
    "headline": "Mom sues Google, says Gemini urged teen daughter to run away",
    "date": "Fri, 18 Dec 2026",
@@ -870,19 +898,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 2,
     "total": 2
    },
-   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "a83e8b532fadd95ef52e9be0121c7d7f16eb4a09f2b84741ed0194e133d99ffd",
    "evidence_hash": "1080f70d4b2be770e5adc59a41cb94272b564929dc5e8dae3209a62d6dca0668",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [],
    "publisher_topic": "",
    "entity_basis": "unresolved"
@@ -1163,19 +1191,19 @@
    "entity_basis": "unresolved"
   },
   {
-   "entity": "Google DeepMind",
-   "headline": "Bringing real-time security oversight to AI agents",
-   "date": "Tue, 22 Dec 2026",
+   "entity": "OpenAI",
+   "headline": "OpenAI has banned composing music in Codex",
+   "date": "Thu, 24 Dec 2026",
    "topic": "",
    "claim_type": "unclassified",
    "denominator_stated": "?",
    "reviewed": false,
    "sources": [
     {
-     "name": "deepmind.google",
-     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-     "source_type": "vendor-own",
-     "source_tier": 5
+     "name": "reddit.com",
+     "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+     "source_type": "aggregator",
+     "source_tier": 3
     }
    ],
    "rating": "ok",
@@ -1184,30 +1212,258 @@
     "seen": 0,
     "total": 0
    },
-   "label_evidence": "too little text was read: 77 characters, and the board asks for at least 500",
-   "content_hash": "a6db474553801ad352bd2c6f1c3dd2d158dd1c1c6d92ca227b1a1b4b0d6c6740",
-   "evidence_hash": "9674cfa634bed2d6c60d04cccb65947cad5d1bf9137a968fd56f01ca6cff397a",
+   "label_evidence": "article not fetched (robots-disallowed)",
+   "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "evidence_hash": "bd7f46b6d19ecd022b6a45257a79043e176347e06896ab63a1fda00572b0f4d8",
    "label_schema_version": 2,
    "auto_labelled": true,
    "label_source": "machine",
    "mentions": [],
    "publisher_topic": "",
-   "entity_basis": "site"
+   "entity_basis": "headline"
   },
   {
-   "entity": "Google DeepMind",
-   "headline": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "date": "Wed, 16 Dec 2026",
+   "entity": "OpenAI",
+   "headline": "Did OpenAI just ban Codex from composing music through code?",
+   "date": "Thu, 24 Dec 2026",
    "topic": "",
    "claim_type": "unclassified",
-   "denominator_stated": "Y",
+   "denominator_stated": "?",
    "reviewed": false,
    "sources": [
     {
-     "name": "deepmind.google",
-     "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-     "source_type": "vendor-own",
-     "source_tier": 5
+     "name": "reddit.com",
+     "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+     "source_type": "aggregator",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "unassessed",
+   "evidence_coverage": {
+    "seen": 0,
+    "total": 0
+   },
+   "label_evidence": "article not fetched (robots-disallowed)",
+   "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "evidence_hash": "bd7f46b6d19ecd022b6a45257a79043e176347e06896ab63a1fda00572b0f4d8",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "label_source": "machine",
+   "mentions": [],
+   "publisher_topic": "",
+   "entity_basis": "headline"
+  },
+  {
+   "entity": "",
+   "headline": "Inference Cooperative is AI under users' control",
+   "date": "Fri, 25 Dec 2026",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "n/a",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "docs.inference.coop",
+     "url": "https://docs.inference.coop/",
+     "source_type": "other",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "rule",
+   "evidence_coverage": {
+    "seen": 0,
+    "total": 0
+   },
+   "label_evidence": "no figure in 1694 chars of article text",
+   "content_hash": "5ec83e1746c21b598abb8b1032cba7ee0d07167500ce233a4369c2cacac89126",
+   "evidence_hash": "b126f83e46b48731ba941d66f535e6160697712eff8e4d554a5f0dd40ea750c2",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "label_source": "machine",
+   "mentions": [],
+   "publisher_topic": "",
+   "entity_basis": "unresolved"
+  },
+  {
+   "entity": "Anthropic",
+   "headline": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "date": "Fri, 25 Dec 2026",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "N",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "news.ycombinator.com",
+     "url": "https://news.ycombinator.com/item?id=51050528",
+     "source_type": "aggregator",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 87,
+    "total": 87
+   },
+   "label_evidence": "model read all 87 figure-sentence(s); 0 of 87 figure-sentence(s) matched a base cue",
+   "content_hash": "7491a58d0df5f5538a5cc36869aa3c4adcb6e475af3b85c9bf3368b4a4e1ddbf",
+   "evidence_hash": "cc086e17e0712ef83b5190ae9c45173ded111604750b1c581f8e4738075bce7b",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "Anthropic",
+     "count": 19
+    },
+    {
+     "name": "OpenAI",
+     "count": 1
+    },
+    {
+     "name": "Google",
+     "count": 1
+    },
+    {
+     "name": "Microsoft",
+     "count": 1
+    },
+    {
+     "name": "Meta",
+     "count": 1
+    },
+    {
+     "name": "SEC",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "",
+   "entity_basis": "headline"
+  },
+  {
+   "entity": "Anthropic",
+   "headline": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+   "date": "Thu, 24 Dec 2026",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "?",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "rockdesk.io",
+     "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+     "source_type": "other",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "unassessed",
+   "evidence_coverage": {
+    "seen": 0,
+    "total": 0
+   },
+   "label_evidence": "article not fetched (valueerror)",
+   "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "evidence_hash": "bd7f46b6d19ecd022b6a45257a79043e176347e06896ab63a1fda00572b0f4d8",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "label_source": "machine",
+   "mentions": [],
+   "publisher_topic": "",
+   "entity_basis": "headline"
+  },
+  {
+   "entity": "OpenAI",
+   "headline": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "date": "2026-12-24",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "N",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "github.com",
+     "url": "https://github.com/openai/codex/issues/70477",
+     "source_type": "other",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 30,
+    "total": 30
+   },
+   "label_evidence": "model read all 30 figure-sentence(s); 0 of 30 figure-sentence(s) matched a base cue",
+   "content_hash": "b85f6733971ab43a1326455813d7d1e5642a8b8e903360700619a40a871c3fa4",
+   "evidence_hash": "a93f0e35a70e3d9d77e1815f8f6266d6cde70f9005322ec8e23e57a98e39c88b",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "OpenAI",
+     "count": 9
+    },
+    {
+     "name": "Google",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "",
+   "entity_basis": "headline"
+  },
+  {
+   "entity": "",
+   "headline": "Silicon Valley Is Debating Whether AI Should Rule Us",
+   "date": "Thu, 24 Dec 2026",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "?",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "theatlantic.com",
+     "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
+     "source_type": "other",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "unassessed",
+   "evidence_coverage": {
+    "seen": 0,
+    "total": 0
+   },
+   "label_evidence": "article not fetched (http-403)",
+   "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "evidence_hash": "bd7f46b6d19ecd022b6a45257a79043e176347e06896ab63a1fda00572b0f4d8",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "label_source": "machine",
+   "mentions": [],
+   "publisher_topic": "",
+   "entity_basis": "unresolved"
+  },
+  {
+   "entity": "Meta",
+   "headline": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+   "date": "2026-12-24",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "N",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "404media.co",
+     "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+     "source_type": "other",
+     "source_tier": 3
     }
    ],
    "rating": "ok",
@@ -1216,251 +1472,79 @@
     "seen": 6,
     "total": 6
    },
-   "label_evidence": "model read all 6 figure-sentence(s); 2 of 6 figure-sentence(s) matched a base cue",
-   "content_hash": "06454c283822c3bf0c4050f8d6be97ae0007355378a69aee9b90b17498cb326b",
-   "evidence_hash": "4fe9b96fdb8e9fd4ba4cc9a537ec9fac5f0ea75d7f7b66ed99ec8fc7307ecf3f",
+   "label_evidence": "model read all 6 figure-sentence(s); 1 of 6 figure-sentence(s) matched a base cue",
+   "content_hash": "3f3cb64adeb64120951d8b486171321e5a6ec479a3980a8dcb9d1a4675188e17",
+   "evidence_hash": "17d1d109b1b4497add737003d17f94ead367fe77b30ee310a9b01c8f3b29faae",
    "label_schema_version": 2,
    "auto_labelled": true,
    "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
    "mentions": [
     {
+     "name": "Meta",
+     "count": 17
+    }
+   ],
+   "publisher_topic": "",
+   "entity_basis": "headline"
+  },
+  {
+   "entity": "Apple",
+   "headline": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+   "date": "Thu, 24 Dec 2026",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "partial",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "news.ycombinator.com",
+     "url": "https://news.ycombinator.com/item?id=51039208",
+     "source_type": "aggregator",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 238,
+    "total": 238
+   },
+   "label_evidence": "model read all 238 figure-sentence(s); 7 of 238 figure-sentence(s) matched a base cue",
+   "content_hash": "185864cee090cccff423d79ca35a430381bb924708964431d29db92ed08f8113",
+   "evidence_hash": "069ae8f49802a698145b27c60ecb526c7347314ef00acf878e313268451f2b9a",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "OpenAI",
+     "count": 5
+    },
+    {
+     "name": "Anthropic",
+     "count": 5
+    },
+    {
      "name": "Apple",
+     "count": 5
+    },
+    {
+     "name": "Google",
+     "count": 2
+    },
+    {
+     "name": "Amazon",
+     "count": 2
+    },
+    {
+     "name": "Meta",
      "count": 1
     }
    ],
-   "publisher_topic": "None",
-   "entity_basis": "product:Gemini"
-  },
-  {
-   "entity": "Google DeepMind",
-   "headline": "Advancing frontier cyber defense with Gemini Titanium",
-   "date": "Wed, 16 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "Y",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "deepmind.google",
-     "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-     "source_type": "vendor-own",
-     "source_tier": 5
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 21,
-    "total": 21
-   },
-   "label_evidence": "model read all 21 figure-sentence(s); 3 of 21 figure-sentence(s) matched a base cue",
-   "content_hash": "e3621475568565bc28915061374b234add57b9174e53cfa557968840e45a838f",
-   "evidence_hash": "027615e15cddf8f438d42fbc82a4f98839d17254ea6d71a0d6e73ce7919fe362",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_source": "machine",
-   "mentions": [],
-   "publisher_topic": "None",
-   "entity_basis": "product:Gemini"
-  },
-  {
-   "entity": "Google DeepMind",
-   "headline": "Lyria 4: Evolving music generation into co-production",
-   "date": "Tue, 15 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "N",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "deepmind.google",
-     "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-     "source_type": "vendor-own",
-     "source_tier": 5
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 20,
-    "total": 20
-   },
-   "label_evidence": "model read all 20 figure-sentence(s); 0 of 20 figure-sentence(s) matched a base cue",
-   "content_hash": "9852bf7a2a510423d30204a595460db72e91301b7d17c16efb7076a2a7cb647b",
-   "evidence_hash": "cac734f26025d251d6608ac00078e7f83d492582d7427445a4662d22e967604e",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_source": "machine",
-   "mentions": [],
-   "publisher_topic": "None",
-   "entity_basis": "product:Lyria"
-  },
-  {
-   "entity": "Google DeepMind",
-   "headline": "How Gemini 4 is helping scientists accelerate their research",
-   "date": "Tue, 15 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "partial",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "deepmind.google",
-     "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-     "source_type": "vendor-own",
-     "source_tier": 5
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 15,
-    "total": 15
-   },
-   "label_evidence": "model read all 15 figure-sentence(s); 2 of 15 figure-sentence(s) matched a base cue",
-   "content_hash": "8ac9df7d64c7fe00cded1f04a95dca7204416766012618fe5d6187ddbd96fc16",
-   "evidence_hash": "05b32914893077a83cf44e11a4e7c0aabc67a1e4f0d41aaf474ca72baadbde01",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_source": "machine",
-   "mentions": [],
-   "publisher_topic": "None",
-   "entity_basis": "product:Gemini"
-  },
-  {
-   "entity": "Google DeepMind",
-   "headline": "Gemini Decision 2: A frontier decision model",
-   "date": "Tue, 15 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "partial",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "deepmind.google",
-     "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-     "source_type": "vendor-own",
-     "source_tier": 5
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 10,
-    "total": 10
-   },
-   "label_evidence": "model read all 10 figure-sentence(s); 1 of 10 figure-sentence(s) matched a base cue",
-   "content_hash": "623c6515c456e7a8e4ac0868c5078a3a4e0ef9164b54043e135a4eedd585bab4",
-   "evidence_hash": "199080f02783386405dda8d118bf59f5d30b3d7d8f228c3d4cfb70d03656a3b1",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_source": "machine",
-   "mentions": [],
-   "publisher_topic": "None",
-   "entity_basis": "product:Gemini"
-  },
-  {
-   "entity": "Google DeepMind",
-   "headline": "Easing power grid congestion",
-   "date": "Fri, 11 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "partial",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "deepmind.google",
-     "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-     "source_type": "vendor-own",
-     "source_tier": 5
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 3,
-    "total": 3
-   },
-   "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
-   "content_hash": "b3c47aa67270b2d11405c55d04ec04e4d0389566f84b6979ee3bd29dc43d8ae9",
-   "evidence_hash": "28a346e4a8589baade771d4f7305432d1a3dbbc9894005c45a7e2530ad660c16",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_source": "machine",
-   "mentions": [],
    "publisher_topic": "",
-   "entity_basis": "site"
-  },
-  {
-   "entity": "Google DeepMind",
-   "headline": "Accurate, robust transcription for real-world audio",
-   "date": "Thu, 10 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "N",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "deepmind.google",
-     "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-     "source_type": "vendor-own",
-     "source_tier": 5
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 15,
-    "total": 15
-   },
-   "label_evidence": "model read all 15 figure-sentence(s); 1 of 15 figure-sentence(s) matched a base cue",
-   "content_hash": "8174d68ac866e0a192776a8d2a8a6eb804787dcc50b72da8d0045ab71d326583",
-   "evidence_hash": "ca1ce550911f088d83e905a4c536e03eca9cddd07a8d6927140c2c63040cfe94",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_source": "machine",
-   "mentions": [],
-   "publisher_topic": "None",
-   "entity_basis": "site"
-  },
-  {
-   "entity": "Google DeepMind",
-   "headline": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-   "date": "Thu, 10 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "?",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "deepmind.google",
-     "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-     "source_type": "vendor-own",
-     "source_tier": 5
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "unassessed",
-   "evidence_coverage": {
-    "seen": 0,
-    "total": 0
-   },
-   "label_evidence": "too little text was read: 21 characters, and the board asks for at least 500",
-   "content_hash": "90387301cd40462827f007d5a127401749acf2e44e860c4555e07b5e7aa2b511",
-   "evidence_hash": "ed74951cb868bee55689249285a9fa20c88154f4ff438f76862f80dc73eda762",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "label_source": "machine",
-   "mentions": [],
-   "publisher_topic": "",
-   "entity_basis": "site"
+   "entity_basis": "headline"
   },
   {
    "entity": "",
@@ -1773,18 +1857,18 @@
      "source_tier": 2
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "label_evidence": "no figure in 1283 chars of article text",
    "evidence_method": "rule",
    "evidence_coverage": {
     "seen": 0,
     "total": 0
    },
-   "label_evidence": "no figure in 1283 chars of article text",
+   "label_schema_version": 2,
    "content_hash": "b71e3228e6e1c3541d0a2b3a3342a1d3e5ef5de21cbb9497855ad62e4fc292ad",
    "evidence_hash": "832440688ce7e451c7b19a686145d83169da2436acf325634eb5ac05428ce6c3",
-   "label_schema_version": 2,
-   "auto_labelled": true,
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Nvidia",
@@ -1847,18 +1931,18 @@
      "source_tier": 2
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "label_evidence": "no figure in 673 chars of article text",
    "evidence_method": "rule",
    "evidence_coverage": {
     "seen": 0,
     "total": 0
    },
-   "label_evidence": "no figure in 673 chars of article text",
+   "label_schema_version": 2,
    "content_hash": "be7aeddf76968ac7db6e0bd5ef0337894f95e87fc643ff166da7d03b6709a6d4",
    "evidence_hash": "50a41d63cbc21c94e7c1dccb68178adec7d00f9ab8fee23ab80a426e601b7235",
-   "label_schema_version": 2,
-   "auto_labelled": true,
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [],
    "publisher_topic": "",
    "entity_basis": "unresolved"
@@ -1879,18 +1963,18 @@
      "source_tier": 2
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "label_evidence": "no figure in 816 chars of article text",
    "evidence_method": "rule",
    "evidence_coverage": {
     "seen": 0,
     "total": 0
    },
-   "label_evidence": "no figure in 816 chars of article text",
+   "label_schema_version": 2,
    "content_hash": "7b01618609e245d857c8c1ac6b2dfbf14214cca9ca7789fc7f248e2b13259c35",
    "evidence_hash": "4452613926eec5b1f13cb064d74ee9c9fc65f46922a21aee449f65861ac07b09",
-   "label_schema_version": 2,
-   "auto_labelled": true,
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [],
    "publisher_topic": "",
    "entity_basis": "unresolved"
@@ -1911,18 +1995,18 @@
      "source_tier": 2
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "label_evidence": "too little text was read: 438 characters, and the board asks for at least 500",
    "evidence_method": "unassessed",
    "evidence_coverage": {
     "seen": 0,
     "total": 0
    },
-   "label_evidence": "too little text was read: 438 characters, and the board asks for at least 500",
+   "label_schema_version": 2,
    "content_hash": "2f03d54fbecd160a4a061a3971ae8dd2af5064206b98f0cbff536d3a233647fd",
    "evidence_hash": "be8308dd78ca827630843c8633bca75e596c4116ef1696f276e964ebf6f35dc6",
-   "label_schema_version": 2,
-   "auto_labelled": true,
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [],
    "publisher_topic": "",
    "entity_basis": "unresolved"
@@ -2879,19 +2963,19 @@
      "source_tier": 5
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 14 figure-sentence(s); 0 of 14 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 14,
     "total": 14
    },
-   "label_evidence": "model read all 14 figure-sentence(s); 0 of 14 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "c0eed1d19fac4067576df5c6a3809ffe095d171b8c032d28ce13c3852fbfe16f",
    "evidence_hash": "e48957db064755a1d1b9f405422341ba4c0994a53a7361cad078b32b9b6e7b83",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [],
    "publisher_topic": "MIT Sloan",
    "entity_basis": "unresolved"
@@ -3396,19 +3480,19 @@
      "source_tier": 5
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 595 figure-sentence(s); 19 of 595 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 595,
     "total": 595
    },
-   "label_evidence": "model read all 595 figure-sentence(s); 19 of 595 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "f65018435a6186f454248c1c1f7d1ce406802e3722ea27c7cebf0602e92ea673",
    "evidence_hash": "0bd058929f4e9245d5b4e46e3d1cc317ec68871d7f6343fb1a8824c6f7bf6c39",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [],
    "publisher_topic": "",
    "entity_basis": "site"
