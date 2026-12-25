@@ -15,9 +15,9 @@ if str(REPO) not in sys.path:
     sys.path.insert(0, str(REPO))
 
 import board_checks
-import build
 import migrate_regulatory_alerts
 import sovereign_watch
+from page_parts import rules
 
 
 TARGET = {
@@ -158,19 +158,21 @@ class SovereignProvenanceTests(unittest.TestCase):
         migrated = migrate_regulatory_alerts.migrate_records([legacy_record(1)])[0]
         self.assertEqual(migrated["legacy_raw_priority"], 1)
         self.assertIsNone(board_checks.evaluated_alert_priority(migrated))
-        html = build.sovereign_radar_tab([migrated])
-        self.assertIn("Legacy unassessed", html)
-        self.assertIn("Legacy raw priority: P1", html)
-        self.assertIn("human review state not recorded", html)
-        self.assertNotIn("P1 evaluated candidate", html)
+        html = rules([migrated])
+        self.assertIn('data-p="unassessed"', html)
+        self.assertIn("Nobody: unassessed. It is an old record", html)
+        self.assertIn("Its raw priority was 1.", html)
+        self.assertIn("Whether a person reviewed it was not recorded.", html)
+        self.assertNotIn("gave it priority", html)
 
     def test_07_legacy_p5_is_raw_and_unassessed(self):
         migrated = migrate_regulatory_alerts.migrate_records([legacy_record(5)])[0]
         self.assertEqual(migrated["legacy_raw_priority"], 5)
         self.assertIsNone(board_checks.evaluated_alert_priority(migrated))
-        html = build.sovereign_radar_tab([migrated])
-        self.assertIn("Legacy raw priority: P5", html)
-        self.assertNotIn("P5 evaluated candidate", html)
+        html = rules([migrated])
+        self.assertIn("Its raw priority was 5.", html)
+        self.assertIn('data-p="unassessed"', html)
+        self.assertNotIn("gave it priority", html)
 
     def test_08_interruption_after_read_retains_original_bytes(self):
         with tempfile.TemporaryDirectory() as temporary:
@@ -208,10 +210,12 @@ class SovereignProvenanceTests(unittest.TestCase):
 
     def test_10_public_render_does_not_use_queue_as_substantive_priority(self):
         alert = evaluated_record(5, queue=1)
-        html = build.sovereign_radar_tab([alert])
-        self.assertIn("P5 evaluated candidate", html)
-        self.assertIn("Source queue: 1 (processing order only)", html)
-        self.assertNotIn("P1 evaluated candidate", html)
+        html = rules([alert])
+        self.assertIn("An AI model gave it priority 5.", html)
+        self.assertIn('data-p="5"', html)
+        self.assertIn("Its place in the reading queue, 1, only set the order of work.", html)
+        self.assertNotIn("gave it priority 1", html)
+        self.assertNotIn('data-p="1"', html)
 
     def test_11_legacy_or_unassessed_raw_p1_cannot_notify(self):
         legacy = migrate_regulatory_alerts.migrate_records([legacy_record(1, duty=True)])[0]
@@ -266,9 +270,9 @@ class SovereignProvenanceTests(unittest.TestCase):
         alert = evaluated_record(5)
         alert["evaluation_method"] = "administrative-noise-rule"
         alert["model"] = None
-        html = build.sovereign_radar_tab([alert])
-        self.assertIn("P5 deterministic rule", html)
-        self.assertNotIn("P5 evaluated candidate", html)
+        html = rules([alert])
+        self.assertIn("A fixed rule gave it priority 5.", html)
+        self.assertNotIn("An AI model gave it", html)
 
 
 def run_reverse_mutation_probes():

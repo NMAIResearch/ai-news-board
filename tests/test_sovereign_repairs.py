@@ -6,10 +6,10 @@ import unittest
 from unittest.mock import patch
 
 import board_checks
-import build
 import sovereign_intake as intake
 import sovereign_watch as sw
 import test_sovereign_intake as fixtures
+from page_parts import rules
 
 CAPTURE_SOURCE = sw.capture_source
 
@@ -38,7 +38,7 @@ class RepairPipelineTests(unittest.TestCase):
         self.assertEqual(state["source_states"][target["id"]]["last_success"], "2026-10-08")
         self.assertEqual(state["last_pass"]["unhealthy_sources"], [target["id"]])
         self.assertNotIn("last_complete_run", state)
-        page = build.sovereign_radar_tab([], health=state)
+        page = rules([], state)
         self.assertIn("FTC coverage is limited", page)
         self.assertIn("status: incomplete", page)
         self.assertNotIn("fixture unavailable", page)
@@ -82,11 +82,13 @@ class RepairPipelineTests(unittest.TestCase):
         self.assertEqual(record["assessment_coverage"], coverage)
         event = json.loads(sw.ALERTS_LOG.read_text().splitlines()[0])
         self.assertEqual(event["assessment_coverage"], coverage)
-        page = build.sovereign_radar_tab([alert], health=sw.load_store())
+        page = rules([alert], sw.load_store())
         bulletin = next(sw.ALERTS_DIR.glob("*.md")).read_text()
+        self.assertIn("passages, chosen from the opening", page)
+        self.assertIn("counted from 0, without the last one of each range", page)
+        self.assertIn("Coverage: passages only; selected.", bulletin)
+        self.assertIn("zero-based, end-exclusive", bulletin)
         for rendered in (page, bulletin):
-            self.assertIn("Coverage: passages only; selected.", rendered)
-            self.assertIn("zero-based, end-exclusive", rendered)
             self.assertIn(str(coverage["ranges"][0][0]), rendered)
             self.assertIn(alert["source_sha256"], rendered)
         calls = self.model.call_count
@@ -109,7 +111,7 @@ class RepairPipelineTests(unittest.TestCase):
         self.assertEqual(state["last_pass"]["pending_evaluations"], 0)
         self.assertEqual(state["last_pass"]["manual_review_required"], 0)
         self.assertEqual(state["last_pass"]["not_evaluated_by_reason"], {"no AI keyword match": 1})
-        self.assertIn("Not evaluated by reason: no AI keyword match: 1", build.sovereign_radar_tab([alert], health=state))
+        self.assertIn("Not assessed, by reason: no word about AI found: 1", rules([alert], state))
         self.assertTrue(intake.valid_end_state(next(iter(state["document_states"].values()))))
 
     def test_quotes_and_references_must_be_in_a_selected_source_range(self):

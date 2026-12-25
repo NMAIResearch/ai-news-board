@@ -11,10 +11,11 @@ import urllib.error
 from unittest.mock import patch
 
 import board_checks
-import build
+import board_words
 import sovereign_intake as intake
 import sovereign_watch as sw
 import test_sovereign_intake as fixtures
+from page_parts import rules
 
 
 class SettlementTests(unittest.TestCase):
@@ -42,10 +43,10 @@ class SettlementTests(unittest.TestCase):
         self.assertEqual(state['last_pass']['manual_review_required'], 0)
         board_checks.validate_surveillance_store(state)
         reason = self.record()['end_state']['reason']
-        for surface in (build.sovereign_radar_tab(sw.load_alerts(), health=state),
-                        sw.write_alert_bulletin(sw.load_alerts(), state).read_text()):
+        for surface, said in ((rules(sw.load_alerts(), state), board_words.health(reason + ': 1')),
+                              (sw.write_alert_bulletin(sw.load_alerts(), state).read_text(), reason + ': 1')):
             self.assertIn('status: complete', surface)
-            self.assertIn(reason + ': 1', surface)
+            self.assertIn(said, surface)
 
     def test_all_capture_failure_kinds_qualify_and_success_reopens(self):
         errors = [ValueError('source response exceeds byte limit'),
@@ -264,7 +265,7 @@ class SettlementTests(unittest.TestCase):
         self.assertEqual(state['last_run_status'], 'incomplete')
         self.assertEqual(state['last_pass'], {})
         self.assertIn('Failed or limited sources: unverified', intake.run_health_text(state))
-        self.assertIn('status: incomplete', build.sovereign_radar_tab(sw.load_alerts(), health=state))
+        self.assertIn('status: incomplete', rules(sw.load_alerts(), state))
         state['last_run_status'] = 'complete'
         sw.save_store(state)
         with patch.object(sys, 'argv', ['sovereign_watch.py', '--status']), contextlib.redirect_stdout(io.StringIO()) as out:

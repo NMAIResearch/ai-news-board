@@ -1,114 +1,101 @@
-"""Execute the generated filter script in Node with a minimal DOM fixture."""
-
-import json
-from html.parser import HTMLParser
-from pathlib import Path
-import re
-import shutil
-import subprocess
+"""Finding on the real page with its real script: topics, classes, conflicts and the search over every place."""
 import unittest
 
 import build
-from test_landing_alignment import render_page
+from page_parts import NODE, in_browser, place, render_page
+
+DOMAINS = {"Models": {"models"}, "Power and chips": {"power_demand", "energy_forecast", "chips"}, "Law and policy": {"regulation"},
+           "Work and cost": {"work_automation", "code_automation", "cost"}}
 
 
-DOM_RUNNER = Path(__file__).with_name('filter_dom.js')
-DOM_CLASSES = {'f-topic', 'f-tier', 'filter-chip', 'card', 'dayhead'}
-
-
-class FilterNodes(HTMLParser):
-    def __init__(self):
-        super().__init__()
-        self.nodes = []
-
-    def handle_starttag(self, tag, attrs):
-        attrs = dict(attrs)
-        if DOM_CLASSES.intersection(attrs.get('class', '').split()) or attrs.get('id') in {
-                'q', 'count', 'conflictonly', 'tiertoggle', 'feed-empty'}:
-            self.nodes.append(attrs)
-
-
-def execute_filters(page, nodes=None):
-    if nodes is None:
-        parser = FilterNodes(); parser.feed(page); nodes = parser.nodes
-    script = re.search(r"\(function\(\)\{\s*var q=document.getElementById\('q'\);.*?\}\)\(\);", page, re.S).group()
-    result = subprocess.run(['node', str(DOM_RUNNER)], input=json.dumps({'script': script, 'nodes': nodes}),
-                            text=True, capture_output=True, check=True, timeout=10)
-    return json.loads(result.stdout), nodes
-
-
-@unittest.skipUnless(shutil.which('node'), 'Node.js is required to run the filter script')
+@unittest.skipUnless(NODE, "Node.js is required to run the filter script")
 class NewsFilterTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.page = render_page()
-        cls.output, cls.nodes = execute_filters(cls.page)
-        cls.cards = [a for a in cls.nodes if 'card' in a.get('class', '').split()]
+        cls.seen = in_browser(cls.page, """
+const rows = all('#news .n'), now = () => rows.flatMap((r, i) => r.hidden ? [] : [i]), out = {}, older = one('.older') || {open: null};
+const days = () => shown('#news .day').length, box = i => { id(i).checked = !id(i).checked; id(i).fire('change'); };
+out.rows = rows.map(r => [r.getAttribute('data-t').split(' ').filter(Boolean), r.getAttribute('data-k'), r.hasAttribute('data-c')]);
+out.older = rows.flatMap((r, i) => older.open !== null && older.contains(r) ? [i] : []);
+out.start = [now(), id('count').textContent, older.open, days()];
+out.topics = {}; for (const b of all('[data-topics]')) { b.click(); out.topics[b.textContent] = [now(), older.open, id('count').textContent, days()]; }
+all('[data-topics]')[0].click(); out.back = [now(), older.open, id('count').textContent];
+box('conflictonly'); out.conflicts = now(); box('conflictonly');
+out.kinds = {}; for (const b of all('.f-kind')) { b.checked = false; b.fire('change'); out.kinds[b.value] = now(); b.checked = true; b.fire('change'); }
+all('.f-kind').forEach(b => { b.checked = false; b.fire('change'); }); out.noKind = now(); all('.f-kind').forEach(b => { b.checked = true; b.fire('change'); });
+id('topic').value = 'none'; id('topic').fire('change'); out.untagged = now(); id('topic').value = ''; id('topic').fire('change');
+type('no such words anywhere'); out.empty = [now(), id('feed-empty').hidden, days(), all('.places span').map(x => x.textContent)];
+type('OpenAI'); out.search = [now(), all('.places span').map(x => x.textContent), shown('#models tbody tr').length, shown('#more .find,#more .watch-row,#more .watch-record').length];
+type(''); out.reset = [now(), all('.places span').map(x => x.textContent), older.open]; return out;""")
+        cls.everyone = list(range(len(cls.seen["rows"])))
 
-    def test_domain_buttons_match_sidebar_topic_identifiers(self):
-        domains = {'models': {'models'}, 'hardware': {'power_demand', 'energy_forecast', 'chips'},
-                   'regulation': {'regulation'}, 'labour': {'work_automation', 'code_automation', 'cost'}}
-        for domain, topics in domains.items():
-            expected = [i for i, c in enumerate(self.cards) if topics.intersection(c['data-topics'].split())]
-            self.assertEqual(self.output['domains'][domain]['shown'], expected, domain)
-            self.assertEqual(self.output['domains'][domain]['query'], '')
-        self.assertEqual(self.output['domains']['all']['shown'], list(range(len(self.cards))))
-        self.assertEqual(self.output['reset'], list(range(len(self.cards))))
-        self.assertGreater(len(self.output['domains']['hardware']['shown']), 0)
-        self.assertGreater(len(self.output['domains']['labour']['shown']), 0)
+    def test_topic_buttons_show_exactly_the_items_of_their_topics(self):
+        for name, topics in DOMAINS.items():
+            expected = [i for i, (has, _, _) in enumerate(self.seen["rows"]) if topics & set(has)]
+            shown, older_open, count, _ = self.seen["topics"][name]
+            self.assertEqual(shown, expected, name)
+            self.assertEqual(count, f"{len(expected)} of {len(self.everyone)} items")
+            if self.seen["older"]:                                  # a hit in the older news must not hide in a closed fold
+                self.assertEqual(older_open, bool(set(expected) & set(self.seen["older"])), name)
+        self.assertEqual(self.seen["topics"]["All"][0], self.everyone)
+        self.assertGreater(len(self.seen["topics"]["Power and chips"][0]), 0)
+        self.assertGreater(len(self.seen["topics"]["Work and cost"][0]), 0)
 
-    def test_empty_result_is_visible_and_empty_day_headings_are_hidden(self):
-        self.assertEqual(self.output['empty']['shown'], [])
-        self.assertTrue(self.output['empty']['messageVisible'])
-        self.assertEqual(self.output['empty']['visibleHeadings'], 0)
-        self.assertIn('No items match these filters.', self.page)
-        self.assertIn('id="feed-empty" role="status"', self.page)
+    def test_the_page_opens_with_everything_and_comes_back_to_it(self):
+        self.assertEqual(self.seen["start"][:2], [self.everyone, ""])
+        self.assertEqual([self.seen["back"][0], self.seen["back"][2]], [self.everyone, ""])
+        self.assertFalse(self.seen["start"][2] or self.seen["back"][1])
+        self.assertEqual(self.seen["reset"][0], self.everyone)
+        self.assertFalse(self.seen["reset"][2])
+
+    def test_a_topic_means_the_stored_topic_not_a_word_in_the_text(self):
+        untagged = [i for i, (has, _, _) in enumerate(self.seen["rows"]) if not has]
+        self.assertEqual(self.seen["untagged"], untagged)
+        for name in DOMAINS:
+            self.assertFalse(set(untagged) & set(self.seen["topics"][name][0]))
+
+    def test_classes_are_taken_away_one_by_one(self):
+        self.assertEqual(self.seen["noKind"], [])
+        for kind, shown in self.seen["kinds"].items():
+            self.assertEqual(shown, [i for i, (_, k, _) in enumerate(self.seen["rows"]) if k != kind], kind)
+
+    def test_empty_result_is_visible_and_empty_days_are_hidden(self):
+        self.assertEqual(self.seen["empty"], [[], False, 0, ["0", "0", "0", "0"]])
+        self.assertIn("No items match these filters.", self.page)
+        self.assertIn('id="feed-empty" class="empty" hidden', self.page)
 
     def test_conflict_filter_uses_disclosures_and_restores_other_records(self):
-        expected = [i for i, c in enumerate(self.cards) if c.get('data-conflict') == '1']
+        expected = [i for i, (_, _, conflict) in enumerate(self.seen["rows"]) if conflict]
         self.assertGreater(len(expected), 0)
-        self.assertLess(len(expected), len(self.cards))
-        self.assertEqual(self.output['conflicts'], expected)
-        self.assertIn('Registry disclosure for OpenAI:', self.page)
-        self.assertIn('Registry disclosure for Anthropic:', self.page)
+        self.assertLess(len(expected), len(self.everyone))
+        self.assertEqual(self.seen["conflicts"], expected)
+        rows = place(self.page, "news").split('<li class="n"')[1:]
+        self.assertEqual([i for i, row in enumerate(rows) if "<dt>Conflict</dt>" in row or "<dt>Board's own link</dt>" in row], expected)
 
-    def test_domains_do_not_match_words_on_unrelated_cards(self):
-        nodes = [{'id': 'q'}, {'id': 'count'}, {'id': 'conflictonly'}, {'id': 'feed-empty', 'hidden': None}]
-        nodes += [{'class': 'filter-chip', 'data-chip': c} for c in ('all', 'models', 'hardware', 'regulation', 'labour')]
-        nodes += [{'class': 'f-topic', 'value': c, 'checked': None} for c in ('models', 'power_demand', 'chips', 'cost', 'regulation', '')]
-        nodes += [{'class': 'f-tier', 'value': '5', 'checked': None}, {'class': 'dayhead'}]
-        nodes += [{'class': 'card', 'data-topics': topic, 'data-search': words, 'data-tiers': '5'} for topic, words in (
-            ('', 'model energy regulation cost'), ('models', 'unrelated text'), ('chips', 'unrelated text'),
-            ('power_demand', 'unrelated text'), ('cost', 'unrelated text'), ('regulation', 'unrelated text'))]
-        out, _ = execute_filters(self.page, nodes)
-        for domain, expected in {'models': [1], 'hardware': [2, 3], 'labour': [4], 'regulation': [5]}.items():
-            self.assertEqual(out['domains'][domain]['shown'], expected)
-        self.assertEqual(out['conflicts'], [])
+    def test_the_search_counts_its_hits_in_every_place(self):
+        rows, counts, models, more = self.seen["search"]
+        self.assertEqual(int(counts[0]), len(rows))
+        self.assertEqual(int(counts[2]), models)
+        self.assertEqual(int(counts[3]), more)
+        self.assertEqual(self.seen["reset"][1][:3], [str(len(self.everyone)), *self.seen["reset"][1][1:3]])
 
-    def test_registry_matching_requires_a_recorded_subject_or_publisher(self):
-        tier = {'entities': [{'entity': 'Example', 'coi': True, 'basis': 'Recorded stake'},
-                             {'entity': 'Another', 'coi': False, 'basis': 'No disclosure'},
-                             {'entity': 'Assistant', 'coi': True, 'self': True, 'basis': 'Maker'}]}
+    def test_the_page_without_classes_still_finds(self):
+        seen = in_browser(render_page(True), """const n = shown('#news .n').length; all('[data-topics]')[1].click(); return [n, shown('#news .n').length, all('.f-kind').length];""")
+        self.assertEqual(seen, [len(self.everyone), len(self.seen["topics"]["Models"][0]), 0])
+
+
+class CompanyTests(unittest.TestCase):
+    def test_a_company_counts_only_as_recorded_subject_or_as_publisher(self):
         orgs = {'site_org': {'example.test': 'Example'}}
         for item in ({'entity': 'Example'}, {'sources': [{'url': 'https://example.test/post'}]},
                      {'sources': [{'url': 'https://news.example.test/post'}]}):
-            self.assertEqual(build.registry_conflicts(item, tier, orgs), ['Registry disclosure for Example: Recorded stake'])
-        for item in ({'entity': 'Another'}, {'entity': 'Assistant'}, {'headline': 'Example model'},
+            self.assertEqual(build.companies_of(item, orgs), ['Example'])
+        for item in ({'entity': ''}, {'headline': 'Example model'}, {'mentions': [{'name': 'Example'}]},
                      {'sources': [{'url': 'https://example.test.evil.test/post'}]},
                      {'sources': [{'url': 'https://evil-example.test/post'}]},
                      {'sources': [{'url': 'https://[invalid'}]}):
-            self.assertEqual(build.registry_conflicts(item, tier, orgs), [])
-
-    def test_logo_uses_both_assets_and_keeps_accessible_home_link_and_accent(self):
-        css = build.LANDING_ALIGNMENT_CSS
-        for theme in ('light', 'dark'):
-            self.assertIn(f'https://nmairesearch.com/brand/header-nmai-research-{theme}.svg', css)
-        self.assertIn(':root[data-theme="dark"] .brand', css)
-        self.assertIn(':root:not([data-theme="light"]) .brand', css)
-        self.assertIn('@media(forced-colors:active)', css)
-        self.assertIn('width:211px;height:36px', css)
-        self.assertIn('<a class="brand" href="https://nmairesearch.com/">NMAI Research</a>', self.page)
-        self.assertIn('.site-nav a[aria-current]{color:var(--accent);border-bottom:2px solid var(--accent)}', css)
+            self.assertEqual(build.companies_of(item, orgs), [])
 
 
 if __name__ == '__main__':

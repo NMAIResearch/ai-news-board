@@ -389,6 +389,34 @@ def validate_tier_contract(tier_map):
     return len(tier_map.get("source_types", {}))
 
 
+# The files behind single parts of the page. Without one of them the page stands and the part says that it is not available today.
+SHELF_STORES = {"feed_items.json": "News", "releases.json": "Models, and Sound and film models", "data/regulatory_alerts.json": "Rules",
+                "data/market.json": "Market quotes", "data/trend_alerts.json": "Search and market signals", "harnesses.json": "AI coding tools",
+                "registers.json": "Dated archive: registers", "upcoming_models.json": "Dated archive: announced models",
+                "gov_conflict.json": "Dated archive: government stakes"}
+
+
+def missing_stores(root):
+    """The stores that are not there or hold nothing, each with the part of the page that goes without."""
+    missing = {}
+    for name, part in SHELF_STORES.items():
+        try:
+            held = (pathlib.Path(root) / name).read_text(encoding="utf-8").strip()
+        except FileNotFoundError:
+            held = ""
+        if held in ("", "{}", "[]", "null"):
+            missing[name] = part
+    return missing
+
+
+def report_missing_stores(root):
+    """One line for the evening's record. It does not stop the page: the part itself says it too."""
+    missing = missing_stores(root)
+    if missing:
+        print("NOT AVAILABLE TODAY: " + "; ".join(f"{part} ({name})" for name, part in missing.items()))
+    return missing
+
+
 def validate_harnesses(data):
     """Validate the source-separated harness landscape and its provenance."""
     if not isinstance(data, dict) or data.get("schema_version") != HARNESS_SCHEMA_VERSION:
@@ -484,8 +512,10 @@ def main():
     tier_map = json.loads((root / "tier_map.json").read_text(encoding="utf-8"))
     tier_count = validate_tier_contract(tier_map)
 
-    harnesses = json.loads((root / "harnesses.json").read_text(encoding="utf-8"))
-    harness_count = validate_harnesses(harnesses)
+    missing = report_missing_stores(root)
+    harness_count = 0
+    if "harnesses.json" not in missing:
+        harness_count = validate_harnesses(json.loads((root / "harnesses.json").read_text(encoding="utf-8")))
 
     alert_count = 0
     store_path = root / "data" / "surveillance_store.json"

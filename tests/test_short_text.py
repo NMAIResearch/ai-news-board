@@ -1,10 +1,12 @@
 """A few captured words are not a read article: no finding may rest on them."""
 import unittest
 
+import board_words
 import build
 import label_items as labels
 from board_checks import (MIN_ARTICLE_CHARS, BoardIntegrityError, has_readable_article,
                           unreadable_reason, validate_board)
+from page_parts import news_row
 
 
 def record(chars, spans=()):
@@ -43,28 +45,31 @@ class ShortTextTests(unittest.TestCase):
     def test_the_card_says_that_too_little_was_read(self):
         marked = item()
         labels.mark_unreadable(marked, record(77))
-        card = build.item_card(marked, {}, spans={"https://press.example/a": record(77)})
-        self.assertIn("Numbers: not assessed, too little text was read", card)
-        self.assertNotIn("none found", card)
-        self.assertIn("Links not checked", card)
-        self.assertNotIn("No cited source found", card)
+        card = news_row(marked, spans={"https://press.example/a": record(77)})
+        self.assertIn("<dt>Numbers</dt><dd>Not assessed. <small>Too little text was read: 77 characters, and the board asks for at least 500.", card)
+        self.assertNotIn("No numbers found", card)
+        self.assertIn("Not checked: ", card)
+        self.assertNotIn("No link to another story on this board found", card)
 
     def test_links_are_called_unchecked_unless_the_article_itself_was_searched(self):
         for rec, checked in ((record(800), True), (dict(record(800), links_scope="main"), False),
                              (dict(record(800), fetch="http-403"), False)):
-            card = build.item_card(item(), {}, spans={"https://press.example/a": rec})
-            self.assertEqual("No cited source found" in card, checked)
-            self.assertEqual("Links not checked" in card, not checked)
+            card = news_row(item(), spans={"https://press.example/a": rec})
+            self.assertEqual("No link to another story on this board found" in card, checked)
+            self.assertEqual("Not checked: " in card, not checked)
 
     def test_the_reason_for_unchecked_links_agrees_with_the_drawer_beneath_it(self):
-        for rec, reason, drawer in (
-                (None, "no copy of the article is stored.", "no stored article"),
-                (dict(record(800), fetch="http-403"), "the article was not fetched.", "article not fetched (http-403)"),
-                (dict(record(0), fetch="timeout"), "the article was not fetched.", "article not fetched (timeout)"),
-                (record(77), "too little of the article was read.", "too little text was read: 77 characters")):
+        for rec, reason, drawer, said in (
+                (None, "no copy of the article is stored.", "no stored article", "No copy of the article is stored."),
+                (dict(record(800), fetch="http-403"), "the article was not fetched.", "article not fetched (http-403)",
+                 "The article could not be fetched (http-403)."),
+                (dict(record(0), fetch="timeout"), "the article was not fetched.", "article not fetched (timeout)",
+                 "The article could not be fetched (timeout)."),
+                (record(77), "too little of the article was read.", "too little text was read: 77 characters", "Too little text was read: 77 characters")):
             with self.subTest(reason=drawer):
                 self.assertEqual(build.links_unchecked(rec), reason)
                 self.assertIn(drawer, unreadable_reason(rec))
+                self.assertIn(said, board_words.label_evidence({"label_evidence": unreadable_reason(rec)}))
 
 
 if __name__ == "__main__":

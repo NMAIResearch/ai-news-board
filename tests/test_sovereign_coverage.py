@@ -11,11 +11,11 @@ import urllib.error
 from unittest.mock import patch
 
 import board_checks
-import build
 import daily_publish
 import sovereign_intake as intake
 import sovereign_watch as sw
 import test_sovereign_intake as fixtures
+from page_parts import rules, text as words_of
 
 
 class CoverageTests(unittest.TestCase):
@@ -109,8 +109,11 @@ class StateTests(unittest.TestCase):
         coverage = alert["assessment_coverage"]
         self.assertEqual((coverage["scope"], coverage["selection_status"], coverage["ranges"]), ("unassessed", "not assessed", []))
         self.assertEqual((coverage["passages_read"], coverage["passages_left"]), (0, 1))
-        for output in (build.sovereign_radar_tab([alert], health=sw.load_store()),
-                       next(sw.ALERTS_DIR.glob("*.md")).read_text(), intake.coverage_text(alert)):
+        page = words_of(rules([alert], sw.load_store()))
+        self.assertIn("Nobody: unassessed, because model timeout.", page)
+        self.assertIn("Nothing: 0 passages read, 1 left.", page)
+        self.assertNotIn("The whole text", page)
+        for output in (next(sw.ALERTS_DIR.glob("*.md")).read_text(), intake.coverage_text(alert)):
             self.assertIn("Coverage: unassessed; not assessed", output)
             self.assertIn("model timeout", output)
             self.assertIn("Passages read: 0; left: 1", output)
@@ -145,9 +148,9 @@ class StateTests(unittest.TestCase):
         self.assertTrue(intake.valid_end_state(self.record()))
         self.assertEqual(sw.load_store()["last_pass"]["not_evaluated_by_reason"], {"source HTTP status 403": 1})
         self.model.assert_not_called()
-        page = build.sovereign_radar_tab([], health=sw.load_store())
+        page = rules([], sw.load_store())
         self.assertIn("status: complete", page)
-        self.assertIn("Not evaluated by reason: source HTTP status 403: 1", page)
+        self.assertIn("Not assessed, by reason: source HTTP status 403: 1", page)
         captures = self.capture.call_count
         for _ in range(intake.END_STATE_RECHECK_RUNS - 1):
             self.run_pass()
@@ -301,7 +304,7 @@ class StateTests(unittest.TestCase):
                     self.run_pass()
                 state = sw.load_store()
                 self.assertEqual(state["last_run_status"], "incomplete")
-                page = build.sovereign_radar_tab([], health=state)
+                page = rules([], state)
                 for phrase in ("US FTC: limited", "FTC coverage is limited", "Last success: 2026-10-08"):
                     self.assertIn(phrase, page)
             self.fetch.return_value = fixtures.feed(1)
@@ -317,7 +320,7 @@ class StateTests(unittest.TestCase):
             state["last_pass"].update(changes)
             with self.subTest(changes=changes), self.assertRaises(board_checks.BoardIntegrityError):
                 board_checks.validate_surveillance_store(state)
-            self.assertIn("status: incomplete", build.sovereign_radar_tab([], health=state))
+            self.assertIn("status: incomplete", rules([], state))
             sw.save_store(state)
             with patch.object(daily_publish, "REPO", self.root), self.assertRaises(daily_publish.PublishError):
                 (self.data / "surveillance_store.json").write_text(json.dumps(state))
@@ -359,19 +362,24 @@ class StateTests(unittest.TestCase):
         self.run_pass()
         alert = sw.load_alerts()[0]
         alert.update(summary="First.\n\n<!-- hidden | <img src=x>", statutory_reference="Section [1] | Part *2*")
-        page = build.sovereign_radar_tab([alert], health=sw.load_store())
-        card = page.split('class="radar-card"', 1)[1]
+        page = rules([alert], sw.load_store())
+        card = page.split('<li class="r"', 1)[1]
         bulletin = sw.write_alert_bulletin([alert], sw.load_store()).read_text()
         coverage = alert["assessment_coverage"]
         self.assertGreater(len(coverage["ranges"]), 1)
-        for output in (card, html.unescape(bulletin)):
-            self.assertIn("Coverage: passages only; selected.", output)
-            self.assertNotIn("historical snippet", output)
-            self.assertIn(f"Passages read: {coverage['passages_read']}; left: {coverage['passages_left']}", output)
-            self.assertIn(f"extracted text length: {len(text)}.", output)
+        read, left = coverage["passages_read"], coverage["passages_left"]
+        self.assertIn(f"{read} of {read + left} passages, chosen from the opening", card)
+        self.assertIn(f"The text has {len(text):,} characters; what was left out is unassessed.", card)
+        self.assertNotIn("only a snippet", card)
+        listed = html.unescape(bulletin)
+        self.assertIn("Coverage: passages only; selected.", listed)
+        self.assertNotIn("historical snippet", listed)
+        self.assertIn(f"Passages read: {read}; left: {left}", listed)
+        self.assertIn(f"extracted text length: {len(text)}.", listed)
+        for output in (card, listed):
             for start, end in coverage["ranges"]:
                 self.assertIn(f"[{start}, {end})", output)
-            for value in (alert["source_sha256"], alert["source_text_sha256"], coverage["selected_text_sha256"], str(len(text))):
+            for value in (alert["source_sha256"], alert["source_text_sha256"], coverage["selected_text_sha256"]):
                 self.assertIn(value, output)
         self.assertIn("omitted text is unassessed", page)
         self.assertIn("Captured source", card)
@@ -386,11 +394,11 @@ class StateTests(unittest.TestCase):
     def test_extracted_text_card_has_its_own_scope_and_equal_hashes(self):
         self.run_pass()
         alert = sw.load_alerts()[0]
-        card = build.sovereign_radar_tab([alert], health=sw.load_store()).split('class="radar-card"', 1)[1]
-        self.assertIn("Coverage: extracted text; selected.", card)
+        card = rules([alert], sw.load_store()).split('<li class="r"', 1)[1]
+        self.assertIn(f"The whole text that was taken from the page, {alert['assessment_coverage']['text_chars']:,} characters.", card)
         self.assertEqual(alert["assessment_coverage"]["selected_text_sha256"], alert["source_text_sha256"])
-        self.assertNotIn("Coverage: full text", card)
-        self.assertIn("Passages read: 1; left: 0", card)
+        self.assertNotIn("passages, chosen from", card)
+        self.assertIn(f"of its text and of the part read {alert['source_text_sha256']}", card)
 
 
 class ConfigurationTests(unittest.TestCase):

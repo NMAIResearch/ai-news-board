@@ -11,7 +11,7 @@ Method changes and defects found, dated: [CHANGELOG.md](CHANGELOG.md)
 
 Figures are quoted word for word from the article, with their position recorded. Every machine
 label states its method, how much it covered, a content hash and a schema version, and no person
-has checked it unless the card says so.
+has checked it unless its details say so.
 
 AI disclosure: AI models assisted with parts of this project. Machine and human evidence
 methods are identified separately. The models and their conflicts are named below.
@@ -64,7 +64,7 @@ Warning: **Never `git push --force`.** It deletes CI's market commits.
 
 **Check it went live:**
 
-    curl -s https://nmairesearch.github.io/ai-news-board/ | grep -oE 'Page built</span> <strong[^>]*>[^<]*'
+    curl -s https://nmairesearch.github.io/ai-news-board/ | grep -oE 'Page built [^<]*'
 
 The line ends in the date and time the live page was built.
 
@@ -187,8 +187,8 @@ Schema-versioned Sovereign Watch records keep these fields separate:
 - `reviewed`: the human review state. Automated paths set it only to `false`.
 - `legacy_raw_priority`: the retained historical value where evaluation provenance was absent.
 
-Legacy records with no stored method render as `Legacy unassessed`. Their raw priority remains
-visible but does not control the evaluated-priority badge, bulletin treatment or notification
+Legacy records with no stored method say so in their details ("Nobody: unassessed. It is an old record"). Their raw
+priority remains visible but does not control the priority in the line, bulletin treatment or notification
 eligibility. A missing historical `reviewed` field is labelled as not recorded rather than being
 converted to a human decision. Notifications require an evaluated local-model P1 or P2, an
 explicit model identity and the duty-shift predicate.
@@ -224,9 +224,9 @@ deterministic label rules and leaves unresolved items unassessed. It skips the m
 **aborts rather than leaving a stale `index.html`** if the build raises. It never runs
 `--plain`, never commits and never pushes.
 
-The right-rail Sources panel is generated from primary links extracted from current article
+The shelf "Documents the news links to" under More is generated from primary links extracted from current article
 elements in `article_evidence.json`. It does not run a separate general paper or dataset search.
-Each row retains the originating article headline, and the panel states that link presence alone
+Each row retains the originating article headline, and the shelf states that link presence alone
 does not establish support for that headline.
 
 The step list below is what `refresh.sh` runs, and a test compares the two. Keep it for reading a
@@ -286,8 +286,8 @@ committing.** To check whether the current file is plain:
 
     grep -c 'body class="plainmode"' index.html    # 1 = plain, 0 = source-tiered
 
-`--plain` removes source-tier colours, the source-class key and the tier registry. The other
-axes, including figure provenance, track record and research-context links, are unaffected.
+`--plain` removes the marks, the class filter, the key of the marks and the tier registry; the kind of a source stays as a
+word. The other axes, including figure provenance, track record and research-context links, are unaffected.
 
 ### Manual publishing and upstream reconciliation
 
@@ -350,7 +350,7 @@ existing scripts. On 11 August 2026, Gemma 4 12B returned valid structured outpu
 single-item requests, N=6, in 9-60 seconds each. This measures output compliance and speed,
 not label accuracy.
 
-**No machine pass ever sets `reviewed = true`.** Machine provenance is visible per card, and a
+**No machine pass ever sets `reviewed = true`.** Machine provenance is visible in the details of each item, and a
 machine label is never overwritten onto a human one.
 
 ### `claim_type` was retired, not fixed (2026-07-31)
@@ -386,16 +386,52 @@ from quoted spans, which is checkable rather than voted on. Provenance travels o
 itself instead. The retired implementation was removed from the working tree and remains
 recoverable from Git history.
 
+## How the page is made
+
+`build.py` reads and checks the data files. `board_page.py` turns them into HTML, `board_words.py` says the stored phrases in
+plain words, and `board_page.css` and `board_page.js` are put into `index.html`, which stands alone. Standard library only.
+
+One kind of row serves the whole page: a line says what is new, and the details behind it say how solid it is. There are four
+places, each with an address of its own: `#news`, `#rules`, `#models` and `#more`. With the script one place shows at a time;
+without it all four stand one below the other. The older addresses (`#method`, `#tab-radar`, `#tab-reference`,
+`#tab-harnesses`, `#watch-...`) go on working.
+
+One search and one set of filters cover all four places. The number beside a place counts what it shows for the search, and
+a shelf with a hit opens. When the open place has nothing, one line says so and links the places that have something.
+
+**A missing data file does not hide its part.** The part says "not available today" on the page, and `board_checks.py` prints
+one line with every such part (`NOT AVAILABLE TODAY: ...`) for the evening's record. `SHELF_STORES` in `board_checks.py` holds
+the list. A missing style or script stops the build, because no page can stand without them.
+
+The stores keep their exact phrases. A phrase for which `board_words.py` has no plain words is shown as it is stored, so a
+store that learns a new one loses nothing on the page.
+
+`404.html` is a copy of the main site's page for broken addresses. GitHub shows it for every wrong address below
+`/ai-news-board/`. When the main site changes its page, copy it again.
+
 ## What each item shows
 
-- **Source chips** labelled with publisher class and source tier. The aggregate source mix is
-  shown once under Method.
+In the line:
+
+- **The mark of the source**, a shape and a word: official record, research, press, tool or data seller, company itself or
+  press office. It stands for the source class, 1 to 5. The aggregate source mix is shown once under "How it works".
+- **Source and entity**, or the companies the article mentions when no entity was resolved.
+- **At most one further sign**, and only when it changes how to read the headline: a caution in the track record, an outlet that
+  reports on its owner, or a share, a multiple or a sum in the headline when the article gives nothing to compare it with.
+
+In the details:
+
 - **denominator_stated**, Y / partial / N / n-a / unassessed, with method and complete-span
-  coverage. The card says it in words, for example "Numbers: nothing to compare them with".
-- **Entity**, with the route that resolved it, or blank.
-- **Citation chain**, whether the article links to the primary document it describes. The
+  coverage. The details say it in words, for example "The article gives nothing to compare its numbers with", and say who set
+  the label. When a model gave no usable label they say why in one sentence: it failed, it answered with a label that does
+  not exist, or it was not asked.
+- **Citation chain**, whether the article links to another story on the board. The
   label is "cites", never "restates": absence of a link is not evidence that reporting is
   second-hand.
+- **Owner, share price, topics** and who speaks, where there is a record.
+- **Board's own link**: a model of this company helped to make the board (Anthropic, OpenAI, Google). The filter "With a
+  disclosed conflict" means this and the conflicts recorded for a single source.
+- **Interest of the subject**: what a firm of source class 5 sells, in the words of `tier_map.json`, for every such firm alike.
 - **Research-context links**, typed as portfolio syntheses or article-linked primaries. Topics may be
   plural and require headline or publisher-tag evidence. Article spans can strengthen a topic
   but cannot create one alone. An automatic portfolio anchor also requires headline evidence
@@ -431,7 +467,7 @@ including this one.
 
 ## Harness landscape
 
-The Harness landscape tab points to four public sources, N = 4, and keeps their questions
+The Harness landscape under More points to four public sources, N = 4, and keeps their questions
 separate:
 
 - OpenLabor records attributed OpenRouter token, request and model-share activity.
@@ -452,7 +488,7 @@ types, missing evidence boundaries, a board-authored rank and an unpinned PLAG I
 
 ## Search and market signals
 
-The right-rail `Search & market` panel combines three streams from `trend_monitor.py`: Google
+The shelf "Search and market signals" under More combines three streams from `trend_monitor.py`: Google
 Trends RSS search spikes for US and GB, Google News Search RSS clusters across the seven published
 research topics, and symmetrical market anomalies from `data/market.json`. Search or price
 movement is a lead for inspection, not evidence that a claim is true or that a news item caused a
@@ -485,11 +521,11 @@ forward by row id across regenerations, so a machine refresh cannot blow away hu
 
 ## Market context
 
-A header strip and a per-item chip give the price context for an announced-against-delivered
+A shelf under More and a line in the fold of an item give the price context for an announced-against-delivered
 claim. The board **states the move and the window, and stops**: it never says an item caused a
 move, never ranks a company and never implies a trade. A tier-5 source can be right while the
-stock falls. An entity that is privately held (OpenAI, Anthropic, xAI) gets an explicit **"no
-listed security"** rather than a blank, because the absence of a market check is itself a
+stock falls. An entity that is privately held (OpenAI, Anthropic, xAI) gets an explicit **"Not on
+a stock exchange"** rather than a blank, because the absence of a market check is itself a
 finding under this board's method.
 
 `ticker_map.json` is contestable in the same way as `tier_map.json`: a ticker is an observable
@@ -511,8 +547,8 @@ So the reachable China names (Alibaba, Baidu, Tencent, Xiaomi, Kingsoft Cloud) a
 and cloud companies, **not** the domestic chipmakers: SMIC, Hua Hong and Cambricon cannot be
 shown, and neither can Samsung or SK Hynix. Reading the visible China names as coverage of
 Chinese AI hardware would be a denominator error of the kind this board flags elsewhere.
-Those entities therefore render **"listed, not covered here"**, a third state kept distinct
-from "no listed security", because one is a fact about the company and the other is a limit
+Those entities therefore render **"Listed, but not covered here"**, a third state kept distinct
+from "Not on a stock exchange", because one is a fact about the company and the other is a limit
 of this data tier. OTC ADRs (Infineon, Schneider, Siemens, Tencent, Xiaomi) are thinly traded
 and can lag their home listing, which is noted on each. Yahoo Finance and Stooq were both
 tested on 2026-07-25 and are unusable: Yahoo returns 429 and blocks browser CORS, Stooq now
@@ -531,7 +567,7 @@ The public board takes BROAD AI news (RSS). It does not run through any personal
 watchlist: a topic watchlist is the right tool for private lead-hunting, but on a public page
 it would bias which AI news appears. What it does reuse is a local source-ratings file, which
 rates *who a source is* rather than the topic, so it is neutral. Source class and track record (from `sources.md`) remain
-separate, so past accuracy is not confused with publisher type. A card shows only a caution, with its reason.
+separate, so past accuracy is not confused with publisher type. An item shows only a caution, with its reason.
 `watch_routine.py` is left untouched; `apply_ratings.py` is a separate read-only adapter over
 `sources.md`.
 
@@ -548,7 +584,7 @@ Source tier classifies the publisher domain: 1 primary record, 2 research or aca
 and 5 vendor publication or press office. It is not a trust score. A separate claim tier is emitted only
 when a recorded publisher or owner relationship to the subject resolves.
 
-`stake_map.json` supplies the owner line on each card whose source has a recorded
+`stake_map.json` supplies the owner in the details of each item whose source has a recorded
 owner. `publisher_owner` names the owner of an outlet or a self-published site. `platform_owner`
 names a platform and its owner, with the post's author shown separately. The
 `owner_holder` field supplies the recorded parent label. This can be an indirect relationship,
@@ -566,9 +602,9 @@ publisher's name and identifies The Chosun Daily as the English name used in App
 
 `owner_checked` marks records checked on 1 December 2026. The older records retain their
 separate origin. Claim tiers read `publisher_owner` and `stakes`. Parent, platform-owner and deal data do not set a claim tier. When a story is about the recorded owner of its own publisher,
-the board grades it as that owner's own claim. The note under Method counts the cards under
-Latest, for each build. A feed with incoming stories and no owner lines shows a short zero-owner note.
-A feed without incoming stories omits Latest and its note.
+the board grades it as that owner's own claim. The note under "How it works" counts the news items that name an
+owner, for each build. A feed with incoming stories and no owner lines shows a short zero-owner note.
+A feed without incoming stories says so and omits the note.
 
 `tier_map.json` records every tier with its basis, and every cell is contestable.
 
@@ -607,11 +643,12 @@ been reviewed, and which private register rows may be published.
 
 ## Conflict of interest
 
-An Anthropic model helped build the original method and tiers. An OpenAI model implemented the current source-class split, label provenance, anchor rules,
-harness presentation and related integrity gates. OpenAI is a subject on the board and Codex is
-covered by the named harness sources, so this work is a direct conflict and is not an independent
-check of OpenAI-related output. Anthropic and OpenAI remain subjects under the same published
-registries. Independent analysis, not investment advice.
+An Anthropic model helped build the original method and tiers, and made the page of 25 December 2026 and its wording. An
+OpenAI model implemented the current source-class split, label provenance, anchor rules, harness presentation and related
+integrity gates. A Google model read a draft of the new page before it went live and named its faults; an Anthropic model
+mended them. All three companies are subjects on the board, and Codex is covered by the named harness sources, so this
+work is a direct conflict for each of them, and none of them is an independent check on its own company. All three remain
+subjects under the same published registries. Independent analysis, not investment advice.
 
 ## Sovereign Watch execution and coverage
 
@@ -623,7 +660,7 @@ A bounded local smoke test reproduced the original 60-second timeout and obtaine
 
 ## Watch calendar
 
-The Watch tab separates active questions from the retained dated archive. `watch_calendar.json` is the manually maintained source of published schedules, editorial checkpoints, source links and recorded outcomes. A daily news build does not update the check date or resolve an event. Missing or invalid watch data stops both the integrity check and the build.
+The Watch calendar under More separates active questions from the retained dated archive, a shelf of its own. `watch_calendar.json` is the manually maintained source of published schedules, editorial checkpoints, source links and recorded outcomes. A daily news build does not update the check date or resolve an event. Missing or invalid watch data stops both the integrity check and the build.
 
 `python3 build.py` renders the page and deterministically regenerates `AI_OUTLOOK.ics` from that JSON. The export contains published dates only, as all-day events without alarms. It is a download, not a live calendar subscription. Editorial court checks and longer-term review dates are excluded. Inspect the linked source before relying on a schedule.
 

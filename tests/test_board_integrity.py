@@ -2,7 +2,6 @@
 
 import unittest
 
-import build
 from apply_ratings import rate, source_identity
 from article_evidence import claim_relative_tier
 from board_checks import BoardIntegrityError, validate_board, validate_tier_contract
@@ -13,6 +12,7 @@ from extract_spans import (FURNITURE, TIME_FURNITURE, content_region,
                            sentence_key)
 from topic_matcher import load_registry, match_texts
 from url_identity import canonical_url
+from page_parts import item, news_row
 
 
 class UrlIdentityTests(unittest.TestCase):
@@ -56,21 +56,20 @@ class RatingIdentityTests(unittest.TestCase):
 class RatingMarkTests(unittest.TestCase):
     @staticmethod
     def card(**rating):
-        return build.item_card({"headline": "Example", "denominator_stated": "N", "entity": "", "sources": [
-            {"name": "press.example", "url": "https://press.example/a",
-             "source_type": "trade-press", "source_tier": 3}], **rating}, {})
+        return news_row(item(**rating))
 
     def test_a_source_rated_trusted_gets_no_mark(self):
         unrated = self.card()
-        self.assertNotIn("track record", unrated)
+        self.assertNotIn("track record", unrated.lower())
         self.assertEqual(self.card(rating="trusted"), unrated)
         self.assertEqual(self.card(rating="trusted", rating_note="a private remark"), unrated)
 
     def test_a_source_rated_caution_gets_its_mark_and_its_reason(self):
         shown = self.card(rating="caution", rating_note="mixes up <MW> and MWh")
-        self.assertIn('<span title="mixes up &lt;MW&gt; and MWh" ', shown)
-        self.assertEqual(shown.count(f'background:{build.TIER[4][0]}">track record: caution</span>'), 1)
-        self.assertIn('title="known recurring error to check"', self.card(rating="caution"))
+        line, fold = shown.split("</summary>", 1)
+        self.assertEqual(line.count('<span class="sign">track record: caution</span>'), 1)
+        self.assertIn("Track record: caution. mixes up &lt;MW&gt; and MWh", fold)
+        self.assertIn("Track record: caution. known recurring error to check", self.card(rating="caution"))
 
 
 class TopicMatcherTests(unittest.TestCase):

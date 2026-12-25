@@ -1,7 +1,5 @@
 """The owner of an item's source: recorded beside the source, never a tier."""
-import contextlib
 import html
-import io
 import json
 from pathlib import Path
 import tempfile
@@ -10,8 +8,10 @@ from unittest.mock import patch
 import urllib.parse
 
 import article_evidence as evidence
+import board_page
 import build
-from article_evidence import claim_relative_tier, source_ownership
+from article_evidence import claim_relative_tier, recorded_owner_deal, source_ownership
+from page_parts import build_page, news_row, place, render_page, text
 
 ROOT = Path(__file__).resolve().parent.parent
 STAKES = {
@@ -28,6 +28,11 @@ STAKES = {
 }
 NO_OWNER = {"kind": None, "owner": None, "holder": None, "platform": None, "author": None,
             "deals": [], "checked": False}
+
+
+def owner_line(own):
+    """The words about the owner as they stand in a fold."""
+    return board_page.owner_words(own, recorded_owner_deal)
 
 
 def item(url, **source):
@@ -120,27 +125,26 @@ class SourceOwnerTests(unittest.TestCase):
 
 class OwnerLineTests(unittest.TestCase):
     def test_outlet_line_names_owner_holder_and_deals(self):
-        line = build.owner_line(source_ownership(item("https://outlet.example/story"), STAKES))
-        self.assertIn('class="owner-line"', line)
-        self.assertIn("Owner: Outlet Owner (parent: Holding Company).", line)
+        line = owner_line(source_ownership(item("https://outlet.example/story"), STAKES))
+        self.assertTrue(line.startswith("Outlet Owner (parent: Holding Company)."), line)
         self.assertIn("Deal of Outlet Owner (owner): content partnership with Model Maker.", line)
 
     def test_platform_line_keeps_owner_and_author_apart(self):
-        line = build.owner_line(source_ownership(item("https://platform.example/someone/1"), STAKES))
+        line = owner_line(source_ownership(item("https://platform.example/someone/1"), STAKES))
         self.assertIn("Platform: Platform, owned by Platform Owner. Author: not recorded.", line)
 
     def test_owner_name_ending_in_a_full_stop_gets_no_second_one(self):
         platform = dict(NO_OWNER, kind="platform", platform="Platform", owner="Owner Inc.",
                         author="not recorded")
         outlet = dict(NO_OWNER, kind="publisher", owner="Owner Inc.")
-        self.assertIn("owned by Owner Inc. Author: not recorded.", build.owner_line(platform))
-        self.assertIn("Owner: Owner Inc.</div>", build.owner_line(outlet))
-        for line in (build.owner_line(platform), build.owner_line(outlet)):
+        self.assertIn("owned by Owner Inc. Author: not recorded.", owner_line(platform))
+        self.assertEqual("Owner Inc.", owner_line(outlet))
+        for line in (owner_line(platform), owner_line(outlet)):
             self.assertNotIn("..", line)
 
     def test_no_recorded_owner_gives_no_line(self):
-        self.assertEqual(build.owner_line(NO_OWNER), "")
-        self.assertEqual(build.owner_line(None), "")
+        self.assertEqual(owner_line(NO_OWNER), "")
+        self.assertEqual(owner_line(None), "")
 
     def test_card_differs_only_by_the_owner_line(self):
         url = "https://outlet.example/story"
@@ -148,16 +152,17 @@ class OwnerLineTests(unittest.TestCase):
         it["sources"][0].update(name="Outlet", source_type="trade-press")
         record = {"claim_tier": None, "tier_basis": "no recorded claim relationship"}
         own = source_ownership(it, STAKES)
-        with_owner = build.item_card(it, {}, ev={url: dict(record, ownership=own)})
-        without = build.item_card(it, {}, ev={url: record})
-        self.assertEqual(with_owner.count('class="owner-line"'), 1)
-        self.assertNotIn('class="owner-line"', without)
-        self.assertIn("claim relationship unresolved: no recorded claim relationship", with_owner)
-        self.assertEqual(with_owner.replace(build.owner_line(own), ""), without)
+        with_owner = news_row(it, ev={url: dict(record, ownership=own)})
+        without = news_row(it, ev={url: record})
+        self.assertEqual(with_owner.count("<dt>Owner</dt>"), 1)
+        self.assertNotIn("<dt>Owner</dt>", without)
+        self.assertIn("Not known: no recorded claim relationship, so the claim itself gets no class.", with_owner)
+        self.assertEqual(with_owner.replace(f"<dt>Owner</dt><dd>{owner_line(own)}</dd>", ""), without)
 
     def test_the_owner_explanation_stands_outside_the_key(self):
-        self.assertNotIn("owner line", build.legend())
-        self.assertIn("No card on this feed shows who owns its source.", build.owner_note(build.owner_counts([])))
+        method = render_page().split('id="method"', 1)[1]
+        self.assertLess(method.index("<h3>Who owns the source</h3>"), method.index("<h3>The five marks</h3>"))
+        self.assertIn("No item of this feed shows who owns its source.", board_page.owner_note(build.owner_counts([])))
 
 
 # A deal is shown under the party that made it, the owner or its holder.
@@ -198,8 +203,8 @@ PARTY_LINES = {
 
 
 def line_html(text):
-    return (f'<div class="owner-line" style="font-size:12px;color:{build.SLATE};margin:2px 0 4px">'
-            f'{text}</div>')
+    """The fixtures name the line; on the page its name stands in the column beside it."""
+    return text.removeprefix("Owner: ")
 
 
 def card_item(url):
@@ -218,27 +223,33 @@ class DealPartyTests(unittest.TestCase):
         self.assertEqual(deal, dict(PARTY_STAKES["owner_deals"]["Deal Holder"][0], party="Deal Holder"))
 
     def test_whole_owner_line_word_for_word_in_both_builds(self):
-        for url, text in PARTY_LINES.items():
+        for url, said in PARTY_LINES.items():
             it = card_item(url)
             own = source_ownership(it, PARTY_STAKES)
-            self.assertEqual(build.owner_line(own), line_html(text))
+            self.assertEqual(owner_line(own), line_html(said))
             record = {"claim_tier": None, "tier_basis": "no recorded claim relationship", "ownership": own}
             for plain in (False, True):
                 with self.subTest(url=url, plain=plain):
-                    card = build.item_card(it, {}, plain=plain, ev={url: record})
-                    self.assertEqual(card.count('class="owner-line"'), 1)
-                    self.assertIn(line_html(text), card)
+                    row = news_row(it, plain=plain, ev={url: record})
+                    self.assertEqual(row.count("<dt>Owner</dt>"), 1)
+                    self.assertIn(f"<dt>Owner</dt><dd>{line_html(said)}</dd>", row)
 
     def test_a_holders_deal_is_never_under_the_owners_name(self):
-        line = build.owner_line(source_ownership(item("https://held-platform.example/x"), PARTY_STAKES))
+        line = owner_line(source_ownership(item("https://held-platform.example/x"), PARTY_STAKES))
         self.assertIn("Deal of Deal Holder (parent):", line)
         self.assertNotRegex(line, "Deals? of Held Owner")
         self.assertNotIn("Owner's deals", line)
 
+    def test_an_owner_recorded_as_its_own_parent_shows_its_deals_once(self):
+        deal = dict(PARTY_STAKES["owner_deals"]["Deal Holder"][0], party="Deal Holder")
+        line = owner_line(dict(NO_OWNER, kind="publisher", owner="Deal Holder", holder="Deal Holder", deals=[deal]))
+        self.assertEqual(line.count(deal["note"]), 1)
+        self.assertIn("Deal of Deal Holder (owner):", line)
+
     def test_a_deal_with_no_recorded_party_is_not_shown(self):
         own = dict(NO_OWNER, kind="publisher", owner="Deal Owner",
                    deals=[{"with": ["Model Maker"], "note": "unattributed deal", "claims": ["C9"]}])
-        self.assertEqual(build.owner_line(own), line_html("Owner: Deal Owner."))
+        self.assertEqual(owner_line(own), line_html("Owner: Deal Owner."))
 
 
     def test_identical_shared_deal_is_preserved_for_both_parties_in_both_modes(self):
@@ -257,7 +268,7 @@ class DealPartyTests(unittest.TestCase):
             "Deal of Holder With Deals (parent): joint programme announced by both.")
         for plain in (False, True):
             with self.subTest(plain=plain):
-                self.assertIn(expected, build.item_card(case, {}, plain=plain, ev={url: record}))
+                self.assertIn(expected, news_row(case, plain=plain, ev={url: record}))
 
     def test_github_lines_word_for_word_with_the_boards_own_records(self):
         stakes = json.loads((ROOT / "stake_map.json").read_text(encoding="utf-8"))
@@ -265,12 +276,12 @@ class DealPartyTests(unittest.TestCase):
                 "Deal of Microsoft (owner): strategic partnership with Anthropic (November 2025).")
         for url, name in (("https://github.com/someone/project", "GitHub"),
                           ("https://geohot.github.io/blog/story.html", "GitHub Pages")):
-            line = build.owner_line(source_ownership(item(url), stakes))
+            line = owner_line(source_ownership(item(url), stakes))
             self.assertEqual(html.unescape(line), html.unescape(line_html(
                 f"Platform: {name}, owned by Microsoft. Author: not recorded. {said}")))
         # One deal is a deal, with an announcement before it or without.
         self.assertIn("Deal of SpaceX (parent): cloud services agreement with Anthropic for compute (May 2026).",
-                      build.owner_line(source_ownership(item("https://twitter.com/a/status/1"), stakes)))
+                      owner_line(source_ownership(item("https://twitter.com/a/status/1"), stakes)))
 
     def test_githubs_announcement_shows_on_githubs_platforms_only(self):
         stakes = json.loads((ROOT / "stake_map.json").read_text(encoding="utf-8"))
@@ -279,7 +290,7 @@ class DealPartyTests(unittest.TestCase):
                            ("https://www.microsoft.com/en-us/story", False), ("https://blogs.microsoft.com/story", False),
                            ("https://other-platform.example/post", False)):
             with self.subTest(url=url):
-                line = build.owner_line(source_ownership(item(url), stakes))
+                line = owner_line(source_ownership(item(url), stakes))
                 self.assertEqual("GitHub announced" in line, shown)
                 self.assertIn("Deal of Microsoft (owner): strategic partnership with Anthropic (November 2025).", line)
         for wrong in ([], "GitHub", [None], None):
@@ -332,7 +343,7 @@ class DealPartyTests(unittest.TestCase):
 
         def line(*entries):
             own = {"owner": "Deal Owner", "kind": "publisher", "deals": [dict(e, party="Deal Owner") for e in entries]}
-            return build.owner_line(own)
+            return owner_line(own)
 
         said = "Owner: Deal Owner. Platform Maker announced a new tool (May 2026)."
         self.assertEqual(line(entry), line_html(said))
@@ -356,7 +367,7 @@ class DealPartyTests(unittest.TestCase):
         own = source_ownership(item("https://both-deals.example/story"), stakes)
         self.assertEqual(own["deals"], [dict(valid, party=parent)])
         records = own["deals"] + [None, dict(valid, party="Third Party"), dict(valid, party=party, claims="C8")]
-        self.assertEqual(build.owner_line(dict(own, deals=records)),
+        self.assertEqual(owner_line(dict(own, deals=records)),
                          line_html("Owner: Owner With Deals (parent: Holder With Deals). "
                                    "Deal of Holder With Deals (parent): bound parent announcement."))
 
@@ -366,23 +377,6 @@ def board_evidence():
     with (tempfile.TemporaryDirectory() as directory,
           patch.object(evidence, "OUT", str(Path(directory) / "evidence.json"))):
         return evidence.compute()
-
-
-def render_page(plain, records):
-    """build.main() on the board's own data, with `records` as its evidence."""
-    real = build.load_json
-
-    def load_json(path):
-        return records if Path(path).name == "article_evidence.json" else real(path)
-
-    argv = ["build.py", "--plain"] if plain else ["build.py"]
-    with tempfile.TemporaryDirectory() as directory:
-        output = Path(directory) / "index.html"
-        with (patch.object(build, "OUT", str(output)), patch("sys.argv", argv),
-              patch.object(build, "load_json", side_effect=load_json),
-              contextlib.redirect_stdout(io.StringIO())):
-            build.main()
-        return output.read_text(encoding="utf-8")
 
 
 def page_items():
@@ -399,20 +393,18 @@ class OwnerNoteTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.records = board_evidence()
-        cls.pages = {plain: render_page(plain, cls.records) for plain in (False, True)}
+        cls.pages = {plain: build_page(plain, {"article_evidence.json": cls.records}) for plain in (False, True)}
 
     def test_both_builds_keep_the_owner_lines_and_show_the_explanation(self):
         owned = sum(1 for it in page_items()
                     if ((self.records.get(card_url(it)) or {}).get("ownership") or {}).get("owner"))
         for plain, page in self.pages.items():
             with self.subTest(plain=plain):
-                self.assertEqual(page.count('class="owner-line"'), owned)
-                self.assertEqual(page.count('class="owner-note"'), 1)
-                note = page.split('class="owner-note"', 1)[1].split("</div>", 1)[0]
-                self.assertNotIn("tierui", note)
-                # After the feed's heading, so outside the key's panel, which the plain build
-                # drops and the tier toggle hides.
-                self.assertGreater(page.index('class="owner-note"'), page.index(">Latest</h2>"))
+                self.assertEqual(page.count("<dt>Owner</dt>"), owned)
+                # The note stands before the key of the marks, which the plain build drops.
+                method = page.split('id="method"', 1)[1]
+                self.assertEqual(method.count("<h3>Who owns the source</h3>"), 1)
+                self.assertEqual("<h3>The five marks</h3>" in method, not plain)
 
     def test_note_counts_match_an_independent_count(self):
         stakes = json.loads((ROOT / "stake_map.json").read_text(encoding="utf-8"))
@@ -421,9 +413,8 @@ class OwnerNoteTests(unittest.TestCase):
         self.assertEqual(build.owner_counts([self.records.get(card_url(it)) for it in items]), want)
         for plain, page in self.pages.items():
             with self.subTest(plain=plain):
-                self.assertIn(build.owner_note(want), page)
-                latest = page[page.index(">Latest</h2>"):page.index("Anchored examples")]
-                self.assertEqual(latest.count('class="owner-line"'), want["lines"])
+                self.assertIn(board_page.owner_note(want), text(page))
+                self.assertEqual(place(page, "news").count("<dt>Owner</dt>"), want["lines"])
 
 
 def independent_counts(items, records, stakes):
@@ -440,11 +431,6 @@ def independent_counts(items, records, stakes):
         counts["lines"] += 1
         counts["registry"] += not any(d in checked for d in found)
     return counts
-
-
-def note_html(text):
-    return (f'<div class="owner-note" style="font-size:12px;color:{build.SLATE};margin:0 0 12px">'
-            f'{text}</div>')
 
 
 def counted(owner=None, kind="publisher", checked=False, tier=None, basis="not recorded"):
@@ -468,29 +454,28 @@ class OwnerCountTests(unittest.TestCase):
                          {"lines": 4, "registry": 1})
 
     def test_note_word_for_word(self):
-        self.assertEqual(build.owner_note({"lines": 42, "registry": 15}), note_html(
-            "42 of these cards say who owns the source and, where there is a record, that owner's deals with "
+        self.assertEqual(board_page.owner_note({"lines": 42, "registry": 15}), (
+            "42 of these items say who owns the source and, where there is a record, that owner's deals with "
             "AI companies. When an outlet reports on its own owner, the board grades the story as that owner's "
             "own claim. For 27 of them the owner was checked on 1 December 2026, for the other 15 it comes "
             "from the board's older records."))
 
     def test_single_card_and_summary_variants(self):
         for lines, registry, first, last in (
-            (1, 0, "1 of these cards says who owns the source", "The owner was checked on 1 December 2026."),
-            (1, 1, "1 of these cards says who owns the source", "The owner comes from the board's older records."),
-            (2, 0, "2 of these cards say who owns the source", "The owners were checked on 1 December 2026."),
-            (2, 2, "2 of these cards say who owns the source", "The owners come from the board's older records."),
-            (2, 1, "2 of these cards say who owns the source",
+            (1, 0, "1 of these items says who owns the source", "The owner was checked on 1 December 2026."),
+            (1, 1, "1 of these items says who owns the source", "The owner comes from the board's older records."),
+            (2, 0, "2 of these items say who owns the source", "The owners were checked on 1 December 2026."),
+            (2, 2, "2 of these items say who owns the source", "The owners come from the board's older records."),
+            (2, 1, "2 of these items say who owns the source",
              "For 1 of them the owner was checked on 1 December 2026, for the other one it comes from the board's older records."),
         ):
             with self.subTest(lines=lines, registry=registry):
-                note = html.unescape(build.owner_note({"lines": lines, "registry": registry}))
-                self.assertIn(">" + first, note)
-                self.assertIn("own claim. " + last + "</div>", note)
+                note = board_page.owner_note({"lines": lines, "registry": registry})
+                self.assertTrue(note.startswith(first), note)
+                self.assertTrue(note.endswith("own claim. " + last), note)
 
     def test_a_day_with_no_owner_line_reads_zero(self):
-        self.assertEqual(build.owner_note(build.owner_counts([])),
-                         note_html("No card on this feed shows who owns its source."))
+        self.assertEqual(board_page.owner_note(build.owner_counts([])), "No item of this feed shows who owns its source.")
 
 
 if __name__ == "__main__":

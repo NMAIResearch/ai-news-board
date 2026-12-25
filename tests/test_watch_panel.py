@@ -145,11 +145,15 @@ class WatchTests(unittest.TestCase):
                     with contextlib.redirect_stdout(io.StringIO()):
                         build.main()
                 page = output.read_text()
-                self.assertIn('data-target="tab-reference">Watch</button>', page)
-                self.assertIn('data-watch-jump', page)
-                self.assertIn('Dated archive: earlier roster', page)
-                self.assertLess(page.index('US government roles in AI:'), page.index('Dated archive: earlier roster'))
-                self.assertIn('Historical gauge readings', page)
+                calendar, rest = page.split('<details class="shelf" id="watch">', 1)[1].split('<details class="shelf"', 1)
+                archive = rest.split('<details class="shelf" id="archive">', 1)[1]
+                self.assertIn('<h3 class="sr">Watch calendar</h3>', calendar)
+                self.assertIn('US government roles in AI:', calendar)
+                self.assertIn(watch.watch_fragment(self.data), page)
+                self.assertNotIn('historical snapshot', calendar)
+                self.assertIn('These entries have not been reverified as current', archive)
+                self.assertIn('Historical gauge readings', archive)
+                self.assertNotIn('Historical gauge readings', calendar)
                 self.assertEqual(output.with_name('AI_OUTLOOK.ics').read_bytes(), watch.calendar_ics(self.data))
                 watch.validate_watch_outputs(self.data, output.parent)
 

@@ -1,191 +1,130 @@
-"""Execute generated market refresh JavaScript with local DOM and fetch stubs."""
-
-import contextlib
-import io
-import json
-from pathlib import Path
+"""Prices keep their own dates, on the built page and when the page renews them while it is open."""
 import re
-import shutil
-import subprocess
-import tempfile
 import unittest
-from unittest.mock import patch
 
-import build
+import board_page
+from page_parts import NODE, build_page, in_browser, item, news_row, text
 
-
-NODE = shutil.which("node")
-DOM_HARNESS = r"""
-const fs = require('fs');
-const vm = require('vm');
-const input = JSON.parse(fs.readFileSync(0, 'utf8'));
-function cell(attributes) {
-  const fields = {};
-  for (const name of ['mktval', 'mktpct', 'mktvintage', 'mktcarried']) {
-    fields['.' + name] = {textContent: 'old', style: {},
-      setAttribute(key, value) { this[key] = value; }};
-  }
-  return {
-    attributes, fields,
-    classList: {contains(name) { return (attributes.class || '').split(' ').includes(name); }},
-    getAttribute(name) { return attributes[name] || null; },
-    setAttribute(name, value) { attributes[name] = value; },
-    style: {},
-    querySelector(selector) { return fields[selector] || null; },
-  };
-}
-const indices = [cell({'data-mkt-idx': 'spx'}), cell({'data-mkt-idx': 'other'})];
-const equities = [cell({'data-mkt': 'TEST'}), cell({'data-mkt': 'ABSENT'}),
-  cell({'data-mkt': 'TEST', class: 'mktchip', 'data-mkt-note': 'Context note',
-    title: 'TEST 100.00 as of 2026-11-02; Context note. Market context only: no causal link to this item is asserted.'})];
-const reference = {textContent: '2026-11-02'};
-let interval, current = 0;
-const context = {
-  document: {
-    getElementById(id) { return id === 'mktstrip' ? {} : id === 'mktidxasof' ? reference : null; },
-    querySelectorAll(selector) {
-      return selector === '[data-mkt-idx]' ? indices : selector === '[data-mkt]' ? equities : [];
-    },
-  },
-  fetch: async () => ({ok: input.payloads[current] !== null,
-    json: async () => input.payloads[current]}),
-  setInterval(callback) { interval = callback; },
-};
-function snapshot() {
-  function read(el) {
-    return {attributes: {...el.attributes}, value: el.fields['.mktval'].textContent,
-      percentage: el.fields['.mktpct'].textContent,
-      vintage: el.fields['.mktvintage'].textContent,
-      vintageTitle: el.fields['.mktvintage'].title || '',
-      carried: el.fields['.mktcarried'].textContent,
-      background: el.style.background || '', colour: el.fields['.mktpct'].style.color || ''};
-  }
-  return {reference: reference.textContent, indices: indices.map(read), equities: equities.map(read)};
-}
-(async () => {
-  vm.runInNewContext(input.script, context);
-  const result = [];
-  for (current = 0; current < input.payloads.length; current++) {
-    if (current) interval();
-    await new Promise(resolve => setImmediate(resolve));
-    result.push(snapshot());
-  }
-  process.stdout.write(JSON.stringify(result));
-})().catch(error => { console.error(error); process.exitCode = 1; });
-"""
-
-
-def market_script(page):
-    return re.search(r'\(function \(\) \{\n  var NEG = .*?\}\)\(\);', page, re.S).group()
-
-
-def refresh_market(script, payloads):
-    result = subprocess.run(
-        [NODE, "-e", DOM_HARNESS],
-        input=json.dumps({"script": script, "payloads": payloads}),
-        capture_output=True, text=True, check=True, timeout=10,
-    )
-    return json.loads(result.stdout)
+BUILT = {"generated": "2026-11-02T18:00:00+00:00",
+         "indices": {"spx": {"label": "Index", "value": 5000, "change_pct": 0.1, "asof": "2026-11-02"},
+                     "other": {"label": "Other", "value": 100, "change_pct": 0.1, "asof": "2026-11-02"}},
+         "equities": {"TEST": {"value": 100, "change_pct": 1, "asof": "2026-11-02"}, "ABSENT": {"value": 7, "change_pct": 1, "asof": "2026-11-02"}}}
+TICKERS = {"entities": {"Example": {"ticker": "TEST", "note": "context note"}}, "strip": {"equities": ["TEST", "ABSENT"]}}
 
 
 @unittest.skipUnless(NODE, "Node.js is required to execute client refresh tests")
 class MarketRefreshTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        with tempfile.TemporaryDirectory() as temporary:
-            output = Path(temporary) / "index.html"
-            with patch.object(build, "OUT", str(output)), patch("sys.argv", ["build.py"]), \
-                    contextlib.redirect_stdout(io.StringIO()):
-                build.main()
-            cls.script = market_script(output.read_text())
+        story = item(entity="Example", evidence_method="unassessed", denominator_stated="?", date="2026-11-02")
+        cls.page = build_page(files={"market.json": BUILT, "ticker_map.json": TICKERS, "feed_items.json": {"fetched": "2026-11-02 18:20 UTC", "items": [story]}})
 
-    def payload(self, index_date="2026-11-03", equity_date="2026-11-04", stale=False):
+    def payload(self, index_date="2026-11-03", equity_date="2026-11-04", stale=False, **test):
         return {"indices": {"spx": {"value": 6000, "change_pct": 0.5, "asof": index_date}},
-                "equities": {"TEST": {"value": 110, "change_pct": 10,
-                                      "asof": equity_date, "stale": stale}}}
+                "equities": {"TEST": {"value": 1110, "change_pct": 10, "asof": equity_date, "stale": stale} | test}}
 
-    def test_newer_equity_sets_reference_and_updates_older_index_marker(self):
-        result = refresh_market(self.script, [self.payload()])[0]
-        self.assertEqual(result["reference"], "2026-11-04")
-        self.assertEqual(result["indices"][0]["vintage"], " 11-03")
-        self.assertIn("2026-11-04", result["indices"][0]["vintageTitle"])
-        self.assertEqual(result["equities"][0]["vintage"], "")
-        self.assertEqual(result["equities"][0]["value"], "110.00")
-        self.assertEqual(result["equities"][0]["percentage"], "+10.00%")
-        self.assertEqual(result["equities"][1]["value"], "old")
+    def renewed(self, *payloads):
+        """What stands on the page after each renewal: the strip and the price in the fold."""
+        return in_browser(self.page, """
+const look = () => ({newest: id('mktasof').textContent, asked: [...asked], every: timers.map(t => t.ms).includes(60000),
+  cells: Object.fromEntries(all('[data-mkt]').map(e => [(e.closest('.fold') ? 'fold ' : '') + e.getAttribute('data-mkt'), e.textContent.replace(/\\s+/g, ' ').trim()]))});
+const out = [look()]; for (let i = 1; i < %d; i++) { timers.find(t => t.ms === 60000).f(); await rest(); await rest(); out.push(look()); } return out;""" % len(payloads),
+                          market=list(payloads))
 
-    def test_newer_other_index_sets_reference_without_spx(self):
+    def test_newer_share_sets_the_reference_and_the_older_index_says_its_date(self):
+        now = self.renewed(self.payload())[0]
+        self.assertEqual(now["newest"], "4 November 2026")
+        self.assertEqual(now["cells"]["i:spx"], "Index 6,000.00 +0.50% from 3 Nov")
+        self.assertEqual(now["cells"]["e:TEST"], "TEST $1,110.00 +10.00%")
+        self.assertEqual(now["cells"]["e:ABSENT"], "ABSENT $7.00 +1.00%")
+        self.assertEqual(now["asked"], ["data/market.json"])
+        self.assertTrue(now["every"])
+
+    def test_newer_other_index_sets_the_reference_without_the_first(self):
         payload = self.payload()
         payload["indices"] = {"other": {"value": 7000, "change_pct": -3, "asof": "2026-11-05"}}
-        result = refresh_market(self.script, [payload])[0]
-        self.assertEqual(result["reference"], "2026-11-05")
-        self.assertEqual(result["indices"][1]["vintage"], "")
-        self.assertEqual(result["equities"][0]["vintage"], " 11-04")
+        now = self.renewed(payload)[0]
+        self.assertEqual(now["newest"], "5 November 2026")
+        self.assertEqual(now["cells"]["i:other"], "Other 7,000.00 -3.00%")
+        self.assertIn("from 4 Nov", now["cells"]["e:TEST"])
 
-    def test_subsequent_refresh_clears_old_dates_and_carried_forward_state(self):
-        first = self.payload(stale=True)
-        second = self.payload(index_date="2026-11-05", equity_date="2026-11-05")
-        old, new = refresh_market(self.script, [first, second])
-        self.assertIn("previous close carried forward", old["equities"][2]["carried"])
-        self.assertEqual(new["reference"], "2026-11-05")
-        self.assertEqual(new["indices"][0]["vintage"], "")
-        self.assertEqual(new["indices"][0]["vintageTitle"], "")
-        self.assertEqual(new["equities"][2]["carried"], "")
-        self.assertIn("TEST 110.00 as of 2026-11-05; Context note.",
-                      new["equities"][2]["attributes"]["title"])
-        self.assertIn("no causal link", new["equities"][2]["attributes"]["title"])
+    def test_the_next_renewal_clears_old_dates_and_the_carried_forward_state(self):
+        old, new = self.renewed(self.payload(stale=True), self.payload(index_date="2026-11-05", equity_date="2026-11-05"))
+        self.assertIn("previous close carried forward", old["cells"]["fold e:TEST"])
+        self.assertIn("previous close carried forward", old["cells"]["e:TEST"])
+        self.assertEqual(new["newest"], "5 November 2026")
+        self.assertEqual(new["cells"]["i:spx"], "Index 6,000.00 +0.50%")
+        self.assertEqual(new["cells"]["fold e:TEST"], "TEST $1,110.00 +10.00% on 5 November 2026")
 
-    def test_missing_dates_and_failed_fetch_do_not_invent_freshness(self):
-        payload = self.payload(index_date="", equity_date="")
-        unavailable, unchanged = refresh_market(self.script, [payload, None])
-        self.assertEqual(unavailable["reference"], "")
-        self.assertEqual(unavailable["indices"][0]["vintage"], "")
-        self.assertEqual(unavailable, unchanged)
+    def test_missing_dates_and_a_failed_answer_invent_no_freshness(self):
+        unavailable, unchanged = self.renewed(self.payload(index_date="", equity_date=""), None)
+        self.assertEqual(unavailable["newest"], "")
+        self.assertNotIn("from", unavailable["cells"]["i:spx"])
+        self.assertEqual(unavailable["cells"], unchanged["cells"])
 
+    def test_the_sign_turns_with_the_move_and_an_unknown_move_shows_none(self):
+        down, up, unknown = self.renewed(self.payload(change_pct=-4.72), self.payload(), self.payload(change_pct=None))
+        for where in ("e:TEST", "fold e:TEST"):
+            self.assertIn("-4.72%", down["cells"][where])
+            self.assertIn("+10.00%", up["cells"][where])
+            self.assertNotIn("%", unknown["cells"][where])
 
-    def test_the_colour_turns_with_the_sign(self):
-        up, down, unknown = self.payload(), self.payload(), self.payload()
-        down["equities"]["TEST"]["change_pct"] = -4.72
-        unknown["equities"]["TEST"]["change_pct"] = None
-        red, green, none = build.TIER[5][0], build.DENOM["y"][0], build.SLATE
-        shown = refresh_market(self.script, [down, up, unknown])
-        self.assertEqual([s["equities"][2]["background"] for s in shown], [red, green, none])
-        self.assertEqual([s["equities"][0]["colour"] for s in shown], [red, green, none])
-        self.assertEqual(shown[0]["equities"][2]["colour"], "")
+    def test_an_empty_answer_leaves_the_last_price_and_breaks_nothing(self):
+        broken, good = self.renewed(self.payload(value=None), self.payload())
+        self.assertEqual(broken["cells"]["e:TEST"], "TEST $100.00 +1.00%")
+        self.assertEqual(broken["cells"]["i:spx"], "Index 6,000.00 +0.50% from 3 Nov")          # the others go on
+        self.assertEqual(good["cells"]["e:TEST"], "TEST $1,110.00 +10.00%")
+
+    def test_the_time_of_the_quotes_moves_with_them(self):
+        seen = in_browser(self.page, "return [id('mktseen').textContent, id('mktseen').parentElement.getAttribute('data-ts')];",
+                          market=[dict(self.payload(), generated="2026-11-04T21:31:07+00:00")])
+        self.assertEqual(seen, ["4 November, 21:31 UTC", "2026-11-04T21:31:07.000Z"])
+
+    def test_the_context_stays_beside_a_renewed_price(self):
+        fold = text(self.page.split("<dt>Share price</dt>", 1)[1].split("</dd>", 1)[0])
+        self.assertEqual(fold, "TEST $100.00 +1.00% on 2 November 2026 . Context note. For context only: the board does not say that this story moved the price.")
 
 
 class MarketMarkerTests(unittest.TestCase):
     QUOTE = {"value": 100, "asof": "2026-11-03", "change_pct": 1, "label": "Example index"}
 
     def test_the_strip_stands_when_only_shares_or_only_indices_are_there(self):
-        shares = build.market_strip({"indices": {}, "equities": {"TEST": self.QUOTE},
-                                     "strip_equities": ["TEST"]})
-        self.assertIn('data-mkt="TEST"', shares)
-        self.assertIn('data-mkt-idx="spx"', build.market_strip({"indices": {"spx": self.QUOTE}}))
-        self.assertEqual(build.market_strip({"indices": {}, "equities": {}}), "")
+        shares = board_page.market_shelf({"indices": {}, "equities": {"TEST": self.QUOTE}, "strip_equities": ["TEST"]})
+        self.assertIn('data-mkt="e:TEST"', shares)
+        self.assertIn('data-mkt="i:spx"', board_page.market_shelf({"indices": {"spx": self.QUOTE}}))
+        for nothing in ({"indices": {}, "equities": {}}, {}):
+            self.assertIn("Not available today.", board_page.market_shelf(nothing))
 
-    def test_an_index_carried_forward_says_so(self):
+    def test_a_price_carried_forward_says_so_and_has_room_for_the_words_when_it_is_fresh(self):
         for stale in (False, True):
-            strip = build.market_strip({"indices": {"spx": dict(self.QUOTE, stale=stale)}})
-            self.assertEqual("previous close carried forward" in strip, stale)
-            self.assertIn('class="mktcarried"', strip)
+            quote = dict(self.QUOTE, stale=stale)
+            strip = board_page.market_shelf({"indices": {"spx": quote}})
+            fold = board_page.price_words("Example", {"equities": {"TEST": quote}}, TICKERS["entities"])
+            for shown in (strip, fold):
+                self.assertEqual("previous close carried forward" in shown, stale)
+                self.assertRegex(shown, r"<i>[^<]*</i>")
 
-    def test_date_marker_exists_for_both_fresh_and_older_strip_cells(self):
-        for date in ("2026-11-03", "2026-11-04", ""):
-            with self.subTest(date=date):
-                marker = build._vintage({"asof": date}, "2026-11-04")
-                self.assertIn('class="mktvintage"', marker)
-                self.assertEqual(" 11-03" in marker, date == "2026-11-03")
+    def test_a_share_names_its_currency_and_an_empty_quote_no_price(self):
+        self.assertIn("<b>$100.00</b>", board_page.price_words("Example", {"equities": {"TEST": self.QUOTE}}, TICKERS["entities"]))
+        for quote in (dict(self.QUOTE, value=None), {"value": None}):
+            self.assertIn("no price today", board_page.price_words("Example", {"equities": {"TEST": quote}}, TICKERS["entities"]))
+            self.assertIn("no price today", board_page.market_shelf({"equities": {"TEST": quote}, "strip_equities": ["TEST"]}))
 
-    def test_chip_has_carried_forward_marker_even_for_a_fresh_quote(self):
-        for stale in (False, True):
-            with self.subTest(stale=stale):
-                chip = build.market_chip("Example", {"equities": {"TEST": {
-                    "value": 100, "asof": "2026-11-03", "change_pct": 0, "stale": stale,
-                }}}, {"Example": {"ticker": "TEST", "note": "Context note"}})
-                self.assertIn('class="mktcarried"', chip)
-                self.assertIn('data-mkt-note="Context note"', chip)
-                self.assertEqual("previous close carried forward" in chip, stale)
+    def test_only_an_older_price_names_its_date_in_the_strip(self):
+        for date, said in (("2026-11-03", "from 3 Nov"), ("2026-11-04", ""), ("", "")):
+            strip = board_page.market_shelf({"indices": {"spx": dict(self.QUOTE, asof=date), "new": dict(self.QUOTE, asof="2026-11-04")}})
+            self.assertEqual(re.search(r'data-mkt="i:spx".*?<i>([^<]*)</i>', strip).group(1), said)
+
+    def test_no_listing_and_no_coverage_are_two_different_things(self):
+        said = lambda ent: text(board_page.price_words("Example", {}, {"Example": ent}))
+        self.assertEqual(said({"ticker": None, "private": "privately held"}), "Not on a stock exchange: privately held.")
+        # A remark without source and date does not stand beside a fact.
+        self.assertEqual(said({"ticker": None, "private": "privately held; IPO window reported slipped to 2027"}), "Not on a stock exchange: privately held.")
+        self.assertEqual(said({"ticker": None}), "Not on a stock exchange.")
+        self.assertEqual(said({"ticker": None, "uncovered": "listed in Hong Kong and Shanghai; not reachable on this data tier"}),
+                         "Listed, but not covered here: listed in Hong Kong and Shanghai; the board's source of prices does not reach it.")
+        self.assertEqual(said({"ticker": "GONE"}), "")
+        self.assertNotIn("Share price", news_row(item()))
 
 
 if __name__ == "__main__":

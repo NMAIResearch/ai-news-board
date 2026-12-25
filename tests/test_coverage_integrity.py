@@ -17,6 +17,7 @@ import daily_publish
 import sovereign_intake as intake
 import sovereign_watch as sw
 import test_sovereign_intake as fixtures
+from page_parts import rules
 
 
 def complete_store():
@@ -192,8 +193,10 @@ class PublicCoverageTests(unittest.TestCase):
         self.assertEqual(state['last_pass']['passages_left'], left)
         self.assertEqual(state['last_pass']['documents_with_passages_left'], 2)
         line = f'Passages read: {read}; left: {left}.'
-        for surface in (build.sovereign_radar_tab(sw.load_alerts(), health=state),
-                        sw.write_alert_bulletin(sw.load_alerts(), state).read_text(), self.notify.call_args.args[1]):
+        page = rules(sw.load_alerts(), state)
+        self.assertIn(line, page)
+        self.assertIn('what is left out is unassessed', page)
+        for surface in (sw.write_alert_bulletin(sw.load_alerts(), state).read_text(), self.notify.call_args.args[1]):
             self.assertIn(line, surface)
             self.assertIn('other omitted text is unassessed', surface)
         self.assertEqual(state['last_pass']['passages_only_documents'], 2)
@@ -251,21 +254,21 @@ class PublicCoverageTests(unittest.TestCase):
         self.run_pass()
         alert = sw.load_alerts()[0]; state = sw.load_store()
         for url, present in [('https://example.test/a?x="value"', True), ('javascript:alert(1)', False)]:
-            page = build.sovereign_radar_tab([dict(alert, source_capture_url=url)], health=state)
+            page = rules([dict(alert, source_capture_url=url)], state)
             self.assertEqual('Captured source' in page, present)
             if present:
                 self.assertIn('href="' + html.escape(url, quote=True) + '"', page)
         state['last_pass']['not_evaluated_by_reason'] = {'<script>alert(1)</script>': 1}
-        page = build.sovereign_radar_tab([alert], health=state)
+        page = rules([alert], state)
         self.assertNotIn('<script>alert(1)</script>', page)
         self.assertIn('&lt;script&gt;', page)
-        self.assertIn('Not evaluated documents are listed by reason and are checked again.', page)
-        self.assertIn('with passages read and left', page)
+        self.assertIn('Documents that could not be assessed are counted by reason below and are checked again.', page)
+        self.assertIn('how many passages were read and how many were left; omitted text is unassessed', page)
         self.model.side_effect = sw.ModelCallError('<script>alert(1)</script>')
         self.capture.return_value = fixtures.TEXT + ' Updated.', 'b' * 64, intake.digest(fixtures.TEXT + ' Updated.')
         with self.assertRaises(RuntimeError):
             self.run_pass()
-        page = build.sovereign_radar_tab(sw.load_alerts(), health=sw.load_store())
+        page = rules(sw.load_alerts(), sw.load_store())
         self.assertNotIn('<script>alert(1)</script>', page)
         self.assertIn('&lt;script&gt;', page)
 

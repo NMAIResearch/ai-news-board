@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Page not found · NMAI Research</title>
+<meta name="robots" content="noindex">
+<script>
+// The vault moved from /vibe-vault/ to /game-vault/ on 17 October 2026: send any old address to the same page there.
+(function () {
+  var old = "/vibe-vault";
+  var p = location.pathname;
+  if (p === old || p.indexOf(old + "/") === 0) {
+    location.replace("/game-vault" + p.slice(old.length) + location.search + location.hash);
+  }
+})();
+</script>
+<link rel="stylesheet" href="/portfolio.css"><script src="/portfolio-theme.js"></script><link rel="stylesheet" href="/site-header.css">
+<script defer src="/survey-field.js"></script>
+<style>
+.proof{max-width:470px;margin:34px 0 10px;border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow:hidden;box-shadow:var(--shadow)}
+.proof-head{background:var(--accent);color:var(--bg);padding:16px 18px;line-height:1.35}
+.proof-head h2{color:inherit;font-size:1.32rem;margin:2px 0 0;font-weight:680;letter-spacing:-.01em}
+.proof-small{font-size:.86rem;margin:0}
+.proof-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;padding:7px}
+.proof-grid button{aspect-ratio:4/5;min-height:0;padding:0;border:0;border-radius:4px;background-color:var(--raised);background-image:url(/captcha-404.webp);background-size:800% 300%;position:relative;transition:transform .15s,opacity .3s}
+.proof-grid button[aria-pressed="true"]{transform:scale(.84);outline:3px solid var(--accent);outline-offset:3px}
+.proof-grid button[aria-pressed="true"]::after{content:"\2713";position:absolute;left:-6px;top:-6px;width:26px;height:26px;line-height:26px;border-radius:50%;background:var(--accent);color:var(--bg);font-weight:700;font-size:15px}
+.proof-grid.away button{opacity:.25}
+.proof-ask{display:flex;gap:10px;padding:34px 18px;justify-content:center}
+.proof-ask button{min-width:120px;min-height:48px;border-radius:8px}
+.proof-foot{display:flex;gap:14px;align-items:center;justify-content:space-between;padding:12px 18px 16px;border-top:1px solid var(--line)}
+.proof-foot p{margin:0;min-height:2.9em;display:flex;align-items:center;line-height:1.45;font-size:.98rem}
+#proof-check{background:var(--accent);color:var(--bg);border-color:var(--accent);min-height:46px;padding:0 20px;border-radius:8px;font-weight:650;flex:none}
+#proof-check[aria-disabled="true"]{background:var(--raised);color:var(--muted);border-color:var(--line);cursor:not-allowed}
+.proof-note{max-width:470px;font-size:.86rem;color:var(--muted);margin:0}
+@media(prefers-reduced-motion:reduce){.proof-grid button{transition:none}}
+</style>
+</head><body data-design-page="utility" class="portfolio-standalone">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-survey-field><div><a class="brand" href="/index.html">NMAI Research</a>
+<div class="brand-subtitle">Independent AI research</div></div>
+<nav aria-label="Main navigation" class="site-nav"><a href="/research.html">Research<span class="nav-vault"> Vault</span></a><a href="/software-vault/">Software<span class="nav-vault"> Vault</span></a><a href="https://nmairesearch.com/game-vault/">Game<span class="nav-vault"> Vault</span></a><a href="/music-vault/">Music<span class="nav-vault"> Vault</span></a><a href="/video-vault/">Video<span class="nav-vault"> Vault</span></a></nav>
+<button class="theme-toggle-btn" hidden id="themeToggle" type="button">Theme</button></header>
+<main id="main">
+<h1>Page not found</h1>
+<p id="nf-text">There is no page at this address. The Vibe Vault is now the <a href="/game-vault/">Game Vault</a>.</p>
+<p id="nf-links"><a href="/">Back to NMAI Research</a> · <a href="/hu/">Magyar</a></p>
+<section class="proof" id="proof" aria-labelledby="proof-task" hidden>
+<div class="proof-head"><p class="proof-small" id="proof-small"></p><h2 id="proof-task"></h2><p class="proof-small" id="proof-hint"></p></div>
+<div id="proof-body"></div>
+<div class="proof-foot"><p id="proof-answer" role="status"></p><button id="proof-check" type="button"></button></div>
+</section>
+<p class="proof-note" id="proof-note" hidden></p>
+</main>
+<script>
+// A test that nobody can pass, for an address that leads nowhere. It is a joke: nothing is checked, stored or sent.
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var hu = /^\/hu(\/|$)/.test(location.pathname);
+  // The 24 pictures of /captcha-404.webp: 7 grey cabinets, 3 hydrants with cables (the last with a light too), 7 with a green light, 7 plain ones.
+  var kind = function (i) { return i < 7 ? 'box' : i < 10 ? 'cable' : i < 17 ? 'light' : 'plain'; };
+  var T = hu ? {
+    small: 'Bizonyítsa be, hogy ember', check: 'Ellenőrzés', again: 'Újra', yes: 'Igen', no: 'Nem',
+    note: function (n) { return n + '. próbálkozás. Ez csak játék: semmit nem ellenőriz, nem tárol és nem küld el. Az oldalt sem hozza vissza.'; },
+    names: { box: 'szürke szekrény', cable: 'tűzcsap kábelekkel', light: 'tűzcsap zöld fénnyel', plain: 'tűzcsap' },
+    pick: 'Jelöljön ki legalább egy négyzetet.',
+    end: ['Belépés megtagadva', 'Ennyi türelme egyetlen embernek sincs.'],
+    rounds: [
+      ['Jelölje ki az összes négyzetet, amelyen adatközpont van', 'Ha nincs ilyen, jelölje ki mindet.', 'Majdnem. Két tűzcsap is adatközpont.', 'Nem egészen. Próbálja a következőt.'],
+      ['Jelölje ki az összes négyzetet, amely vizet fogyaszt', 'Minden csepp számít.', 'Majdnem. Az adatközpontok is isznak.', 'Nem egészen. Kövesse a csöveket.', 'Majdnem. Az egyik vízsemlegesnek mondja magát.'],
+      ['Jelölje ki a zölden világító négyzeteket', 'Siessen.', 'Amikor kattintott, még zöld volt. Nézze meg újra.', 'Az előbb még több volt zöld.'],
+      ['Jelölje ki az oldalt, amelyet keresett', 'Valahol itt kell lennie.', 'Itt sincs.', 'Itt sincs.'],
+      ['Jelölje ki a jó négyzet szomszédait', 'Átlósan is számít.', 'A jó négyzet közben arrébb ment.', 'A jó négyzet közben arrébb ment.'],
+      ['Ne jelöljön ki semmit', 'Utána nyomja meg az Ellenőrzés gombot.', 'Kijelölt valamit.', 'Kijelölt valamit.']],
+    ask: ['Utolsó kérdés: Ön robot?', 'Csak egy válasz helyes.', 'Köszönjük az őszinteséget. Robotok nem léphetnek be.', 'Egy robot is ezt mondaná.']
+  } : {
+    small: 'Prove that you are human', check: 'Verify', again: 'Start again', yes: 'Yes', no: 'No',
+    note: function (n) { return 'Attempt ' + n + '. This is only a game: nothing is checked, stored or sent. It will not bring the page back either.'; },
+    names: { box: 'grey cabinet', cable: 'fire hydrant with cables', light: 'fire hydrant with a green light', plain: 'fire hydrant' },
+    pick: 'Please select at least one square.',
+    end: ['Access denied', 'Nobody human is this patient.'],
+    rounds: [
+      ['Select all squares with a data centre', 'If there are none, select them all.', 'Almost. Two of the hydrants are data centres.', 'Not quite. Please try the next one.'],
+      ['Select all squares that use water', 'Every drop counts.', 'Almost. The data centres drink too.', 'Not quite. Follow the pipes.', 'Almost. One of them says it is water neutral.'],
+      ['Select all squares with a green light', 'Please hurry.', 'They were green when you clicked. Look again.', 'More of them were green a moment ago.'],
+      ['Select the page you were looking for', 'It must be here somewhere.', 'It is not here either.', 'It is not here either.'],
+      ['Select all squares next to the right one', 'Corners count.', 'The right one has just moved.', 'The right one has just moved.'],
+      ['Select nothing', 'Then press Verify.', 'You selected something.', 'You selected something.']],
+    ask: ['Last question: are you a robot?', 'Only one answer is right.', 'Thank you for your honesty. Robots cannot be let in.', 'That is what a robot would say.']
+  };
+  if (hu) {
+    document.documentElement.lang = 'hu'; document.title = 'Nincs ilyen oldal · NMAI Research';
+    $('main').querySelector('h1').textContent = 'Nincs ilyen oldal';
+    $('nf-text').innerHTML = 'Ezen a címen nincs oldal. A Vibe Vault új neve <a href="/game-vault/hu/">Játék Széf</a>.';
+    $('nf-links').innerHTML = '<a href="/hu/">Vissza az NMAI Research kezdőlapjára</a> · <a href="/" lang="en">English</a>';
+    document.querySelector('.skip-link').textContent = 'Ugrás a tartalomhoz'; document.querySelector('.brand').href = '/hu/'; document.querySelector('.brand-subtitle').textContent = 'Független MI-kutatás';
+    var menu = document.querySelector('.site-nav'); menu.setAttribute('aria-label', 'Fő navigáció');
+    [['/hu/research.html', 'Kutatás'], ['/hu/software-vault/', 'Szoftver'], ['https://nmairesearch.com/game-vault/hu/', 'Játék'], ['/hu/music-vault/', 'Zene'], ['/hu/video-vault/', 'Videó']].forEach(function (x, i) {
+      var l = menu.children[i], s = document.createElement('span'); s.className = 'nav-vault'; s.textContent = ' Széf'; l.href = x[0]; l.textContent = x[1]; l.appendChild(s);
+    });
+  }
+  var round = 0, attempt = 1, busy = false, tiles = [];
+  var shuffle = function (a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), x = a[i]; a[i] = a[j]; a[j] = x; } return a; };
+  var some = function (from, to, n) { var a = []; for (var i = from; i < to; i++) a.push(i); return shuffle(a).slice(0, n); };
+  // How many cabinets, cables, lights and plain hydrants stand in the sixteen squares of each round.
+  var mix = [[3, 2, 5, 6], [4, 2, 5, 5], [2, 1, 6, 7], [4, 3, 4, 5], [2, 2, 6, 6], [3, 3, 5, 5]];
+  var words = function (task, hint) { $('proof-task').textContent = task; $('proof-hint').textContent = hint; $('proof-note').textContent = T.note(attempt); };
+  function grid() {
+    var m = mix[round], body = $('proof-body'), g = document.createElement('div'), r = T.rounds[round];
+    tiles = shuffle(some(0, 7, m[0]).concat(some(7, 10, m[1]), some(10, 17, m[2]), some(17, 24, m[3])));
+    g.className = 'proof-grid'; g.setAttribute('role', 'group'); g.setAttribute('aria-labelledby', 'proof-task');
+    tiles.forEach(function (t) {
+      var b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-pressed', 'false'); b.setAttribute('aria-label', T.names[kind(t)]);
+      b.style.backgroundPosition = (t % 8) / 7 * 100 + '% ' + Math.floor(t / 8) / 2 * 100 + '%';
+      b.addEventListener('click', function () { if (busy) return; b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true'); ready(); });
+      g.appendChild(b);
+    });
+    body.replaceChildren(g); words(r[0], r[1]); $('proof-check').hidden = false; $('proof-check').textContent = T.check; ready();
+  }
+  var chosen = function () { return tiles.filter(function (t, i) { return $('proof-body').querySelectorAll('button')[i].getAttribute('aria-pressed') === 'true'; }); };
+  // "Select nothing" can only be verified once something is selected.
+  function ready() { $('proof-check').setAttribute('aria-disabled', round === 5 && !chosen().length ? 'true' : 'false'); }
+  function verdict() {
+    var c = chosen(), r = T.rounds[round], n = function (f) { return tiles.filter(f).length; }, all = function (f) { return c.length === n(f) && c.every(f); };
+    if (round === 0) return all(function (t) { return t < 7; }) ? r[2] : r[3];
+    if (round === 1) return c.length === 16 ? r[4] : all(function (t) { return t >= 7; }) ? r[2] : r[3];
+    if (round === 2) return all(function (t) { return t >= 9 && t < 17; }) ? r[2] : r[3];
+    return r[2];
+  }
+  function next(text) {
+    busy = true; $('proof-answer').textContent = text; var g = $('proof-body').firstChild; if (g) g.classList.add('away'); $('proof-check').setAttribute('aria-disabled', 'true');
+    setTimeout(function () { busy = false; attempt++; round++; if (round < 6) grid(); else ask(); }, 1900);
+  }
+  function ask() {
+    var d = document.createElement('div'); d.className = 'proof-ask';
+    [[T.yes, T.ask[2]], [T.no, T.ask[3]]].forEach(function (x) { var b = document.createElement('button'); b.type = 'button'; b.textContent = x[0]; b.addEventListener('click', function () { if (busy) return; busy = true; $('proof-answer').textContent = x[1]; setTimeout(function () { busy = false; end(); }, 2100); }); d.appendChild(b); });
+    $('proof-body').replaceChildren(d); words(T.ask[0], T.ask[1]); $('proof-check').hidden = true; d.firstChild.focus();
+  }
+  function end() {
+    var d = document.createElement('div'); d.className = 'proof-ask'; var b = document.createElement('button'); b.type = 'button'; b.textContent = T.again;
+    b.addEventListener('click', function () { round = 0; attempt++; $('proof-answer').textContent = ''; grid(); $('proof-check').focus(); });
+    d.appendChild(b); $('proof-body').replaceChildren(d); words(T.end[0], T.end[1]); $('proof-answer').textContent = ''; b.focus();
+  }
+  $('proof-check').addEventListener('click', function () {
+    if (busy) return;
+    if (this.getAttribute('aria-disabled') === 'true' || !chosen().length) { $('proof-answer').textContent = T.pick; return; }
+    next(verdict());
+  });
+  $('proof-small').textContent = T.small; $('proof').hidden = $('proof-note').hidden = false; grid();
+})();
+</script>
+</body></html>

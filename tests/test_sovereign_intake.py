@@ -10,9 +10,9 @@ import unittest
 from unittest.mock import patch
 
 import board_checks
-import build
 import sovereign_intake as intake
 import sovereign_watch as sw
+from page_parts import rules
 
 
 TEXT = "This is the captured source document. Operators must provide a visible disclosure before deploying the covered AI service."
@@ -282,9 +282,10 @@ class PipelineTests(unittest.TestCase):
         alert = sw.load_alerts()[0]
         alert["assessment_withdrawal"] = {"date": "2026-09-15", "reason": "Source contradiction."}
         self.assertFalse(board_checks.regulatory_notification_eligible(alert))
-        page = build.sovereign_radar_tab([alert], health=sw.load_store())
+        page = rules([alert], sw.load_store())
         self.assertIn("Assessment withdrawn", page)
-        self.assertNotIn("Actionable trigger:", page)
+        self.assertNotIn("Machine's advice", page)
+        self.assertNotIn("gave it priority", page)
         self.assertIn("Source contradiction.", page)
 
     def test_incomplete_health_visible(self):
@@ -292,9 +293,9 @@ class PipelineTests(unittest.TestCase):
         state = sw.load_store()
         state["last_run_status"] = "incomplete"
         state["last_pass"]["unhealthy_sources"] = ["fixture"]
-        page = build.sovereign_radar_tab(sw.load_alerts(), health=state)
+        page = rules(sw.load_alerts(), state)
         self.assertIn("status: incomplete", page)
-        self.assertIn("Failed or limited sources: 1", page)
+        self.assertIn("Sources that failed or gave too little: 1", page)
 
     def test_same_writer_lock_blocks_second_writer(self):
         path = self.root / "writer.lock"

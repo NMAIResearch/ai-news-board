@@ -4,6 +4,29 @@ Dated, descriptive, newest first. Method changes and defects found, not every co
 
 ## 2026-12-25
 
+- **A new page on the same data.** Many small repairs had left the old one crowded. Now one kind of row serves everything: the line
+  says what is new, the details behind it how solid it is. News comes first, by day. Rules, models and the rest have a place and
+  an address of their own (`#rules`, `#models`, `#more`), and the older addresses go on working. One search covers all of
+  them. No fact and no caveat was dropped: a test holds the stored facts of every item against its line and its details.
+- **One mark for the source,** a shape and a word, takes the place of up to seven coloured labels. Conflict, share price, owner and
+  the label about the numbers moved into the details.
+- **The details speak plain words.** "Claim relationship unresolved" reads "Not known: the board has no record of a link", and "no figure in
+  2385 chars" reads "No number stands in the 2,385 characters of the article that were read". The stored phrases are unchanged.
+- **A notice says when its office published it and when the board found it.** The page gave only the day of finding, so an
+  EU notice of 2 December stood under 24 December as if it were new. The office's day comes from its own feed or from the
+  address in the Federal Register. Where there is none, or two sources disagree, the page gives only the day of finding.
+- **The board's own link and a firm's interest are two things.** "A model of this company helped to make this board" now stands on
+  stories about Anthropic, OpenAI and Google alike. What a firm sells stands on every firm of class 5, not on some.
+- **Three companies stand in the disclosure:** Anthropic, OpenAI and Google. A Google model read a draft of this page and
+  named faults in it, which are mended.
+- **A missing data file no longer hides its part.** The page says "not available today", and the evening's check names it.
+- **A part that was not renewed for a day and a half says so** in the line of times.
+- **Smaller faults mended.** Only http and https addresses become links. A search counts what it shows and says where else
+  there are hits. "New models" says "new model listings". The foot counts the stories on the page, not the stored ones. A
+  withdrawn assessment says so. An unsourced remark about an OpenAI share sale is out of the price line.
+- The digest and audit views, the side tabs and the boxes for each topic are gone; every single topic is a choice under
+  "More filters". The view left `build.py` for `board_page.py`, `board_words.py`, `board_page.css` and `board_page.js`.
+- A wrong address below the board shows the main site's page for broken addresses.
 - **The newest items as plain text.** `latest.txt` holds the news and new models of the last 14 days and the notices of
   the last 7, about 20 KB. The page is over a megabyte, so a program that reads only its start misses most of the news.
   `build.py` writes both in one run, and the daily publisher sends both.
