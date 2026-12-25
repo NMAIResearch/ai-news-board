@@ -1,151 +1,148 @@
-# What flows where, and what must not
+# Running the board
 
-Two stores exist and they refresh at different speeds. The board pulls feeds most days; the
-private tracker is a hand-maintained spine that gets worked in sessions. Left alone, the fast
-store fills with material the slow store never sees, and the slow store publishes judgements
-the fast store cannot check.
+For whoever runs this board or a copy of it. What the page shows and where its labels end stands in the
+[README](README.md).
 
-The rule that keeps them coherent: **each store owns one thing, and neither writes to the
-other.**
+## What you need
 
-    a private tracker   owns JUDGEMENTS   which numbers were deflated, which questions
-    (local, not here)                     have a dated resolution, what the reading was
+- Linux, Git and Python 3.12 or newer. No packages.
+- For the labels: [Ollama](https://ollama.com) with `gemma4:12b`. Without it the fixed rules set what they
+  can, and the rest stays "not assessed".
+- For the notices: Ollama with `qwen3.8:latest`, a model of 27 billion parameters.
+- For the prices: keys of Finnhub and FRED, and of Twelve Data for the times when Finnhub fails (the free
+  plans are enough), in `~/.config/nmai/keys.env`, one `NAME=value` in a line: `FINNHUB_API_KEY`,
+  `FRED_API_KEY`, `TWELVEDATA_API_KEY`. Without that file `refresh.sh` skips the prices.
 
-    the board           owns INTAKE       what was published, when, by whom, with which
-    (public)                              figures, quoted verbatim with offsets
+## Refresh
 
-Source class can cross into a Research Protocol intake record only as `source_class_tier` metadata.
-It cannot accept, reject or prioritise a claim. The executable source is `tier_map.json` under
-`source_types`; claim relationship, reliability rating, evidence coverage, primary-link status
-and review status remain separate.
+`./refresh.sh` runs the steps listed in the [README](README.md#for-the-maintainer) and builds the page. It
+commits and publishes nothing. Look at the result with
 
-## Public harness landscape
+    python3 -m http.server 8123 --bind 127.0.0.1     # then open http://127.0.0.1:8123
 
-`harnesses.json` is a versioned directory of source types, not a copied league table and not a
-read from a private working tree. OpenLabor carries a channel-specific usage ranking. HarnessMatch
-keeps eight usage channels, documented capabilities and evidence separate. Best of Agent
-Harnesses is a curated discovery catalogue. HarnessRank supplies a controlled comparison
-of four tools with data of 24 June 2026.
+**If it ends with an error,** do not publish the page. A failed build stops the script at once, and
+`index.html` stays as it was. After any other failed step the script goes on, builds the page and names the
+failed steps at the end. Mend the step and run it again.
 
-The board does not add usage, popularity, capability and benchmark results into one score.
-Qihoo360 Harness-Bench and Harbor remain method references rather than ranking authorities. The
-earlier PLAG IN client order is a compact project note pinned to its public evidence commit.
-`board_checks.py` rejects missing source coverage, duplicate source types, missing boundaries,
-board-authored ranks and an unpinned project note.
+It opens every new article, pauses between two requests to one site, and leaves out what `robots.txt`
+closes. The full texts stay in `article_text.json`, which Git ignores: do not publish them, since they belong
+to others.
 
-## Direction 1: tracker to board (built, 2026-07-25)
+**`python3 build.py --plain`** builds the page without source classes into the same `index.html`. Run
+`python3 build.py` again before you commit. This tells the two apart:
 
-A local generator script reads the tracker rows marked `🌐` and writes
-`registers.json`. Fail-closed: unmarked rows never publish. The §RC parser slices each row to
-its first two columns at read time, so the private columns are never bound to a variable.
+    grep -c 'body class="plainmode"' index.html      # 1 = plain, 0 = normal
 
-⛔ It generates. You review, you commit. It never touches git and never edits the tracker.
+## Publish
 
-⚠️ The public `settles` and `matters` fields are hand-written and carried forward by row id.
-When you write them, you are moving material across the boundary by hand. Check that what you
-write is a public fact rather than a private read of one.
+Four commands, in this order:
 
-## Direction 2: board to tracker (BUILT 2026-07-31, `suggest_register_rows.py`)
+    git pull --rebase origin main                         # first the commits of the market job
+    ./refresh.sh
+    python3 board_checks.py && git add -A && git commit   # a broken board is not committed
+    git push origin main                                  # live after about a minute
 
-The board must never write a tracker row, because a tracker row is a judgement. What it can
-do is **nominate candidates** into a dated file that you read and act on, or ignore.
+- **Pull first, always.** On weekdays [a job](.github/workflows/market.yml) commits new prices to
+  `origin/main` twice a day. Without the pull, the push of a finished run is refused. (In a copy the job
+  needs the keys as repository secrets.)
+- **A conflict on `data/market.json`** means that you pulled after the refresh. Keep your side; the next
+  refresh writes the file anew. During a rebase `--theirs` is your own commit, although it reads otherwise:
 
-Screening rules, all of which reuse labels the board already carries:
+      git checkout --theirs data/market.json data/market_history.json
+      git add data/market.json data/market_history.json
+      git rebase --continue
 
-    §DR candidate    a figure span + source tier 4 or 5 + denominator_stated = N
-                     (a quantitative claim from a party with an incentive, with no
-                     stated base). Emit the verbatim span, the URL, the tier.
+- **Never `git push --force`.** It deletes the commits of the job.
+- **A clone brings no commit hook.** Nothing checks a commit for you, so run `board_checks.py` yourself.
 
-    §RC candidate    a span containing a future date, or an item whose text names a
-                     scheduled event (expiry, deadline, auction, hearing, effective date).
-                     Emit the date, the span, the URL.
+The foot of the page says when it was built:
 
-Output is a markdown list written to `register_candidates_<date>.md` in this folder. It is
-not `registers.json` and it is not the tracker. Nothing published, nothing decided.
+    curl -sL https://nmairesearch.github.io/ai-news-board/ | grep -oE 'Page built [^<]*'
 
-⛔ **The §RC screen reads `article_text.json`, not the spans, and that is structural.** Spans
-are sentences containing a figure, and `extract_spans.py` filters dates out of its figure set
-because most digits in an article are dates and version numbers. A sentence like "the
-consultation closes on 16 September" carries no other number, so it never becomes a span.
-Measured over the whole span store on 2026-07-31: 46 spans matched a date pattern, 2 held a
-scheduled-event word, and 0 held both. The text cache is gitignored, so this half only runs
-on a machine that has fetched articles; when the cache is absent the screen says it skipped.
+## Publish every day without a person
 
-⚠️ First run: 19 deflation candidates, 1 calendar candidate. The calendar hit arrived wrapped
-in page furniture, because the sentence splitter runs over raw cached text. Read it as a
-pointer to the article, not as copy.
+`python3 daily_publish.py` refreshes, checks, commits and pushes, and then compares the live page with
+`index.html`. With `--check-only` it only checks. The timer that starts it is not in this repository.
 
-⛔ Do not have the board suggest the CORRECTED figure for a §DR row. The deflation is the
-call, and a model proposing both the error and its correction is the cascade trap: it would
-launder a guess through a format that looks audited.
+It publishes machine labels that no person has read, and the page says so. It never merges, rebases,
+force-pushes, skips a hook or sets a human judgement.
 
-## The refresh rule: no cell displays under a date it does not have
+It stops, and publishes nothing, when `main` and its upstream differ, when a file has changed that the refresh
+does not write, when a sweep is running, or when a step, a check or a test fails. What a stopped run has
+changed stays in the folder, and the next run does not start over it: a person has to check and commit it, or
+take it back. If GitHub serves the new page late, the run ends with an error although the push has gone out.
 
-Four things refresh on different clocks: the market Action twice a weekday, the feed when it
-is run, the registers when they are regenerated, the page when it is built. Anything that
-prints one timestamp over several of them will be wrong.
+## The sweep for notices
 
-The rule, applied to the market strip on 2026-07-31 and the pattern for anything similar:
+    SURVEILLANCE_LOCAL_PACKS=off python3 sovereign_watch.py --sweep
+    python3 sovereign_watch.py --status
 
-1. The **freshest** value in the payload sets the reference date, not the first one, and not a
-   nominated series.
-2. Every cell carries **its own** date, and a cell behind the reference is marked in visible
-   text, not only in a tooltip.
-3. A percentage states the window it covers. A gap in a source series makes the move longer
-   than a day, and calling it a daily change would be wrong.
+It reads the feeds of the offices, judges new documents with the model and builds the page again. `refresh.sh`
+does not run it: run it between the pull and the refresh.
 
-⛔ Do not flatten the spread by showing only the oldest date or hiding the stale cells. The
-spread is real and per-source: FRED runs a trading day behind by design, Finnhub is live, and
-a market closed on a day has no later price. Reporting the spread is correct.
+- **`off`** says that you do not have the private rule files which the maintainer's sweep also watches.
+  Without it a missing folder is an error. With it a sweep always counts as incomplete.
+- **One sweep** checks up to 120 documents and asks the model at most six times, within nine minutes. The
+  rest waits for the next sweep; no time is promised for emptying the queue.
+- **It ends with an error only when a person has something to do,** and prints each point after `FOR A
+  PERSON:`. That is a source silent for more than three days, a model out of reach, a document set aside
+  unread or too long for the model, or a desktop notice that could not be shown. An empty feed counts as
+  silent, even where that may be right.
+- **A desktop notice about a document** (Linux, `notify-send`) comes only for priority 1 or 2 with a possible
+  new duty. After a crash it can come twice.
+- Captured pages, bulletins and logs stay on your computer; Git ignores them.
+- `sovereign_watch_schedule.sh` is an example for cron. Read it before you use it.
 
-## What must not flow, in either direction
+## Settings
 
-- The interest watchlist. Public intake stays broad, or the board is a personal feed with a
-  method attached.
-- Unmarked register rows, by construction rather than by care.
-- Outcomes into the calendar. §RC's own note holds: the observable is the point, not the
-  result. A row past its date retires; it does not acquire a verdict from a script.
+| Setting | Default | What it does |
+|---|---|---|
+| `LABEL_MODEL`, `LABEL_CTX` | `gemma4:12b`, `32768` | The model for the labels and its context. The older names `QWEN_MODEL` and `QWEN_CTX` still work. |
+| `SURVEILLANCE_MODEL` | `qwen3.8:latest` | The model for the notices. |
+| `OLLAMA_HOST` | `http://localhost:11434` | Where Ollama answers. `refresh.sh` itself looks for it only at the default. |
+| `RATINGS_PATH` | a private file | A list of sources by track record. Without it no source gets a caution or is blocked. |
+| `FEED_MAX_AGE_DAYS` | `30` | The age limit for news. The other limits stand in `fetch_feeds.py`. |
 
-## Known gaps
+## Make a copy your own
 
-- A published row whose date has passed still renders. Retiring is manual: remove the `🌐`.
-- Month-precision dates default to the 1st. `late-` and `end-` map to the last day, `mid-` to
-  the 15th. A bare "Dec 2026" therefore reads as 1 December, which is early for anything that
-  happens later in the month.
+| Where | What to change |
+|---|---|
+| `fetch_feeds.py`, `fetch_vendor_news.py`, `sovereign_watch.py` | The sources (`FEEDS`, `SITEMAPS`, `REGULATORY_TARGETS`) and the kind of each address (`DOMAIN_TYPE`) |
+| `tier_map.json`, `stake_map.json`, `org_registry.json`, `topic_registry.json`, `ticker_map.json` | Classes, owners, names, topics with their research, share symbols |
+| `items.json`, `registers.json`, `watch_calendar.json`, `harnesses.json`, `upcoming_models.json`, `gov_conflict.json` | Examples, registers, calendar and archive, all kept by hand |
+| `board_page.py`, `board_words.py` | `DISCLOSURE`, `CONFLICT` and `MAKERS` say who made this board; `PAGE` and `CODE_URL` are its addresses |
+| `text_version.py`, `daily_publish.py` | More addresses: `PAGE`, `REPOSITORY`, `FEEDBACK`, `PAGES_URL` |
+| `404.html` | A copy of the main site's page, to be renewed by hand when that one changes |
 
-## Unattended public refresh boundary
+Some tests and checks hold the words and sources of this board, so they have to change along.
 
-Sovereign Watch records incomplete source coverage explicitly. Its captured-source assessments,
-pending work and notification outbox are committed through recoverable state transitions. The
-sweep and publisher share `logs/board-writer.lock`. A publisher that encounters an active sweep
-stops; it does not race a writer or alter the timer. The full source cache remains local and ignored
-by Git. The declared lookback and per-pass limits are documented in README.md.
+## Data and page
 
-`daily_publish.py` may automate intake, extraction, deterministic labels, local-model labels,
-entity resolution, source relationships, article-linked primary-source extraction, market data,
-model releases, the archive and the static build. It does not run a general paper or dataset
-search. Each machine output remains visibly unreviewed.
+- `build.py` reads and checks the data. `board_page.py` turns them into HTML, `board_words.py` puts the stored
+  phrases into plain words, and `board_page.css` and `board_page.js` go into `index.html`, which stands alone.
+- A part whose data file is missing says "not available today", and `board_checks.py` names it. Without the
+  style, the script or a sound `watch_calendar.json` the build stops.
+- `watch_calendar.json` is the source of the calendar on the page and of `AI_OUTLOOK.ics`. The daily publisher
+  does not touch it: change it by hand, build, check and commit.
+- `registers.json` comes from a private working table. Only rows marked for publication are read, and the
+  public words are written by hand. A row stays after its date has passed until somebody takes it out. A month
+  without a day is stored as its first day.
+- `register_candidates_*.md`, which Git ignores, names figures and dates worth a look. It proposes no
+  corrected figure: that stays a person's work.
+- `python3 archive.py --due` lists five older announcements to look at again (`-n 10` for ten). What came of
+  them is for a person to say, in `archive.json`.
+- Every price keeps its own date. A price that could not be fetched is carried forward and says so.
 
-It may also publish Sovereign Watch classifications as unverified machine candidates. Source
-queue priority controls processing order only. Evaluated substantive priority, evaluation method,
-model identity, human review state and legacy raw priority are separate schema-versioned fields.
-A failed or malformed evaluation is explicit unassessed data and cannot inherit P1 or P2 from the
-source queue. Notifications require an evaluated local-model P1 or P2, a named model and the
-duty-shift predicate. Legacy rows with missing provenance remain unassessed while preserving their
-raw historical priority.
+**Labels** in `feed_items.json`: `denominator_stated` is `Y`, `partial`, `N`, `n/a` (no numbers) or `?` (not
+assessed). `evidence_method`, `evidence_coverage` and `label_evidence` say how it was made and on how much
+text, `content_hash` and `evidence_hash` on which text. `reviewed` is true only after a person.
 
-The retired N = 20 model comparison recorded Qwen agreement on 19 of 20 records, equal to the
-always-no baseline of 19 of 20, N = 20. Positive recall was 0 accepted positives out of 1
-comparator-positive record, N = 1 positive. The files remain recoverable from Git history and
-contain model outputs but no independently reviewed gold labels. These figures do not support a
-precision claim or autonomous legal review.
+**Notices** in `data/regulatory_alerts.json`: `source_queue_priority` is only the order of work.
+`substantive_priority`, 1 to 5, stands where the record says how it was judged (`evaluation_method`, `model`);
+`legacy_raw_priority` is an old value that does not. `source_capture_url` is the page that was read; it can
+differ from the notice's own address, and the captured text is not published. To repeat
+`selected_text_sha256`, extract the text with `document_text` in `sovereign_intake.py`, join the stated ranges
+with `\n[... omitted source text ...]\n` and hash the UTF-8 bytes.
 
-The unattended route must stop on a dirty non-generated path, stale inherited output,
-upstream divergence, a failed refresh stage, malformed data, a failed unit test, a diff-check
-failure, a rejected commit or a rejected push. It never writes a tracker row, changes a
-review status, resolves a legal call, merges, rebases or force-pushes.
-
-Sovereign bulletins, the JSONL event stream and the schedule log are local runtime evidence. They
-are ignored by Git and cannot enter the unattended publication allowlist. Local jurisdiction-pack
-changes are hashed and notified locally, but their paths and contents do not enter the public
-regulatory alert bank.
+**The class of a source** may sort incoming material elsewhere. It is not to be used as a score of truth or
+quality, to exclude a source, to accept a claim or to set a priority.

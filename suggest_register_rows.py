@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""suggest_register_rows.py (stdlib only) - direction two of the pipeline.
+"""suggest_register_rows.py (stdlib only) - names candidates for the private tracker.
 
 The board pulls feeds most days. The private tracker is worked in sessions. Left alone the
 fast store fills with material the slow store never sees. This closes that gap without

@@ -45,7 +45,7 @@ PROMPT_CHAR_BUDGET = int(os.environ.get(
 
 DENOM_VALUES = {"Y", "partial", "N", "n/a"}
 
-# ⛔ claim_type RETIRED 2026-07-31, his call. Two readers at full coverage over 38 items
+# ⛔ claim_type RETIRED 2026-07-31. Two readers at full coverage over 38 items
 # scored kappa 0.52 on headlines and 0.56 given the article opening plus figure spans, so
 # article context did not fix it and no ground truth exists to score against. The model is
 # now asked only what the spans could not settle.

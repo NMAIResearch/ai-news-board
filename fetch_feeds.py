@@ -21,7 +21,7 @@ from email.utils import parsedate_to_datetime
 
 from url_identity import canonical_url
 
-# ↻ [2026-07-30, his call] Drop feed items older than this at intake. Low-volume feeds
+# ↻ [2026-07-30] Drop feed items older than this at intake. Low-volume feeds
 # return posts from months back, so the board was carrying items dated January and May 2026
 # among the current ones; day grouping made them visible.
 # ⚠️ An item with an UNPARSEABLE date is KEPT, not dropped. Dropping on a parse failure
