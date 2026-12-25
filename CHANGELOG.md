@@ -31,6 +31,8 @@ Dated, descriptive, newest first. Method changes and defects found, not every co
   the last 7, about 20 KB. The page is over a megabyte, so a program that reads only its start misses most of the news.
   `build.py` writes both in one run, and the daily publisher sends both.
 - The page has a description, for search engines and AI assistants.
+- **The four harness sites were looked up again.** Each entry now says how old the site's own data are. HarnessRank was listed
+  as "results pending"; it shows results for four tools, which its raw page does not mention because a script adds them.
 
 ## 2026-12-23
 

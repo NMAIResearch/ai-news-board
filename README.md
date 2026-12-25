@@ -473,8 +473,10 @@ separate:
 - OpenLabor records attributed OpenRouter token, request and model-share activity.
 - HarnessMatch separates eight public usage channels from documented capabilities and evidence.
 - Best of Agent Harnesses is a curated discovery catalogue with machine-readable data.
-- HarnessRank publishes a controlled same-model comparison method. No full result rows were
-  available on the checked date.
+- HarnessRank publishes a controlled same-model comparison with results for four tools, data of
+  24 June 2026. A script puts them on the page, and the raw page still says that there are none.
+
+Each entry says how old its source's own data are: three of the four are not renewed regularly.
 
 `harnesses.json` does not copy a moving league table or calculate a winner. Usage, popularity,
 documented capability and controlled task performance retain their own denominators and limits.

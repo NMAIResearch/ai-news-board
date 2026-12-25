@@ -2,7 +2,7 @@
   "schema_version": 2,
   "title": "Coding-harness landscape",
   "scope": "A source-separated guide to public harness usage signals, catalogues and controlled benchmark methods. It does not combine unlike measures or select one best harness.",
-  "checked_date": "2026-08-31",
+  "checked_date": "2026-12-25",
   "method": {
     "order": "Sources are grouped by the question they can answer. No composite rank is calculated.",
     "limits": "Usage, popularity, documented capability and controlled task performance describe different populations and denominators. A missing measure remains unassessed and no source is treated as proof of general quality."
@@ -12,25 +12,25 @@
       "id": "openlabor",
       "name": "OpenLabor Harness Ranking",
       "source_kind": "usage-ranking",
-      "status_label": "OpenRouter usage",
+      "status_label": "OpenRouter usage, snapshot of 29 August 2026",
       "url": "https://openlabor.ai/ranking/harness/",
       "observed_signal": "Attributed OpenRouter tokens, requests and model share over selectable time windows.",
-      "boundary": "This observes one routing channel. It does not establish active users, total adoption, privacy, safety or harness quality."
+      "boundary": "This observes one routing channel. It does not establish active users, total adoption, privacy, safety or harness quality. The page is a snapshot of 29 August 2026 and says that nothing on it updates by itself."
     },
     {
       "id": "harnessmatch",
       "name": "HarnessMatch",
       "source_kind": "multi-source-catalogue",
-      "status_label": "Source-separated comparison",
+      "status_label": "Source-separated comparison, sources last checked on 21 September 2026",
       "url": "https://harnessmatch.dev/",
       "observed_signal": "Documented capabilities, operating models, evidence coverage and eight separate public usage views.",
-      "boundary": "Its usage channels retain their native denominators. Popularity, capability and benchmark evidence are not added into one score."
+      "boundary": "Its usage channels retain their native denominators. Popularity, capability and benchmark evidence are not added into one score. The site gives 21 September 2026 as its latest source check."
     },
     {
       "id": "best-of-agent-harnesses",
       "name": "Best of Agent Harnesses",
       "source_kind": "curated-catalogue",
-      "status_label": "Discovery catalogue",
+      "status_label": "Discovery catalogue, rescored every week",
       "url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses",
       "observed_signal": "A curated project catalogue with categories, editorial attributes, activity signals and machine-readable data.",
       "boundary": "Its ordering uses editorial relevance and GitHub signals. It is useful for discovery, not a controlled adoption or performance benchmark."
@@ -39,10 +39,10 @@
       "id": "harnessrank",
       "name": "HarnessRank",
       "source_kind": "controlled-benchmark",
-      "status_label": "Method published, results pending",
+      "status_label": "Controlled benchmark, results for four tools, June 2026",
       "url": "https://harnessrank.net/",
-      "observed_signal": "A same-benchmark, same-model and same-effort repeated-run comparison method.",
-      "boundary": "No full benchmark rows were published at the checked date. The method is visible, but there is no result table to reproduce or rank."
+      "observed_signal": "Pass rate, tokens and cost of four tools on the same benchmark, with the same model at the same effort, over repeated runs.",
+      "boundary": "One benchmark (terminal-bench-2.1), one model (GPT-5.5 at medium effort) and three to five runs for each tool, data of 24 June 2026. The stated spreads of the four results overlap. The board has not repeated the runs."
     }
   ],
   "method_references": [

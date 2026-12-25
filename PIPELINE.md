@@ -24,8 +24,8 @@ and review status remain separate.
 `harnesses.json` is a versioned directory of source types, not a copied league table and not a
 read from a private working tree. OpenLabor carries a channel-specific usage ranking. HarnessMatch
 keeps eight usage channels, documented capabilities and evidence separate. Best of Agent
-Harnesses is a curated discovery catalogue. HarnessRank supplies a controlled-comparison method
-but had no full result rows on the checked date.
+Harnesses is a curated discovery catalogue. HarnessRank supplies a controlled comparison
+of four tools with data of 24 June 2026.
 
 The board does not add usage, popularity, capability and benchmark results into one score.
 Qihoo360 Harness-Bench and Harbor remain method references rather than ranking authorities. The

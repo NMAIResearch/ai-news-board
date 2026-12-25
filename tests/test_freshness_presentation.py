@@ -62,8 +62,8 @@ class FreshnessPresentationTests(unittest.TestCase):
                                  "surveillance_store.json": {"last_run": "2026-12-23T06:00:00.5+00:00"},
                                  "releases.json": {"generated": "2026-12-24 18:21 UTC", "releases": []}})
         said = lambda now: in_browser(page, """return [one('.state').querySelectorAll('.stale').map(x => x.textContent), all('[data-age]').map(x => x.textContent)];""", now=now)
-        late, ages = said("2026-12-24T18:30:00Z")
-        self.assertEqual(late, [" (not renewed for 4 days)", " (not renewed for over a day)", ""])
+        self.assertEqual(said("2026-12-24T18:30:00Z")[0], [" (not renewed for 4 days)", " (not renewed for over a day)", ""])
+        ages = said("2099-01-01T00:00:00Z")[1]          # these dates stand in the real files and are renewed by hand
         self.assertTrue(ages and all(re.fullmatch(r", \d+ days ago", a) for a in ages))
         self.assertEqual(said("2026-12-21T05:00:00Z")[0][0], "")
         head, rest = page.split('<p class="state">', 1)[1].split("</p>", 1)
