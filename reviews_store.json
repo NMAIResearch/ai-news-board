@@ -41348,13 +41348,13 @@
   "label_source": "machine"
  },
  "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/": {
-  "denominator_stated": "N",
+  "denominator_stated": "?",
   "auto_labelled": true,
   "auto_labelled_by": "gemma4:12b",
-  "label_evidence": "model read all 20 figure-sentence(s); 0 of 20 figure-sentence(s) matched a base cue",
-  "evidence_method": "local-model",
+  "label_evidence": "model returned an invalid denominator label",
+  "evidence_method": "unassessed",
   "evidence_coverage": {
-   "seen": 20,
+   "seen": 0,
    "total": 20
   },
   "label_schema_version": 2,
@@ -44767,6 +44767,22 @@
   "label_schema_version": 2,
   "content_hash": "185864cee090cccff423d79ca35a430381bb924708964431d29db92ed08f8113",
   "evidence_hash": "069ae8f49802a698145b27c60ecb526c7347314ef00acf878e313268451f2b9a",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 3 figure-sentence(s); 1 of 3 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 3,
+   "total": 3
+  },
+  "label_schema_version": 2,
+  "content_hash": "748084f3133aa81fffbf78ce23b9765e67ab2be04cac16d9d8d33c1ce7bb26d7",
+  "evidence_hash": "c457fca35e13473b7803693d1a7367265a78b985c7db2046518b6877560ae908",
   "reviewed": false,
   "label_source": "machine"
  }

@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-25 18:14 UTC",
+ "generated": "2026-12-26 18:14 UTC",
  "window_days": 60,
  "counts": {
   "total": 103,
-  "closed": 38,
-  "open_weights": 65
+  "closed": 37,
+  "open_weights": 66
  },
  "releases": [
   {
@@ -25,6 +25,18 @@
    "id": "tencent/hy4.1-flash",
    "date": "2026-12-24",
    "url": "https://openrouter.ai/tencent/hy4.1-flash",
+   "context_length": 1048576,
+   "evidence": "open-weights",
+   "evidence_note": "weights published at huggingface.co/tencent/Hy4.1-flash; downloadable and hashable",
+   "hf_id": "tencent/Hy4.1-flash",
+   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
+  },
+  {
+   "lab": "Tencent",
+   "model": "Tencent: Hy4.1 flash (TEE)",
+   "id": "tencent/hy4.1-flash:tee",
+   "date": "2026-12-24",
+   "url": "https://openrouter.ai/tencent/hy4.1-flash:tee",
    "context_length": 1048576,
    "evidence": "open-weights",
    "evidence_note": "weights published at huggingface.co/tencent/Hy4.1-flash; downloadable and hashable",
@@ -1226,18 +1238,6 @@
    "date": "2026-10-28",
    "url": "https://openrouter.ai/particle-ai/particle-1",
    "context_length": 1048576,
-   "evidence": "closed",
-   "evidence_note": "served over an API only; no artefact to inspect",
-   "hf_id": "",
-   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
-  },
-  {
-   "lab": "OpenAI",
-   "model": "OpenAI: GPT-6.1 Terra Pro",
-   "id": "openai/gpt-6.1-terra-pro",
-   "date": "2026-10-26",
-   "url": "https://openrouter.ai/openai/gpt-6.1-terra-pro",
-   "context_length": 1050000,
    "evidence": "closed",
    "evidence_note": "served over an API only; no artefact to inspect",
    "hf_id": "",
