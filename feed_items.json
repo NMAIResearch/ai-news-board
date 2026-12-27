@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-26 18:13 UTC",
+ "fetched": "2026-12-27 20:16 UTC",
  "items": [
   {
    "entity": "",
@@ -44,6 +44,201 @@
    "entity_basis": "unresolved"
   },
   {
+   "entity": "Google",
+   "headline": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "date": "Sun, 27 Dec 2026",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "n/a",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "techcrunch.com",
+     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "rule",
+   "evidence_coverage": {
+    "seen": 0,
+    "total": 0
+   },
+   "label_evidence": "no figure in 3694 chars of article text",
+   "content_hash": "ed2cfea5547172d1e59d0a1a5c34a5e54c7702436ab1c0464abb14103415c9a2",
+   "evidence_hash": "8829d9959029a740f74f507a069fcea0fa512cb34de941184a47cbfb4ce15b1f",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "Google",
+     "count": 8
+    },
+    {
+     "name": "OpenAI",
+     "count": 4
+    },
+    {
+     "name": "Anthropic",
+     "count": 4
+    },
+    {
+     "name": "Microsoft",
+     "count": 1
+    },
+    {
+     "name": "Meta",
+     "count": 1
+    },
+    {
+     "name": "Amazon",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "cryptography",
+   "entity_basis": "headline"
+  },
+  {
+   "entity": "",
+   "headline": "Asia-Pacific ends 2026 on high cyber alert",
+   "date": "Sun, 27 Dec 2026",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "N",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "techcrunch.com",
+     "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 5,
+    "total": 5
+   },
+   "label_evidence": "model read all 5 figure-sentence(s); 0 of 5 figure-sentence(s) matched a base cue",
+   "content_hash": "d50d4dd70c9c7758d88f6efc0d7196a22b8d6ac48a00ad3d320e183f631e26f1",
+   "evidence_hash": "e58ad88d1ddd89beab7d87435be81b515ff606c863c642c760b589919ce8c03d",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "OpenAI",
+     "count": 2
+    },
+    {
+     "name": "Anthropic",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "Japan",
+   "entity_basis": "unresolved"
+  },
+  {
+   "entity": "",
+   "headline": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "date": "Sat, 26 Dec 2026",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "N",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "techcrunch.com",
+     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 2,
+    "total": 2
+   },
+   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
+   "content_hash": "0b36ce017b492e0adc21877db8d5841ce6c00744475ed7dd092aaa69f2f6425a",
+   "evidence_hash": "013731ca54eebeb55f18c570a9e15ddfc6db899241c8c3266532e744c21ee95d",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "Google",
+     "count": 3
+    },
+    {
+     "name": "OpenAI",
+     "count": 1
+    },
+    {
+     "name": "Anthropic",
+     "count": 1
+    },
+    {
+     "name": "xAI",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "Binance",
+   "entity_basis": "unresolved"
+  },
+  {
+   "entity": "",
+   "headline": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "date": "Sat, 26 Dec 2026",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "Y",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "techcrunch.com",
+     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 7,
+    "total": 7
+   },
+   "label_evidence": "model read all 7 figure-sentence(s); 0 of 7 figure-sentence(s) matched a base cue",
+   "content_hash": "4799574ddc943f1e28147871efdec58af0d110523d6764885758ce04a178b2bc",
+   "evidence_hash": "9a4be8400c8a2522b4cb2ebc74f0cd188919aed3d06f76bea38b0c117beca66a",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "OpenAI",
+     "count": 5
+    },
+    {
+     "name": "Anthropic",
+     "count": 3
+    },
+    {
+     "name": "Google",
+     "count": 3
+    }
+   ],
+   "publisher_topic": "Anthropic",
+   "entity_basis": "tags-name-3-orgs"
+  },
+  {
    "entity": "",
    "headline": "2026 was the year AI pace-quitting became a thing",
    "date": "Fri, 25 Dec 2026",
@@ -59,19 +254,19 @@
      "source_tier": 3
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 3 figure-sentence(s); 1 of 3 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 3,
     "total": 3
    },
-   "label_evidence": "model read all 3 figure-sentence(s); 1 of 3 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "748084f3133aa81fffbf78ce23b9765e67ab2be04cac16d9d8d33c1ce7bb26d7",
    "evidence_hash": "c457fca35e13473b7803693d1a7367265a78b985c7db2046518b6877560ae908",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "OpenAI",
@@ -246,189 +441,6 @@
    ],
    "publisher_topic": "Apps",
    "entity_basis": "product:ChatGPT"
-  },
-  {
-   "entity": "OpenAI",
-   "headline": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-   "date": "Wed, 23 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "n/a",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "techcrunch.com",
-     "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
-   "auto_labelled": true,
-   "label_evidence": "no figure in 2345 chars of article text",
-   "evidence_method": "rule",
-   "evidence_coverage": {
-    "seen": 0,
-    "total": 0
-   },
-   "label_schema_version": 2,
-   "content_hash": "fba43aff6a67b790a610ede207abd4398a56a0cd9ee8f8f4b9b86de0f5dbcc08",
-   "evidence_hash": "ed55aff5a69c2692e53835fb6b741f0af87c647b63ffbe6efacd4ba9591ffd00",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [
-    {
-     "name": "OpenAI",
-     "count": 12
-    },
-    {
-     "name": "Anthropic",
-     "count": 3
-    },
-    {
-     "name": "xAI",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "sam altman",
-   "entity_basis": "headline"
-  },
-  {
-   "entity": "Anthropic",
-   "headline": "Inside Anthropic, AI agents run the show and humans try to catch up",
-   "date": "Wed, 23 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "Y",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "techcrunch.com",
-     "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 3,
-    "total": 3
-   },
-   "label_schema_version": 2,
-   "content_hash": "06e3bc01686f6d1706762cfaf17a91c2f161bdedca5b9e3c8c4835e148ab8d62",
-   "evidence_hash": "5fe48e1b8e950ac315c2bd89c4898b07ad8ea5a5f5f5c9196ff9f1b4283abc33",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [
-    {
-     "name": "Anthropic",
-     "count": 16
-    },
-    {
-     "name": "OpenAI",
-     "count": 2
-    },
-    {
-     "name": "Nvidia",
-     "count": 2
-    },
-    {
-     "name": "xAI",
-     "count": 1
-    },
-    {
-     "name": "Hugging Face",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "Anthropic",
-   "entity_basis": "headline"
-  },
-  {
-   "entity": "",
-   "headline": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-   "date": "Wed, 23 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "partial",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "techcrunch.com",
-     "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 2 figure-sentence(s); 1 of 2 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 2,
-    "total": 2
-   },
-   "label_schema_version": 2,
-   "content_hash": "71596853a5d4831ebd1732210fea020667810ab37ec532c64e464fa390ec2e0e",
-   "evidence_hash": "658fa0848dd2fae11a9d1a81951a9b1121754ce903cd6c457b7b460f9dc647f6",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [
-    {
-     "name": "OpenAI",
-     "count": 1
-    },
-    {
-     "name": "Anthropic",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "cloudflare",
-   "entity_basis": "unresolved"
-  },
-  {
-   "entity": "",
-   "headline": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-   "date": "Tue, 22 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "partial",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "techcrunch.com",
-     "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 9 figure-sentence(s); 0 of 9 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 9,
-    "total": 9
-   },
-   "label_schema_version": 2,
-   "content_hash": "3aea6fde1eb4e9727dd3cda8b76b5d25da605cd6654a6b89ddac3b5575aa8c87",
-   "evidence_hash": "25498d297f3c45d159031271e57a8178a252fbaf69760665170c54782454e72c",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [
-    {
-     "name": "Anthropic",
-     "count": 2
-    },
-    {
-     "name": "OpenAI",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "friend",
-   "entity_basis": "unresolved"
   },
   {
    "entity": "Nvidia",
@@ -1201,6 +1213,39 @@
   },
   {
    "entity": "Google DeepMind",
+   "headline": "Dedicated cryptanalysis safeguards for Gemini",
+   "date": "Sun, 27 Dec 2026",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "N",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "deepmind.google",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+     "source_type": "vendor-own",
+     "source_tier": 5
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 39,
+    "total": 39
+   },
+   "label_evidence": "model read all 39 figure-sentence(s); 1 of 39 figure-sentence(s) matched a base cue",
+   "content_hash": "f3fc6ddfbda84cfe91f78c1b295b00a1e15548ebc2815e6bd9a863cbc1b321c0",
+   "evidence_hash": "96ff8d6e7ca96e5aaaba17cc4b909d3f76e4ad136d1cd0bbbbfab8db73d812f6",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [],
+   "publisher_topic": "",
+   "entity_basis": "product:Gemini"
+  },
+  {
+   "entity": "Google DeepMind",
    "headline": "Bringing real-time security oversight to AI agents",
    "date": "Tue, 22 Dec 2026",
    "topic": "",
@@ -1215,18 +1260,18 @@
      "source_tier": 5
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "label_evidence": "too little text was read: 77 characters, and the board asks for at least 500",
    "evidence_method": "unassessed",
    "evidence_coverage": {
     "seen": 0,
     "total": 0
    },
-   "label_evidence": "too little text was read: 77 characters, and the board asks for at least 500",
+   "label_schema_version": 2,
    "content_hash": "a6db474553801ad352bd2c6f1c3dd2d158dd1c1c6d92ca227b1a1b4b0d6c6740",
    "evidence_hash": "9674cfa634bed2d6c60d04cccb65947cad5d1bf9137a968fd56f01ca6cff397a",
-   "label_schema_version": 2,
-   "auto_labelled": true,
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [],
    "publisher_topic": "",
    "entity_basis": "site"
@@ -1247,19 +1292,19 @@
      "source_tier": 5
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 6 figure-sentence(s); 2 of 6 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 6,
     "total": 6
    },
-   "label_evidence": "model read all 6 figure-sentence(s); 2 of 6 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "06454c283822c3bf0c4050f8d6be97ae0007355378a69aee9b90b17498cb326b",
    "evidence_hash": "4fe9b96fdb8e9fd4ba4cc9a537ec9fac5f0ea75d7f7b66ed99ec8fc7307ecf3f",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [
     {
      "name": "Apple",
@@ -1285,19 +1330,19 @@
      "source_tier": 5
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 21 figure-sentence(s); 3 of 21 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 21,
     "total": 21
    },
-   "label_evidence": "model read all 21 figure-sentence(s); 3 of 21 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "e3621475568565bc28915061374b234add57b9174e53cfa557968840e45a838f",
    "evidence_hash": "027615e15cddf8f438d42fbc82a4f98839d17254ea6d71a0d6e73ce7919fe362",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [],
    "publisher_topic": "None",
    "entity_basis": "product:Gemini"
@@ -1318,19 +1363,19 @@
      "source_tier": 5
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model returned an invalid denominator label",
    "evidence_method": "unassessed",
    "evidence_coverage": {
     "seen": 0,
     "total": 20
    },
-   "label_evidence": "model returned an invalid denominator label",
+   "label_schema_version": 2,
    "content_hash": "9852bf7a2a510423d30204a595460db72e91301b7d17c16efb7076a2a7cb647b",
    "evidence_hash": "cac734f26025d251d6608ac00078e7f83d492582d7427445a4662d22e967604e",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [],
    "publisher_topic": "None",
    "entity_basis": "product:Lyria"
@@ -1351,19 +1396,19 @@
      "source_tier": 5
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 15 figure-sentence(s); 2 of 15 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 15,
     "total": 15
    },
-   "label_evidence": "model read all 15 figure-sentence(s); 2 of 15 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "8ac9df7d64c7fe00cded1f04a95dca7204416766012618fe5d6187ddbd96fc16",
    "evidence_hash": "05b32914893077a83cf44e11a4e7c0aabc67a1e4f0d41aaf474ca72baadbde01",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [],
    "publisher_topic": "None",
    "entity_basis": "product:Gemini"
@@ -1384,19 +1429,19 @@
      "source_tier": 5
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 10 figure-sentence(s); 1 of 10 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 10,
     "total": 10
    },
-   "label_evidence": "model read all 10 figure-sentence(s); 1 of 10 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "623c6515c456e7a8e4ac0868c5078a3a4e0ef9164b54043e135a4eedd585bab4",
    "evidence_hash": "199080f02783386405dda8d118bf59f5d30b3d7d8f228c3d4cfb70d03656a3b1",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [],
    "publisher_topic": "None",
    "entity_basis": "product:Gemini"
@@ -1417,19 +1462,19 @@
      "source_tier": 5
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 3,
     "total": 3
    },
-   "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "b3c47aa67270b2d11405c55d04ec04e4d0389566f84b6979ee3bd29dc43d8ae9",
    "evidence_hash": "28a346e4a8589baade771d4f7305432d1a3dbbc9894005c45a7e2530ad660c16",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [],
    "publisher_topic": "",
    "entity_basis": "site"
@@ -1450,53 +1495,21 @@
      "source_tier": 5
     }
    ],
-   "rating": "ok",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_evidence": "model read all 15 figure-sentence(s); 1 of 15 figure-sentence(s) matched a base cue",
    "evidence_method": "local-model",
    "evidence_coverage": {
     "seen": 15,
     "total": 15
    },
-   "label_evidence": "model read all 15 figure-sentence(s); 1 of 15 figure-sentence(s) matched a base cue",
+   "label_schema_version": 2,
    "content_hash": "8174d68ac866e0a192776a8d2a8a6eb804787dcc50b72da8d0045ab71d326583",
    "evidence_hash": "ca1ce550911f088d83e905a4c536e03eca9cddd07a8d6927140c2c63040cfe94",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
+   "rating": "ok",
    "mentions": [],
    "publisher_topic": "None",
-   "entity_basis": "site"
-  },
-  {
-   "entity": "Google DeepMind",
-   "headline": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-   "date": "Thu, 10 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "?",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "deepmind.google",
-     "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-     "source_type": "vendor-own",
-     "source_tier": 5
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "unassessed",
-   "evidence_coverage": {
-    "seen": 0,
-    "total": 0
-   },
-   "label_evidence": "too little text was read: 21 characters, and the board asks for at least 500",
-   "content_hash": "90387301cd40462827f007d5a127401749acf2e44e860c4555e07b5e7aa2b511",
-   "evidence_hash": "ed74951cb868bee55689249285a9fa20c88154f4ff438f76862f80dc73eda762",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "label_source": "machine",
-   "mentions": [],
-   "publisher_topic": "",
    "entity_basis": "site"
   },
   {
