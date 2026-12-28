@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-27 22:03 UTC",
+ "fetched": "2026-12-28 18:13 UTC",
  "items": [
   {
    "entity": "",
@@ -41,6 +41,47 @@
     }
    ],
    "publisher_topic": "cybersecurity",
+   "entity_basis": "unresolved"
+  },
+  {
+   "entity": "",
+   "headline": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "date": "Sun, 27 Dec 2026",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "n/a",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "techcrunch.com",
+     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "rule",
+   "evidence_coverage": {
+    "seen": 0,
+    "total": 0
+   },
+   "label_evidence": "no figure in 1710 chars of article text",
+   "content_hash": "cffa6e2ebe8f8b783c823f775d48d1fd59365a4db82f9271bf93d8c980448ad0",
+   "evidence_hash": "94f1eb66085eb68354514ffc60b66fa7f00b347aa6f9f49fecacdb548167759f",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "Nvidia",
+     "count": 2
+    },
+    {
+     "name": "Google",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "chip export controls",
    "entity_basis": "unresolved"
   },
   {
@@ -397,50 +438,175 @@
    "entity_basis": "unresolved"
   },
   {
-   "entity": "OpenAI",
-   "headline": "Popular to-do app Things now works with ChatGPT and Claude",
-   "date": "Thu, 24 Dec 2026",
+   "entity": "",
+   "headline": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "date": "2026-12-28T10:13",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "N",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "theverge.com",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 1,
+    "total": 1
+   },
+   "label_evidence": "model read all 1 figure-sentence(s); 0 of 1 figure-sentence(s) matched a base cue",
+   "content_hash": "1f723b5cb13483d9993a6270e7d59525aeac2326bfa07790f583bcbd51d77bc6",
+   "evidence_hash": "029b093540f1e67cb2b2180defb2e16e3306bfe9fa08b8c30f1c61e5a01c5d1e",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "Nvidia",
+     "count": 7
+    }
+   ],
+   "publisher_topic": "Politics",
+   "entity_basis": "unresolved"
+  },
+  {
+   "entity": "",
+   "headline": "I’m ready to hand my inbox over to AI",
+   "date": "2026-12-28T11:33",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "n/a",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "theverge.com",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "rule",
+   "evidence_coverage": {
+    "seen": 0,
+    "total": 0
+   },
+   "label_evidence": "no figure in 5437 chars of article text",
+   "content_hash": "1026f001b11f24ae23099d737d0d54921d836179f5ed81596e94238eb413b171",
+   "evidence_hash": "54c3420881fddd37f53c09b18817a3f14eb0eb9e25958eda15ca911ff04c6ca0",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "OpenAI",
+     "count": 2
+    },
+    {
+     "name": "Meta",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "",
+   "entity_basis": "unresolved"
+  },
+  {
+   "entity": "",
+   "headline": "The year AI broke our faith in the written world",
+   "date": "2026-12-23T13:06",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "Y",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "theverge.com",
+     "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 5,
+    "total": 5
+   },
+   "label_evidence": "model read all 5 figure-sentence(s); 0 of 5 figure-sentence(s) matched a base cue",
+   "content_hash": "9732bb14c44e3909bfdf3083b31e3ddde0eefcc56670353a3705c213742d9cc0",
+   "evidence_hash": "6bcb289a99fd7e7479b91af7943b70371d32c02ae0ca252d5eff8641767c4345",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "Nvidia",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "Report",
+   "entity_basis": "unresolved"
+  },
+  {
+   "entity": "",
+   "headline": "The AI race to where?",
+   "date": "2026-12-22T14:04",
    "topic": "",
    "claim_type": "unclassified",
    "denominator_stated": "?",
    "reviewed": false,
    "sources": [
     {
-     "name": "techcrunch.com",
-     "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+     "name": "theverge.com",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
      "source_type": "trade-press",
      "source_tier": 3
     }
    ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model returned an invalid denominator label",
+   "rating": "ok",
    "evidence_method": "unassessed",
    "evidence_coverage": {
     "seen": 0,
     "total": 1
    },
+   "label_evidence": "model returned an invalid denominator label",
+   "content_hash": "0eee07dbb21830352e8194ff5b14a7fe3dec6636dc03d350868cb3029b2b2362",
+   "evidence_hash": "ce5e22af9ecb43fb95cb99b648429edaa6219da48c161bf65dfcbcbd6b3524ba",
    "label_schema_version": 2,
-   "content_hash": "4e19684b2cd66af42a95e6860314f4fc4fbe868b58cdb48e8277cb52792b58a5",
-   "evidence_hash": "ec4756106d75ef2dfeb7fb67e347b5115ba9eeb643eeea7788a5cf341eac9334",
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
    "label_source": "machine",
-   "rating": "ok",
    "mentions": [
     {
-     "name": "Apple",
-     "count": 2
+     "name": "Anthropic",
+     "count": 10
     },
     {
      "name": "OpenAI",
-     "count": 1
+     "count": 6
     },
     {
-     "name": "Anthropic",
-     "count": 1
+     "name": "Nvidia",
+     "count": 3
+    },
+    {
+     "name": "Google",
+     "count": 2
+    },
+    {
+     "name": "Meta",
+     "count": 2
     }
    ],
-   "publisher_topic": "Apps",
-   "entity_basis": "product:ChatGPT"
+   "publisher_topic": "",
+   "entity_basis": "unresolved"
   },
   {
    "entity": "Nvidia",
@@ -679,194 +845,6 @@
    "entity_basis": "headline"
   },
   {
-   "entity": "Anthropic",
-   "headline": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-   "date": "2026-12-23T11:24",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "Y",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "theverge.com",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 2,
-    "total": 2
-   },
-   "label_schema_version": 2,
-   "content_hash": "ba7992ea7128f10177976d21f466ae8b5a91ceda2d36c211b9afa0eb902ccf16",
-   "evidence_hash": "c67564ebb0b37d0d9d8a80b6fe5789c171d23cbc379051079fe61e48a75f5f45",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [
-    {
-     "name": "Anthropic",
-     "count": 17
-    },
-    {
-     "name": "OpenAI",
-     "count": 2
-    },
-    {
-     "name": "Google DeepMind",
-     "count": 2
-    },
-    {
-     "name": "Google",
-     "count": 2
-    }
-   ],
-   "publisher_topic": "Anthropic",
-   "entity_basis": "headline"
-  },
-  {
-   "entity": "Anthropic",
-   "headline": "Claude is refusing to do a ton of math now",
-   "date": "2026-12-23T10:30",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "N",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "theverge.com",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 9 figure-sentence(s); 0 of 9 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 9,
-    "total": 9
-   },
-   "label_schema_version": 2,
-   "content_hash": "cf6a311e802b25967a60f81fe7640ac878fd513cda95c0548413e205708c2946",
-   "evidence_hash": "5ec4ca76298655893631af5aac45ee3fcb5af9001b036096e519bd407850d411",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [
-    {
-     "name": "Anthropic",
-     "count": 27
-    },
-    {
-     "name": "OpenAI",
-     "count": 9
-    },
-    {
-     "name": "Google",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "Anthropic",
-   "entity_basis": "product:Claude"
-  },
-  {
-   "entity": "",
-   "headline": "Friend’s AI pendant is now $999 per month",
-   "date": "2026-12-23T10:45",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "partial",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "theverge.com",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 9 figure-sentence(s); 0 of 9 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 9,
-    "total": 9
-   },
-   "label_schema_version": 2,
-   "content_hash": "f85976b671c4def20ade8cc1eabcc5aa80f72bdfecb18e78e34a21db4f94417b",
-   "evidence_hash": "08d01c0c06f3a072e75a1047b2a934ba371c12571cb7f26d855223eeab0650b4",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [
-    {
-     "name": "OpenAI",
-     "count": 1
-    },
-    {
-     "name": "Google",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "",
-   "entity_basis": "unresolved"
-  },
-  {
-   "entity": "Meta",
-   "headline": "Meta is glasslighting me on smart glasses privacy",
-   "date": "2026-12-22T17:06",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "N",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "theverge.com",
-     "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 2,
-    "total": 2
-   },
-   "label_schema_version": 2,
-   "content_hash": "1afea6c9d7b904c6a90d38a33683c0a309b41c290325aff86c10cd48eb2268f8",
-   "evidence_hash": "a855918fe0fdaf84ef2490fdcec2bd277eb2fdb8ea2158b13be9d4e788b4ec53",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [
-    {
-     "name": "Meta",
-     "count": 61
-    },
-    {
-     "name": "Google",
-     "count": 11
-    },
-    {
-     "name": "Apple",
-     "count": 2
-    },
-    {
-     "name": "OpenAI",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "Meta",
-   "entity_basis": "headline"
-  },
-  {
    "entity": "Google",
    "headline": "Mom sues Google, says Gemini urged teen daughter to run away",
    "date": "Fri, 18 Dec 2026",
@@ -902,6 +880,64 @@
    ],
    "publisher_topic": "",
    "entity_basis": "headline"
+  },
+  {
+   "entity": "",
+   "headline": "2026 was the year that AI changed security forever",
+   "date": "Mon, 28 Dec 2026",
+   "topic": "",
+   "claim_type": "unclassified",
+   "denominator_stated": "N",
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "arstechnica.com",
+     "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+     "source_type": "trade-press",
+     "source_tier": 3
+    }
+   ],
+   "rating": "ok",
+   "evidence_method": "local-model",
+   "evidence_coverage": {
+    "seen": 6,
+    "total": 6
+   },
+   "label_evidence": "model read all 6 figure-sentence(s); 1 of 6 figure-sentence(s) matched a base cue",
+   "content_hash": "f4e7035c74471218ec83a188e744f9eaf935bb4b37207ef8604b302f806c9081",
+   "evidence_hash": "7affd7b80d8c27f6c67f412d2b892c7b357c2a09d80d0da20e878fcba93f6c69",
+   "label_schema_version": 2,
+   "auto_labelled": true,
+   "auto_labelled_by": "gemma4:12b",
+   "label_source": "machine",
+   "mentions": [
+    {
+     "name": "Meta",
+     "count": 5
+    },
+    {
+     "name": "Anthropic",
+     "count": 4
+    },
+    {
+     "name": "Microsoft",
+     "count": 3
+    },
+    {
+     "name": "OpenAI",
+     "count": 2
+    },
+    {
+     "name": "Google",
+     "count": 1
+    },
+    {
+     "name": "Hugging Face",
+     "count": 1
+    }
+   ],
+   "publisher_topic": "",
+   "entity_basis": "unresolved"
   },
   {
    "entity": "",
@@ -1151,459 +1187,6 @@
    "rating": "ok",
    "mentions": [],
    "publisher_topic": "",
-   "entity_basis": "unresolved"
-  },
-  {
-   "entity": "",
-   "headline": "“The answer is no”: What comes next after Americans voted against data centers?",
-   "date": "Mon, 21 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "partial",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "arstechnica.com",
-     "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_evidence": "model read all 7 figure-sentence(s); 0 of 7 figure-sentence(s) matched a base cue",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 7,
-    "total": 7
-   },
-   "label_schema_version": 2,
-   "content_hash": "178fe8838514150e67d44b42a845122a8c1b5e0385d9d92ee908e72a2b71c7fa",
-   "evidence_hash": "7fe50044a748ab139775db84b1304467e095e2c2b5aabe93e07bbd48ad4d0b7d",
-   "label_source": "machine",
-   "rating": "ok",
-   "mentions": [
-    {
-     "name": "Microsoft",
-     "count": 4
-    },
-    {
-     "name": "Meta",
-     "count": 2
-    },
-    {
-     "name": "Amazon",
-     "count": 2
-    },
-    {
-     "name": "xAI",
-     "count": 2
-    },
-    {
-     "name": "FCC",
-     "count": 2
-    },
-    {
-     "name": "OpenAI",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "",
-   "entity_basis": "unresolved"
-  },
-  {
-   "entity": "",
-   "headline": "AI debt insurance cost surges to record level",
-   "date": "Sun, 27 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "?",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "ft.com",
-     "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-     "source_type": "trade-press",
-     "source_tier": 3
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "unassessed",
-   "evidence_coverage": {
-    "seen": 0,
-    "total": 0
-   },
-   "label_evidence": "article not fetched (http-403)",
-   "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-   "evidence_hash": "bd7f46b6d19ecd022b6a45257a79043e176347e06896ab63a1fda00572b0f4d8",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "label_source": "machine",
-   "mentions": [],
-   "publisher_topic": "",
-   "entity_basis": "unresolved"
-  },
-  {
-   "entity": "",
-   "headline": "Things AI won't do in 2027",
-   "date": "2026-12-26",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "?",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "arnoldkling.substack.com",
-     "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
-     "source_type": "other",
-     "source_tier": 3
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "unassessed",
-   "evidence_coverage": {
-    "seen": 0,
-    "total": 4
-   },
-   "label_evidence": "model review failed; denominator remains unassessed",
-   "content_hash": "bceb08e9f6027bf310be336f7351405cc5930d5781823e3e33dd16fac7c11bde",
-   "evidence_hash": "fe7ebec872726cfc75d4cdd05075046de9e6ff7e5841dab6f2c76766ff728cdf",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "label_source": "machine",
-   "mentions": [],
-   "publisher_topic": "",
-   "entity_basis": "unresolved"
-  },
-  {
-   "entity": "Nvidia",
-   "headline": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-   "date": "2026-12-22",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "?",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "epoch.ai",
-     "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-     "source_type": "independent",
-     "source_tier": 2
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "unassessed",
-   "evidence_coverage": {
-    "seen": 0,
-    "total": 50
-   },
-   "label_evidence": "model review failed; denominator remains unassessed",
-   "content_hash": "080827cb9f33d0b5f4180b397d10028472d9b2a06bef49e3b8179029ee75502b",
-   "evidence_hash": "8b3baad798aa6413a931cddd04c13965b9ad1b34fb0edc9425ba3573195a49f2",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "label_source": "machine",
-   "mentions": [
-    {
-     "name": "Nvidia",
-     "count": 33
-    }
-   ],
-   "publisher_topic": "Chips",
-   "entity_basis": "headline"
-  },
-  {
-   "entity": "",
-   "headline": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-   "date": "2026-12-17",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "?",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "nippon.com",
-     "url": "https://www.nippon.com/en/articles/-/58275",
-     "source_type": "other",
-     "source_tier": 3
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "unassessed",
-   "evidence_coverage": {
-    "seen": 0,
-    "total": 3
-   },
-   "label_evidence": "model review failed; denominator remains unassessed",
-   "content_hash": "54b7df876740b08bf175cf791ab065319b706b7d04701dcd74aa3290ab5d8a4b",
-   "evidence_hash": "deca9f3b895c936c7002c4098cef5f6013b6454eaf134f691835d2de5344e161",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "label_source": "machine",
-   "mentions": [
-    {
-     "name": "Google",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "",
-   "entity_basis": "unresolved"
-  },
-  {
-   "entity": "",
-   "headline": "Intel GPU D270: Software Ready for Evolving AI Models",
-   "date": "Sun, 27 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "?",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "intel.com",
-     "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-     "source_type": "other",
-     "source_tier": 3
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "unassessed",
-   "evidence_coverage": {
-    "seen": 0,
-    "total": 22
-   },
-   "label_evidence": "model review failed; denominator remains unassessed",
-   "content_hash": "af4db2a634d3e894f949c06a7804f4595128b5a7b7addbd1e8eff9a0c3b07807",
-   "evidence_hash": "2b5d3d206e58a5c6018fe2b35629f487972a1a87dd026ab59a4cd7c861c5d67e",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "label_source": "machine",
-   "mentions": [
-    {
-     "name": "Amazon",
-     "count": 3
-    },
-    {
-     "name": "Mistral",
-     "count": 3
-    },
-    {
-     "name": "OpenAI",
-     "count": 1
-    },
-    {
-     "name": "Meta",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "gpu d270",
-   "entity_basis": "unresolved"
-  },
-  {
-   "entity": "",
-   "headline": "Ask HN: How Would AI Smell?",
-   "date": "Sun, 27 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "N",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "news.ycombinator.com",
-     "url": "https://news.ycombinator.com/item?id=51069669",
-     "source_type": "aggregator",
-     "source_tier": 3
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 102,
-    "total": 102
-   },
-   "label_evidence": "model read all 102 figure-sentence(s); 0 of 102 figure-sentence(s) matched a base cue",
-   "content_hash": "ab7e1a76531dba694649628a7e12fea50436d4128bc49e63d3a808638a1d32bc",
-   "evidence_hash": "727ea86bed8cff5f5153abb9c87a90d0af2b209ee6be29e1078c37b6a70840fe",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_source": "machine",
-   "mentions": [
-    {
-     "name": "Google",
-     "count": 5
-    },
-    {
-     "name": "Amazon",
-     "count": 2
-    }
-   ],
-   "publisher_topic": "",
-   "entity_basis": "unresolved"
-  },
-  {
-   "entity": "",
-   "headline": "US bill would require identity checks to download certain AI models",
-   "date": "2026-12-17",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "Y",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "biometricupdate.com",
-     "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-     "source_type": "other",
-     "source_tier": 3
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 7,
-    "total": 7
-   },
-   "label_evidence": "model read all 7 figure-sentence(s); 0 of 7 figure-sentence(s) matched a base cue",
-   "content_hash": "2e932c3c3b489e65ff11c28bd204ebaa813f8b68a28078d2a786cd966aee9c41",
-   "evidence_hash": "a893beef0b782c843911c83d08424e62f4f31cbec3f25bc5cd6dbac039a59b56",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_source": "machine",
-   "mentions": [
-    {
-     "name": "Hugging Face",
-     "count": 4
-    },
-    {
-     "name": "NIST",
-     "count": 4
-    },
-    {
-     "name": "OpenAI",
-     "count": 3
-    },
-    {
-     "name": "Microsoft",
-     "count": 2
-    },
-    {
-     "name": "Anthropic",
-     "count": 1
-    },
-    {
-     "name": "Google",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "",
-   "entity_basis": "unresolved"
-  },
-  {
-   "entity": "",
-   "headline": "Ask HN: How are you hoping to build a business in the AI era?",
-   "date": "Sat, 26 Dec 2026",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "N",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "news.ycombinator.com",
-     "url": "https://news.ycombinator.com/item?id=51063812",
-     "source_type": "aggregator",
-     "source_tier": 3
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 386,
-    "total": 386
-   },
-   "label_evidence": "model read all 386 figure-sentence(s); 5 of 386 figure-sentence(s) matched a base cue",
-   "content_hash": "b9288bb33b7f20bf5a79224859514a2f8eab2177d2d74e1e8c340c6a450a5785",
-   "evidence_hash": "2b306efc782f4689080d313106f06b5146f820a298431aa1a0d0d17e1a0b787f",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_source": "machine",
-   "mentions": [
-    {
-     "name": "Okta",
-     "count": 3
-    },
-    {
-     "name": "Anthropic",
-     "count": 2
-    },
-    {
-     "name": "Google",
-     "count": 1
-    },
-    {
-     "name": "Amazon",
-     "count": 1
-    }
-   ],
-   "publisher_topic": "",
-   "entity_basis": "unresolved"
-  },
-  {
-   "entity": "",
-   "headline": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-   "date": "2026-12-22",
-   "topic": "",
-   "claim_type": "unclassified",
-   "denominator_stated": "Y",
-   "reviewed": false,
-   "sources": [
-    {
-     "name": "epoch.ai",
-     "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-     "source_type": "independent",
-     "source_tier": 2
-    }
-   ],
-   "rating": "ok",
-   "evidence_method": "local-model",
-   "evidence_coverage": {
-    "seen": 163,
-    "total": 163
-   },
-   "label_evidence": "model read all 163 figure-sentence(s); 6 of 163 figure-sentence(s) matched a base cue",
-   "content_hash": "b2bb08c5b2459af38e7dd1ee8d518cd702bc87d39f985ecb2643a4e2c54b81e6",
-   "evidence_hash": "5045ab63cbe1df05e187e4ea9bdf9530d1b311d84253e9d102ddb395ed4e0b60",
-   "label_schema_version": 2,
-   "auto_labelled": true,
-   "auto_labelled_by": "gemma4:12b",
-   "label_source": "machine",
-   "mentions": [
-    {
-     "name": "OpenAI",
-     "count": 15
-    },
-    {
-     "name": "Google DeepMind",
-     "count": 8
-    },
-    {
-     "name": "Anthropic",
-     "count": 7
-    },
-    {
-     "name": "Google",
-     "count": 6
-    },
-    {
-     "name": "Meta",
-     "count": 6
-    },
-    {
-     "name": "Microsoft",
-     "count": 2
-    }
-   ],
-   "publisher_topic": "Open models",
    "entity_basis": "unresolved"
   },
   {

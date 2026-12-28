@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-27 22:05 UTC",
+ "generated": "2026-12-28 18:13 UTC",
  "window_days": 60,
  "counts": {
-  "total": 103,
-  "closed": 36,
+  "total": 100,
+  "closed": 33,
   "open_weights": 67
  },
  "releases": [
@@ -1206,42 +1206,6 @@
    "evidence_note": "weights on Hugging Face; downloadable and hashable",
    "hf_id": "moonshotai/Kimi-K3.1-Pro",
    "source": "Hugging Face API; date is repo creation, not necessarily release"
-  },
-  {
-   "lab": "OpenAI",
-   "model": "OpenAI: GPT-5.6 Cyber",
-   "id": "openai/gpt-5.6-cyber",
-   "date": "2026-10-29",
-   "url": "https://openrouter.ai/openai/gpt-5.6-cyber",
-   "context_length": 400000,
-   "evidence": "closed",
-   "evidence_note": "served over an API only; no artefact to inspect",
-   "hf_id": "",
-   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
-  },
-  {
-   "lab": "Anthropic",
-   "model": "Anthropic: Claude Mythos 5",
-   "id": "anthropic/claude-mythos-5",
-   "date": "2026-10-29",
-   "url": "https://openrouter.ai/anthropic/claude-mythos-5",
-   "context_length": 1000000,
-   "evidence": "closed",
-   "evidence_note": "served over an API only; no artefact to inspect",
-   "hf_id": "",
-   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
-  },
-  {
-   "lab": "Anthropic",
-   "model": "Anthropic: Claude Mythos 5.1",
-   "id": "anthropic/claude-mythos-5.1",
-   "date": "2026-10-29",
-   "url": "https://openrouter.ai/anthropic/claude-mythos-5.1",
-   "context_length": 1000000,
-   "evidence": "closed",
-   "evidence_note": "served over an API only; no artefact to inspect",
-   "hf_id": "",
-   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
   }
  ],
  "av_window_days": 180,
