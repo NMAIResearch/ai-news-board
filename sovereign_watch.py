@@ -60,6 +60,8 @@ SOURCE_CACHE = DATA_DIR / "sovereign_sources"
 MAX_MODEL_ATTEMPTS = 6
 MAX_DOCUMENT_CHECKS = 120
 PASS_SECONDS = 9 * 60
+NO_SOURCE_AT_ALL = ("No source gave an answer in this pass. Most likely the computer had no internet connection. "
+                    "Start the pass again once it is back.")
 SILENT_DAYS = 3  # counted on the calendar: a source still silent on the fourth day after its last good answer needs a person
 CAPTURE_FAILURE_RUNS = intake.CAPTURE_FAILURE_RUNS
 END_STATE_RECHECK_RUNS = intake.END_STATE_RECHECK_RUNS
@@ -878,6 +880,9 @@ def pass_findings(store, model_errors=(), set_aside=()) -> Tuple[List[str], List
             for_person.append(f"{name} has been silent for {silent} days, last good answer on {spoken_day(last)} ({why}).")
         else:
             known.append(f"{name} gave no good answer this time ({why}); last good answer on {spoken_day(last)}.")
+    asked = [target for target in targets.values() if not target.get("refuses_us")]  # one alone: its own outage looks the same
+    if len(asked) > 1 and not any(store["source_states"].get(identity, {}).get("entries") for identity in targets):
+        for_person.append(NO_SOURCE_AT_ALL)
     if store["local_inputs_status"] == "not checked":
         known.append("The local rule packs are switched off and were not checked.")
     elif store["local_inputs_status"] != "ok":

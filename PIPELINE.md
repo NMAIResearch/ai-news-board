@@ -85,9 +85,11 @@ does not run it: run it between the pull and the refresh.
 - **One sweep** checks up to 120 documents and asks the model at most six times, within nine minutes. The
   rest waits for the next sweep; no time is promised for emptying the queue.
 - **It ends with an error only when a person has something to do,** and prints each point after `FOR A
-  PERSON:`. That is a source silent for more than three days, a model out of reach, a document set aside
-  unread or too long for the model, or a desktop notice that could not be shown. An empty feed counts as
-  silent, even where that may be right.
+  PERSON:`. Such points are: none of several sources gave an answer (most likely without an internet
+  connection), a source has never answered or has been silent for more than three days, the private rule files
+  could not be checked, the model is out of reach, a document was set aside unread or is too long for the
+  model, or the notice of a possible new duty could not be shown. An empty feed counts as silent, even where
+  that may be right.
 - **A desktop notice about a document** (Linux, `notify-send`) comes only for priority 1 or 2 with a possible
   new duty. After a crash it can come twice.
 - Captured pages, bulletins and logs stay on your computer; Git ignores them.

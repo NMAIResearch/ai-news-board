@@ -138,6 +138,54 @@ class OutcomeTests(unittest.TestCase):
         self.assertEqual(code, 1)
         self.assertEqual([x[:30] for x in lines if x.startswith('FOR A PERSON')], ['FOR A PERSON: Other authority '])
 
+    OTHER = dict(fixtures.TARGET, id='other', name='Other authority', url='https://other.test/feed')
+    CLOSED = dict(fixtures.TARGET, id='closed', name='Closed authority', url='https://closed.test/feed', refuses_us='seen by a person')
+
+    def answers(self, **feeds):
+        """Only these sources answer, each with this text; for every other one no address can be found."""
+        def fetch(url, *args, **kwargs):
+            for name, text in feeds.items():
+                if url == f'https://{name}.test/feed':
+                    return text
+            raise urllib.error.URLError(OSError(-3, 'Temporary failure in name resolution'))
+        self.fetch.side_effect = fetch
+
+    def after_a_good_evening(self, targets, retired=False, **feeds):
+        """The exit status and a person's lines of a run in which only these sources answer, on the day after a good one."""
+        sw.STORE_FILE.unlink(missing_ok=True)
+        with patch.object(sw, 'REGULATORY_TARGETS', targets):
+            self.answers(example=fixtures.feed(), other=fixtures.feed(), closed=fixtures.feed())
+            self.assertEqual(self.run_command()[0], 0)
+            if retired:  # a source that is no longer in the list keeps its last state in the store
+                store = sw.load_store()
+                store['source_states']['retired'] = dict(store['source_states']['fixture'], name='Old authority', status='failed',
+                                                         entries=retired)
+                sw.save_store(store)
+            self.answers(**feeds)
+            code, lines = self.run_command()
+        self.assertTrue([x for x in lines if x.startswith('Known: Fixture authority gave no good answer this time')], lines)
+        return code, [x.removeprefix('FOR A PERSON: ') for x in lines if x.startswith('FOR A PERSON')]
+
+    def test_a_pass_in_which_no_source_answers_needs_a_person(self):
+        """Fails on the version before: on 27 December 2026 the computer had no network yet, no source gave an answer, and
+        the run ended well."""
+        for targets in ([fixtures.TARGET, self.OTHER], [fixtures.TARGET, self.OTHER, self.CLOSED]):
+            for retired in (False, 3):
+                with self.subTest(sources=len(targets), retired=retired):
+                    self.assertEqual(self.after_a_good_evening(targets, retired), (1, [sw.NO_SOURCE_AT_ALL]))
+                    self.assertEqual(self.last_notice()[::2], ('Sovereign Watch: something to do', 'critical'))
+
+    def test_one_answer_shows_that_the_network_is_there(self):
+        targets = [fixtures.TARGET, self.OTHER, self.CLOSED]
+        endless = fixtures.feed(2, next_page_url='https://other.test/more')  # its second page is not to be had: limited, yet it answered
+        for name, feeds in (('whole', {'other': fixtures.feed()}), ('in part', {'other': endless}), ('the one that refuses', {'closed': fixtures.feed()})):
+            for retired in (False, 3):
+                with self.subTest(name, retired=retired):
+                    self.assertEqual(self.after_a_good_evening(targets, retired, **feeds), (0, []))
+
+    def test_one_source_alone_cannot_tell_its_own_outage_from_a_missing_network(self):
+        self.assertEqual(self.after_a_good_evening([fixtures.TARGET, self.CLOSED]), (0, []))
+
     def test_a_document_that_is_tried_again_does_not_fail(self):
         self.model.side_effect = sw.ModelCallError('model timeout')
         code, lines = self.run_command()

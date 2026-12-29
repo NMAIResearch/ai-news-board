@@ -2,6 +2,11 @@
 
 What somebody who reads the board or runs a copy of it would notice, newest first.
 
+## 2026-12-29
+
+- `sovereign_watch.py --sweep` ends with an error as soon as no source gives an answer. Before, it did so only
+  after more than three days.
+
 ## 2026-12-25
 
 - A new page. Every story, notice and model is one line with its details behind it, in four places
