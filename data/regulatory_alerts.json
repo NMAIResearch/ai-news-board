@@ -1,5 +1,163 @@
 [
   {
+    "id": "alert_19e7f2cca961276ce4676265",
+    "timestamp": "2026-12-30T18:13:00.967898+00:00",
+    "alert_schema_version": 2,
+    "source": "EU AI Office & Digital Strategy",
+    "jurisdiction": "European Union",
+    "title": "EU ban on AI ‘nudification' apps starts to apply",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+    "source_queue_priority": 1,
+    "substantive_priority": null,
+    "is_operator_duty_shift": false,
+    "duty_type": "none",
+    "statutory_reference": null,
+    "summary": "Unassessed capture from EU AI Office & Digital Strategy: EU ban on AI ‘nudification' apps starts to apply",
+    "denominator_disclosed": "unassessed",
+    "actionable_trigger": "Review the captured primary document.",
+    "evaluation_method": "unassessed",
+    "model": "qwen4:35b-a3b-q4_K_M",
+    "reviewed": false,
+    "source_sha256": "d967af274f852064725865e711fd6f24eba295146f8baf9636cf44fd47a1f5ad",
+    "source_text_sha256": "b1b5d269156c013db1726a863a27e1ac0f00111fe4529249c8090167a1656bfb",
+    "assessment_version": 4,
+    "assessment_coverage": {
+      "scope": "unassessed",
+      "selection_status": "not assessed",
+      "selector": "full-text",
+      "text_chars": 2374,
+      "ranges": [],
+      "passages_total": 1,
+      "passages_read": 0,
+      "passages_left": 1,
+      "selected_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "source_capture_url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+    "document_status": "unassessed",
+    "ai_relevance": "unassessed",
+    "evidence_quote": null,
+    "assessment_error": "supporting quote is absent from the selected source ranges"
+  },
+  {
+    "id": "alert_91e81a7e1fe910185410e3cb",
+    "timestamp": "2026-12-30T18:12:45.362743+00:00",
+    "alert_schema_version": 2,
+    "source": "US Federal Register (AI Rules & Notices)",
+    "jurisdiction": "United States",
+    "title": "Joint Employer Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act",
+    "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26468/joint-employer-status-under-the-fair-labor-standards-act-family-and-medical-leave-act-and-migrant",
+    "source_queue_priority": 1,
+    "substantive_priority": 4,
+    "is_operator_duty_shift": false,
+    "duty_type": "none",
+    "statutory_reference": null,
+    "summary": "This is a US Department of Labor final rule on joint employer status under the FLSA, FMLA, and MSPA. It addresses employment law questions including algorithmic management, surveillance technology, and AI-driven management tools, but does not impose any binding AI-specific regulatory duty on operators. The Department explicitly declined to modify regulatory text in response to concerns about algorithmic management and AI tools. The rule is a labour law instrument with indirect relevance to AI governance contexts.",
+    "denominator_disclosed": "n/a",
+    "actionable_trigger": "Monitor for any future binding obligations on algorithmic management or AI-driven employment tools; no current actionable duty arises from this document.",
+    "evaluation_method": "local-model",
+    "model": "qwen4:35b-a3b-q4_K_M",
+    "reviewed": false,
+    "source_sha256": "4a64a3cfd05ce1b231c1b2929b726f7d5fcc8360f68a99a95dec0d23faa18d10",
+    "source_text_sha256": "294b8daa8afd61c999aab482fac60c02c147af2168c296e6efd63a266f4f0812",
+    "assessment_version": 4,
+    "assessment_coverage": {
+      "scope": "passages only",
+      "selection_status": "selected",
+      "selector": "ai-keywords-v2",
+      "text_chars": 566382,
+      "ranges": [
+        [
+          0,
+          694
+        ],
+        [
+          187491,
+          188841
+        ],
+        [
+          219273,
+          220502
+        ],
+        [
+          279812,
+          281012
+        ],
+        [
+          395871,
+          397169
+        ],
+        [
+          410116,
+          411612
+        ],
+        [
+          411612,
+          413052
+        ],
+        [
+          413052,
+          414541
+        ],
+        [
+          415388,
+          416731
+        ],
+        [
+          416731,
+          417530
+        ]
+      ],
+      "passages_total": 13,
+      "passages_read": 10,
+      "passages_left": 3,
+      "selected_text_sha256": "f66ecdaf3a89edf54a65f13dd52f5fce00e2a65f1838f84b5edaa35dba95d944"
+    },
+    "source_capture_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/29/2026-26468.html",
+    "document_status": "binding",
+    "ai_relevance": "not_relevant",
+    "evidence_quote": "While the Department appreciates these concerns, it does not believe that these objections warrant changes to the regulatory text.",
+    "assessment_error": null
+  },
+  {
+    "id": "alert_8df0efdaa57f55cc12bd79c2",
+    "timestamp": "2026-12-30T18:12:34.183316+00:00",
+    "alert_schema_version": 2,
+    "source": "US Federal Register (AI Rules & Notices)",
+    "jurisdiction": "United States",
+    "title": "Amendments and Nonconformance Penalties for Model Year 2027 and Later Heavy-Duty Highway Engines and Amendments to Inducement Provisions for SCR-Equipped Diesel Engines",
+    "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26458/amendments-and-nonconformance-penalties-for-model-year-2027-and-later-heavy-duty-highway-engines-and",
+    "source_queue_priority": 1,
+    "substantive_priority": null,
+    "is_operator_duty_shift": false,
+    "duty_type": "none",
+    "statutory_reference": null,
+    "summary": "Unassessed capture from US Federal Register (AI Rules & Notices): Amendments and Nonconformance Penalties for Model Year 2027 and Later Heavy-Duty Highway Engines and Amendments to Inducement Provisions for SCR-Equipped Diesel Engines",
+    "denominator_disclosed": "unassessed",
+    "actionable_trigger": "Review the captured primary document.",
+    "evaluation_method": "unassessed",
+    "model": "qwen4:35b-a3b-q4_K_M",
+    "reviewed": false,
+    "source_sha256": "c372c1ff836e225c21ea62ddc504ff91e675b49661ce694109e8b60cd38c2d37",
+    "source_text_sha256": "37806456dc0f961723fcd7626f117d18bffcab15205a5db9d1f4b16747106d0b",
+    "assessment_version": 4,
+    "assessment_coverage": {
+      "scope": "unassessed",
+      "selection_status": "not assessed",
+      "selector": "ai-keywords-v2",
+      "text_chars": 1178598,
+      "ranges": [],
+      "passages_total": 28,
+      "passages_read": 0,
+      "passages_left": 28,
+      "selected_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "source_capture_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/29/2026-26458.html",
+    "document_status": "unassessed",
+    "ai_relevance": "unassessed",
+    "evidence_quote": null,
+    "assessment_error": "supporting quote is absent from the selected source ranges"
+  },
+  {
     "id": "alert_3c8b3160439c1ee2dd44dc7e",
     "timestamp": "2026-12-26T18:12:36.696401+00:00",
     "alert_schema_version": 2,
@@ -33,45 +191,6 @@
       "selected_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "source_capture_url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
-    "document_status": "unassessed",
-    "ai_relevance": "unassessed",
-    "evidence_quote": null,
-    "assessment_error": "supporting quote is absent from the selected source ranges"
-  },
-  {
-    "id": "alert_19e7f2cca961276ce4676265",
-    "timestamp": "2026-12-24T18:12:30.518148+00:00",
-    "alert_schema_version": 2,
-    "source": "EU AI Office & Digital Strategy",
-    "jurisdiction": "European Union",
-    "title": "EU ban on AI ‘nudification' apps starts to apply",
-    "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
-    "source_queue_priority": 1,
-    "substantive_priority": null,
-    "is_operator_duty_shift": false,
-    "duty_type": "none",
-    "statutory_reference": null,
-    "summary": "Unassessed capture from EU AI Office & Digital Strategy: EU ban on AI ‘nudification' apps starts to apply",
-    "denominator_disclosed": "unassessed",
-    "actionable_trigger": "Review the captured primary document.",
-    "evaluation_method": "unassessed",
-    "model": "qwen4:35b-a3b-q4_K_M",
-    "reviewed": false,
-    "source_sha256": "f34f20770b88ef5318afbb7d51fe2d3e99ee5da3cc6927896f82d30b1a279cbc",
-    "source_text_sha256": "b1b5d269156c013db1726a863a27e1ac0f00111fe4529249c8090167a1656bfb",
-    "assessment_version": 4,
-    "assessment_coverage": {
-      "scope": "unassessed",
-      "selection_status": "not assessed",
-      "selector": "full-text",
-      "text_chars": 2374,
-      "ranges": [],
-      "passages_total": 1,
-      "passages_read": 0,
-      "passages_left": 1,
-      "selected_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    "source_capture_url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
     "document_status": "unassessed",
     "ai_relevance": "unassessed",
     "evidence_quote": null,

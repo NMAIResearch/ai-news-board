@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 18:14 UTC",
+ "generated": "2026-12-30 18:14 UTC",
  "window_days": 60,
  "counts": {
   "total": 100,
@@ -17,6 +17,18 @@
    "evidence": "open-weights",
    "evidence_note": "weights on Hugging Face; downloadable and hashable",
    "hf_id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF",
+   "source": "Hugging Face API; date is repo creation, not necessarily release"
+  },
+  {
+   "lab": "Microsoft",
+   "model": "MoGe-4D",
+   "id": "microsoft/MoGe-4D",
+   "date": "2026-12-27",
+   "url": "https://huggingface.co/microsoft/MoGe-4D",
+   "context_length": null,
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "microsoft/MoGe-4D",
    "source": "Hugging Face API; date is repo creation, not necessarily release"
   },
   {
@@ -473,18 +485,6 @@
    "evidence": "open-weights",
    "evidence_note": "weights on Hugging Face; downloadable and hashable",
    "hf_id": "microsoft/moge-2-vitl",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
-  },
-  {
-   "lab": "Microsoft",
-   "model": "moge-3-vitg",
-   "id": "microsoft/moge-3-vitg",
-   "date": "2026-12-11",
-   "url": "https://huggingface.co/microsoft/moge-3-vitg",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "microsoft/moge-3-vitg",
    "source": "Hugging Face API; date is repo creation, not necessarily release"
   },
   {
@@ -1210,14 +1210,28 @@
  ],
  "av_window_days": 180,
  "av_counts": {
-  "total": 7,
+  "total": 8,
   "audio": 2,
-  "video": 5,
+  "video": 6,
   "folded": 3,
   "labs": 4,
   "orgs_watched": 11
  },
  "av_releases": [
+  {
+   "kind": "video",
+   "kind_from": "pipeline",
+   "lab": "Tencent",
+   "model": "Joi-C1-Avatar",
+   "id": "tencent/Joi-C1-Avatar",
+   "date": "2026-12-22",
+   "url": "https://huggingface.co/tencent/Joi-C1-Avatar",
+   "evidence": "open-weights",
+   "evidence_note": "weights on Hugging Face; downloadable and hashable",
+   "hf_id": "tencent/Joi-C1-Avatar",
+   "source": "Hugging Face API, the tencent organisation list capped at 20 repositories; date is repo creation, not necessarily release",
+   "folded": 0
+  },
   {
    "kind": "audio",
    "kind_from": "pipeline",
