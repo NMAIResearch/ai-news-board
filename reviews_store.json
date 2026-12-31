@@ -40406,7 +40406,7 @@
   "label_source": "machine"
  },
  "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/": {
-  "denominator_stated": "Y",
+  "denominator_stated": "partial",
   "auto_labelled": true,
   "auto_labelled_by": "gemma4:12b",
   "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
@@ -41348,13 +41348,13 @@
   "label_source": "machine"
  },
  "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/": {
-  "denominator_stated": "?",
+  "denominator_stated": "N",
   "auto_labelled": true,
   "auto_labelled_by": "gemma4:12b",
-  "label_evidence": "model returned an invalid denominator label",
-  "evidence_method": "unassessed",
+  "label_evidence": "model read all 20 figure-sentence(s); 0 of 20 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
   "evidence_coverage": {
-   "seen": 0,
+   "seen": 20,
    "total": 20
   },
   "label_schema_version": 2,
@@ -42623,7 +42623,7 @@
   "label_source": "machine"
  },
  "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/": {
-  "denominator_stated": "N",
+  "denominator_stated": "Y",
   "auto_labelled": true,
   "auto_labelled_by": "gemma4:12b",
   "label_evidence": "model read all 6 figure-sentence(s); 2 of 6 figure-sentence(s) matched a base cue",
@@ -45323,15 +45323,15 @@
   "denominator_stated": "N",
   "auto_labelled": true,
   "auto_labelled_by": "gemma4:12b",
-  "label_evidence": "model read all 4 figure-sentence(s); 0 of 4 figure-sentence(s) matched a base cue",
+  "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
   "evidence_method": "local-model",
   "evidence_coverage": {
-   "seen": 4,
-   "total": 4
+   "seen": 3,
+   "total": 3
   },
   "label_schema_version": 2,
   "content_hash": "01ece0054b4b7af3c4155d3fa76f4f303b79aa9c866f0c4f6b90d5c19231bdba",
-  "evidence_hash": "d38ea2220049716b9093084f83d1e6401c405a980f5f4e88e26f2650a65a5b37",
+  "evidence_hash": "59584cd3d6fb72bb37c3d87100c57402dd8394def506f7bd8d18528ee144da1f",
   "reviewed": false,
   "label_source": "machine"
  },
@@ -45380,6 +45380,178 @@
   "label_schema_version": 2,
   "content_hash": "1690ef15d7c07491e9606045330d3187f50a07f3cfedfb3f11cce012c51610ef",
   "evidence_hash": "049055f5a0b020c84897b3140d53a3618601f909bc4266ebe582ea2538bbada9",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids": {
+  "denominator_stated": "Y",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 16 figure-sentence(s); 2 of 16 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 16,
+   "total": 16
+  },
+  "label_schema_version": 2,
+  "content_hash": "194161657ba2be5b87bfc0a483cf070288eddaeb0bbe70b81c592ae22bd9e381",
+  "evidence_hash": "6d59aeaf787990f6f7e7a301adf7b396034fcf9c006658493c996a805b89b13f",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/": {
+  "denominator_stated": "partial",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 25 figure-sentence(s); 0 of 25 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 25,
+   "total": 25
+  },
+  "label_schema_version": 2,
+  "content_hash": "6a57e8a63e28be63ae411452ef2a8d99998bd61043548fde106d2ba952066f3d",
+  "evidence_hash": "1b261a6b0e3f80548b01f017c5b0a656bcf21d4164054b4566a95b8c258f5c12",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 6 figure-sentence(s); 0 of 6 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 6,
+   "total": 6
+  },
+  "label_schema_version": 2,
+  "content_hash": "96ebfbb42c91f49b356bad7f3a69df4dd84e3e1fd88a0d71ca97d47768df3c90",
+  "evidence_hash": "00735931125cc4be795a25fd44d2250f90a3813c4b0e9407d3bcd39389127fb9",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging": {
+  "denominator_stated": "partial",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 6 figure-sentence(s); 0 of 6 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 6,
+   "total": 6
+  },
+  "label_schema_version": 2,
+  "content_hash": "93a723803a7487ecce9735e4da493296d5a0001f996cb2b50657a2a53cf3be6a",
+  "evidence_hash": "6115abd0fd876b90ab366960890cb570ac83a67919e8fee9016d7aa7483605e5",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.hallattorneys.com/anthropic": {
+  "denominator_stated": "partial",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 8 figure-sentence(s); 0 of 8 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 8,
+   "total": 8
+  },
+  "label_schema_version": 2,
+  "content_hash": "af89f3cfa651810e88327f3d87e29eac072a39d34870d28304fa9ff9d695de3f",
+  "evidence_hash": "21bd200bc048860de106ef4fd0a12327ffa13663f91f986d0b8289c66f1dbfd7",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.hallattorneys.com/dockets/anthropic": {
+  "denominator_stated": "?",
+  "auto_labelled": true,
+  "label_evidence": "too little text was read: 307 characters, and the board asks for at least 500",
+  "evidence_method": "unassessed",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 3
+  },
+  "label_schema_version": 2,
+  "content_hash": "e7c487ef045f32198185c84a16bc48718a97f882b1f66666b6555cd1bfb3d046",
+  "evidence_hash": "5cc97894ecf01968c0107295efd43db55e94f1fde90275af246dc8b51b88db5e",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/": {
+  "denominator_stated": "?",
+  "auto_labelled": true,
+  "label_evidence": "article not fetched (robots-disallowed)",
+  "evidence_method": "unassessed",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 0
+  },
+  "label_schema_version": 2,
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "evidence_hash": "bd7f46b6d19ecd022b6a45257a79043e176347e06896ab63a1fda00572b0f4d8",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.natesilver.net/p/nobody-asked-for-this-ai-future": {
+  "denominator_stated": "partial",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 16 figure-sentence(s); 2 of 16 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 16,
+   "total": 16
+  },
+  "label_schema_version": 2,
+  "content_hash": "809de47aeacab094d89dc5cf23f3657c1c994d0e5a1f2dee3977708ab6a84b0b",
+  "evidence_hash": "112c50eddaea84c3af9d899d59538af9e7541da7d4edcbc83abeaa9b9a92c2d0",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html": {
+  "denominator_stated": "?",
+  "auto_labelled": true,
+  "label_evidence": "article not fetched (http-403)",
+  "evidence_method": "unassessed",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 0
+  },
+  "label_schema_version": 2,
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "evidence_hash": "bd7f46b6d19ecd022b6a45257a79043e176347e06896ab63a1fda00572b0f4d8",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/": {
+  "denominator_stated": "?",
+  "auto_labelled": true,
+  "label_evidence": "article not fetched (robots-disallowed)",
+  "evidence_method": "unassessed",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 0
+  },
+  "label_schema_version": 2,
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "evidence_hash": "bd7f46b6d19ecd022b6a45257a79043e176347e06896ab63a1fda00572b0f4d8",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231": {
+  "denominator_stated": "partial",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 5 figure-sentence(s); 0 of 5 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 5,
+   "total": 5
+  },
+  "label_schema_version": 2,
+  "content_hash": "20cdfe45455bf0907936d0c20643b1e661fde460684d329e55a28ae9a58b3031",
+  "evidence_hash": "e9900ff54aa202f0b574dde85f014e2a483d4283c77fd3cf665959bd113247c6",
   "reviewed": false,
   "label_source": "machine"
  }
