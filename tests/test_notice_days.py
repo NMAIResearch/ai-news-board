@@ -75,7 +75,8 @@ class NoticeDayTests(unittest.TestCase):
     def test_the_day_reaches_the_page_from_the_store(self):
         page = build_page(files={"regulatory_alerts.json": [alert("2026-12-24", url=EU, title="Ban on AI apps")],
                                  "surveillance_store.json": health((EU, "Wed, 02 Dec 2026 08:58:00 +0000", "rss"))})
-        self.assertEqual(page.count("published 2 December, found 24 December"), 2)            # beside the news and under Rules
+        year = " 2026" if dt.datetime.now(dt.timezone.utc).year != 2026 else ""
+        self.assertEqual(page.count(f"published 2 December{year}, found 24 December{year}"), 2)  # beside the news and under Rules
 
 
 if __name__ == "__main__":
