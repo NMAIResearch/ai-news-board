@@ -25,6 +25,7 @@ from pathlib import Path
 import re
 
 import board_words as words
+import fetch_papers
 
 HERE = Path(__file__).resolve().parent
 PAGE = "https://nmairesearch.com/ai-news-board/"
@@ -416,8 +417,124 @@ def news_place(ctx):
 {beside(ctx)}</div></section>"""
 
 
+ARXIV_ACK = fetch_papers.ACKNOWLEDGEMENT
+
+
+def papers_state(ctx):
+    """Return (status, items, data) for the arXiv papers list.
+
+    status is one of 'ok', 'empty', 'error', 'stale', 'future', 'missing', 'corrupt' or 'invalid'.
+    Validates full store shape, UTC run timestamps, same-run post-midnight crossover (papers at or
+    after feed), and refuses to display an older, unverified, corrupted or future-dated list.
+    """
+    data = ctx.get("papers")
+    if data is None or data == {}:
+        return "missing", [], {}
+    if not isinstance(data, dict) or "_load_error" in data:
+        return "corrupt", [], {}
+    if fetch_papers.validate_papers_data(data):
+        return "invalid", [], {}
+
+    p_time = fetch_papers.parse_utc_stamp(data.get("fetched"))
+    f_time = fetch_papers.parse_utc_stamp(ctx.get("fetched"))
+    built_raw = ctx.get("built")
+    built_time = fetch_papers.parse_utc_stamp(built_raw) if built_raw else dt.datetime.now(dt.timezone.utc)
+    if built_time is not None and p_time > built_time + dt.timedelta(minutes=fetch_papers.MAX_FUTURE_SKEW_MINUTES):
+        return "future", [], data
+
+    if data.get("status") == "error":
+        if f_time is not None and p_time.date() < f_time.date():
+            return "stale", [], data
+        return "error", [], data
+
+    if f_time is None:
+        return "stale", [], data
+    if (p_time - f_time) > dt.timedelta(hours=24):
+        return "future", [], data
+    if p_time.date() < f_time.date():
+        return "stale", [], data
+
+    items = data.get("items") or []
+    if not items:
+        return "empty", [], data
+    return "ok", items, data
+
+
+def _is_historical_snapshot(p_time, f_time, ctx):
+    """True when both papers and feed share an older UTC date than the build timestamp."""
+    if p_time is None or f_time is None:
+        return False
+    built_raw = ctx.get("built")
+    built_time = fetch_papers.parse_utc_stamp(built_raw) if built_raw else dt.datetime.now(dt.timezone.utc)
+    return built_time is not None and p_time.date() < built_time.date() and f_time.date() < built_time.date()
+
+
+def papers_rule_sentence(data=None):
+    """Plain-language selection rule, always shown even when empty or unavailable."""
+    raw_cats = (data or {}).get("categories")
+    cats = raw_cats if isinstance(raw_cats, list) and raw_cats and all(isinstance(c, str) and c.strip() for c in raw_cats) else list(fetch_papers.CATEGORIES)
+    raw_limit = (data or {}).get("limit")
+    limit = raw_limit if type(raw_limit) is int and 1 <= raw_limit <= fetch_papers.MAX_ALLOWED_LIMIT else fetch_papers.MAX_RESULTS
+    cat_words = " or ".join(esc(c) for c in cats) if len(cats) <= 2 else ", ".join(esc(c) for c in cats)
+    return (
+        f"Up to {limit} newest submissions in arXiv {cat_words} (including cross-lists), "
+        f"ordered newest first by submission date. No AI model selects, ranks or summarises these papers; "
+        f"arXiv posts no announcements on Fridays, Saturdays or holidays."
+    )
+
+
+def papers_status_sentence(status, data, ctx):
+    """Dated plain-words status line; avoids static 'today' wording and marks historical snapshots."""
+    p_time = fetch_papers.parse_utc_stamp((data or {}).get("fetched"))
+    f_time = fetch_papers.parse_utc_stamp(ctx.get("fetched"))
+    p_when = timed(p_time, f"{day_words(p_time)}, {p_time:%H:%M} UTC") if p_time else ""
+    snapshot = _is_historical_snapshot(p_time, f_time, ctx)
+    if status == "ok":
+        if snapshot and p_when:
+            return f"Snapshot list fetched {p_when} (matching the {day_words(f_time)} feed)."
+        return f"List fetched {p_when}." if p_when else "List date unavailable."
+    if status == "empty":
+        if snapshot and p_when:
+            return f"No new AI papers were returned by arXiv (snapshot checked {p_when}, matching the {day_words(f_time)} feed)."
+        return f"No new AI papers were returned by arXiv (checked {p_when})." if p_when else "No new AI papers were returned by arXiv."
+    if status == "error":
+        return (
+            f"The list of new AI papers from arXiv could not be fetched ({p_when}). An older list is not shown in its place."
+            if p_when else "The list of new AI papers from arXiv could not be fetched. An older list is not shown in its place."
+        )
+    if status == "stale":
+        if f_time and p_time:
+            return (
+                f"The list of new AI papers from arXiv could not be fetched for {day_words(f_time)} "
+                f"(the stored list is from {day_words(p_time)} and is not shown in its place)."
+            )
+        return "The list of new AI papers from arXiv could not be verified against a current feed date and is not shown."
+    if status == "future":
+        for_when = f"for {day_words(f_time)}" if f_time else "for this run"
+        if p_when:
+            return (
+                f"The list of new AI papers from arXiv could not be verified {for_when} "
+                f"(stored timestamp {p_when} lies in the future and is not shown)."
+            )
+        return f"The list of new AI papers from arXiv could not be verified {for_when}. An older list is not shown in its place."
+    if status in {"corrupt", "invalid"}:
+        for_when = f"for {day_words(f_time)}" if f_time else "for this run"
+        return (
+            f"The list of new AI papers from arXiv could not be fetched or verified {for_when} "
+            "(stored data was unreadable or invalid and is not shown)."
+        )
+    for_when = f"for {day_words(f_time)}" if f_time else "for this run"
+    return f"The list of new AI papers from arXiv could not be fetched {for_when}. An older list is not shown in its place."
+
+
+def paper_link(paper):
+    """Render a paper title linked only to a strictly validated canonical HTTPS arXiv abstract URL."""
+    safe_url = fetch_papers.canonical_abstract_url(paper.get("url", ""))
+    return link(safe_url, esc(paper.get("title", "")))
+
+
 def beside(ctx):
-    """The newest rules and models next to the news, in the order of their places."""
+    """The newest rules, models and arXiv papers next to the news, in the order of their places."""
     dot = '<span class="dot"></span>'
     chosen = [(a, earlier) for a, earlier in ctx["documents"] for p in [ctx["priority"](a)]
               if p in (1, 2) or (p != 5 and ABOUT_AI.search(str(a.get("title", ""))))][:BESIDE]
@@ -432,7 +549,32 @@ def beside(ctx):
     parts = [f'<section><h3>{head} <a href="#{place}">All {total}</a></h3><ul>{rows}</ul>{note}</section>' for head, place, total, rows, note in (
         ("New rules and notices", "rules", len(ctx["documents"]), rules, why),
         ("New models", "models", f'{len(ctx["releases"].get("releases", []))} listings', models, "")) if rows]
-    return f'<aside class="side" aria-label="Newest rules and models">{"".join(parts)}</aside>' if parts else ""
+
+    p_status, p_items, p_data = papers_state(ctx)
+    rule_text = papers_rule_sentence(p_data)
+    status_text = papers_status_sentence(p_status, p_data, ctx)
+    ack = esc(p_data.get("acknowledgement") or ARXIV_ACK) if isinstance(p_data.get("acknowledgement"), str) and p_data.get("acknowledgement").strip() else ARXIV_ACK
+    if p_status == "ok":
+        paper_rows = "".join(
+            f'<li>{paper_link(p)}<span>'
+            + dot.join(filter(None, (
+                esc(p.get("authors", "")),
+                esc(p.get("primary_category", "")),
+                f'submitted {date_words(p.get("published"))}' if p.get("published") else "",
+            )))
+            + "</span></li>"
+            for p in p_items
+        )
+        parts.append(
+            f'<section><h3>New AI papers <a href="#papers">All {len(p_items)}</a></h3>'
+            f'<ul>{paper_rows}</ul><p class="why">{rule_text} {status_text} {ack}</p></section>'
+        )
+    else:
+        parts.append(
+            f'<section><h3>New AI papers <a href="#papers">Details</a></h3>'
+            f'<p class="why">{status_text} {rule_text} {ack}</p></section>'
+        )
+    return f'<aside class="side" aria-label="Newest rules, models and papers">{"".join(parts)}</aside>' if parts else ""
 
 
 # ---- rules
@@ -650,6 +792,65 @@ def harness_shelf(data):
 <p class="dim">Conflict of interest: an OpenAI model made the first form of this presentation and an Anthropic model its present one; both companies make such tools, and Codex, an OpenAI tool, appears in the covered harness sources. The board therefore displays each source and limit and names no winner of its own.</p>""", "tab-harnesses")
 
 
+def papers_shelf(ctx):
+    """Searchable arXiv new AI papers shelf under More."""
+    status, items, data = papers_state(ctx)
+    rule_text = papers_rule_sentence(data)
+    status_text = papers_status_sentence(status, data, ctx)
+    ack = esc(data.get("acknowledgement") or ARXIV_ACK) if isinstance(data.get("acknowledgement"), str) and data.get("acknowledgement").strip() else ARXIV_ACK
+    p_time = fetch_papers.parse_utc_stamp((data or {}).get("fetched"))
+    f_time = fetch_papers.parse_utc_stamp(ctx.get("fetched"))
+    fetched_label = timed(p_time, f"{day_words(p_time)}, {p_time:%H:%M} UTC") if p_time else ""
+
+    if status != "ok":
+        if status == "empty":
+            summary = f"No papers returned. Checked {fetched_label}." if fetched_label else "No papers returned."
+        elif status == "error" and fetched_label:
+            summary = f"Could not be fetched ({fetched_label})."
+        elif status == "future" and f_time:
+            summary = f"Could not be verified for {day_words(f_time)}."
+        elif f_time:
+            summary = f"Could not be fetched for {day_words(f_time)}."
+        else:
+            summary = "Could not be fetched."
+        return shelf(
+            "papers",
+            "New AI papers (arXiv)",
+            summary,
+            f'<p>{status_text}</p><p class="dim">{rule_text}</p><p class="dim">{ack}</p>',
+        )
+
+    dot = '<span class="dot"></span>'
+    rows = "".join(
+        f'<li class="find">{paper_link(p)} '
+        f'<span class="dim">'
+        + dot.join(filter(None, (
+            esc(p.get("authors", "")),
+            esc(", ".join(p.get("categories") or ([p["primary_category"]] if p.get("primary_category") else []))),
+            f'submitted {date_words(p.get("published"))}' if p.get("published") else "",
+        )))
+        + "</span></li>"
+        for p in items
+    )
+    snapshot = _is_historical_snapshot(p_time, f_time, ctx)
+    if snapshot:
+        summary = (
+            f"{len(items)} papers in cs.AI or cs.LG (snapshot). Fetched {fetched_label}."
+            if fetched_label else f"{len(items)} papers in cs.AI or cs.LG (snapshot)."
+        )
+    else:
+        summary = (
+            f"{len(items)} newest papers in cs.AI or cs.LG. Fetched {fetched_label}."
+            if fetched_label else f"{len(items)} newest papers in cs.AI or cs.LG."
+        )
+    return shelf(
+        "papers",
+        "New AI papers (arXiv)",
+        summary,
+        f'<p>{rule_text} {status_text}</p><ul class="list">{rows}</ul><p class="dim">{ack}</p>',
+    )
+
+
 def documents_shelf(sources):
     if not sources:
         return shelf("sources", "Documents the news links to", "None today.", "<p>No article of today's news links to a paper, a record or a filing that the board could read.</p>")
@@ -733,7 +934,7 @@ def more_place(ctx):
     watch = shelf("watch", "Watch calendar", f'Dates and open questions to check, also as a calendar file. Updated by hand on {date_words(ctx["watch_date"])}.',
                   "\n" + ctx["watch_html"] + "\n", "tab-reference")
     return f"""<section class="place" id="more" aria-label="More"><h2>More</h2>
-{watch}{market_shelf(ctx["mk"])}{sound_shelf(ctx["releases"])}{documents_shelf(ctx["primary"])}{signals_shelf(ctx["trends"])}{harness_shelf(ctx["harnesses"])}{examples_shelf(ctx)}{archive_shelf(ctx)}</section>"""
+{watch}{market_shelf(ctx["mk"])}{sound_shelf(ctx["releases"])}{papers_shelf(ctx)}{documents_shelf(ctx["primary"])}{signals_shelf(ctx["trends"])}{harness_shelf(ctx["harnesses"])}{examples_shelf(ctx)}{archive_shelf(ctx)}</section>"""
 
 
 # ---- top, foot and the whole
@@ -795,6 +996,7 @@ DISCLOSURE = ("AI disclosure: AI models helped to make this page. The author dir
               "identified for each item.")
 CONFLICT = ("Conflict of interest: An Anthropic model made this page and its wording, and helped to build the original method and tiers. An OpenAI "
             "model later changed the matching, the tiers and the record of sources. A Google model read a draft of this page before it went live. "
+            "A Google model also made the arXiv new-papers panel, and an OpenAI model reviewed it. "
             "All three companies are subjects on this board, so this is a direct conflict for each of them. It is disclosed, and none of them is "
             "an independent check on its own company. All three stand under the same published rules as every other subject. Independent "
             "analysis, not investment advice.")

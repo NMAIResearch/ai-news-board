@@ -9,7 +9,7 @@ A line says what is new, and the details behind it say how solid it is. The top 
 - **News.** The line has the headline, the kind of source and the company the story is about, and one warning at most: a caution about the source's track record, an outlet that reports on its own owner, or a share, a multiple or a sum in the headline that the article compares with nothing. The details say what the label about the numbers rests on, who owns the source, where the article links to and what the company sells.
 - **Rules**, the Sovereign Watch: notices of public bodies, with a priority from 1, a duty about AI that binds now, to 5, outside the subject.
 - **Models** that reached OpenRouter or Hugging Face in the last 60 days, with open weights or as "API only".
-- **More:** market prices, sound and film models, documents the news links to, search signals, sources on AI coding tools, worked examples, a calendar of dates to check (also as `AI_OUTLOOK.ics`) and a dated archive.
+- **More:** market prices, sound and film models, new AI papers (arXiv), documents the news links to, search signals, sources on AI coding tools, worked examples, a calendar of dates to check (also as `AI_OUTLOOK.ics`) and a dated archive.
 
 ## Labels and neutrality
 
@@ -44,7 +44,7 @@ The feeds are mixed by kind of source on purpose: press, company newsrooms, rese
 - Whether the labels about numbers are right has not been measured, nor how well the sentences with numbers are picked out. The model's answers were tested for form and speed only, on six requests. In long documents many numbers are law citations or rows of a benchmark, not claims. A sentence that stands in more than one article is left out.
 - When fewer than 500 characters of an article could be read, the board says nothing about its numbers or links. A longer preview in front of a paywall still counts as read.
 - An article that cannot be fetched, or whose sentences with numbers are too long for the model, stays "not assessed", with the reason.
-- A story found through Hacker News shows the day it was posted there when the page itself gives no date.
+- A story found through Hacker News with no page or URL path date is dropped when a trailing (YYYY) headline year is past the age cutoff or when the target site returns HTTP 403; otherwise it shows the day it was posted on Hacker News.
 - The list of owners has gaps, an owner can be an indirect one, and the author of a post on a platform is "not recorded". Ten addresses were checked against a filing or the party's own page on 1 December 2026; the others come from an older record.
 - A claim gets a class of its own only where a company writes about itself or an outlet about its owner. Shareholdings are not recorded yet.
 - A link in an article does not show that the paper or record behind it supports the headline, and a missing link proves nothing. Where a page does not mark which part is the article, its links are "not checked".
@@ -73,4 +73,4 @@ The feeds are mixed by kind of source on purpose: press, company newsrooms, rese
 
 ## Pipeline steps
 
-The 15-step `refresh.sh` list and `sovereign_watch.py` limits stand in [README.md](../README.md#for-the-maintainer) (tested directly against `refresh.sh` and `sovereign_watch.py`).
+The 16-step `refresh.sh` list and `sovereign_watch.py` limits stand in [README.md](../README.md#for-the-maintainer) (tested directly against `refresh.sh` and `sovereign_watch.py`).

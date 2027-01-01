@@ -18,6 +18,7 @@
 #   resolve_entity    who the claim is about, from the registry, or blank
 #   article_evidence  attribution, primary links, figure sourcing, claim-relative tier
 #   fetch_releases    models that reached OpenRouter or Hugging Face in the window
+#   fetch_papers      up to eight newest arXiv submissions in cs.AI or cs.LG (no model)
 #   archive           permanent record + revisit queue; run before the build
 #   suggest_register_rows  nominates candidate tracker rows into a dated, gitignored file.
 #                     Writes nothing anyone publishes from, so it is safe to run every time.
@@ -49,7 +50,7 @@ LABEL=1
 # `ahead 2, behind 4` and the board showed the 4 August feed for two days.
 # This warns and does not act: `git fetch` writes no working-tree file, and merging is a
 # judgement about which side wins for data/market.json, which is not a script's call.
-step "0/15 pre-flight: origin divergence"
+step "0/16 pre-flight: origin divergence"
 if git rev-parse --git-dir >/dev/null 2>&1; then
   git fetch -q origin 2>/dev/null || fail "could not reach origin, continuing offline"
   behind=$(git rev-list --count HEAD..@{u} 2>/dev/null || echo 0)
@@ -64,13 +65,13 @@ else
   echo "  not a git repo, skipping"
 fi
 
-step "1/15 fetch feeds";      python3 fetch_feeds.py       || fail "feed fetch failed, continuing with the existing feed"
-step "2/15 vendor newsrooms"; python3 fetch_vendor_news.py || fail "vendor news failed"
-step "3/15 carry reviews";    python3 carry_reviews.py     || fail "carry_reviews failed - CHECK BEFORE BUILDING, prior labels may be lost"
-step "4/15 apply ratings";    python3 apply_ratings.py     || fail "apply_ratings failed"
-step "5/15 extract spans";    python3 extract_spans.py     || fail "span extraction failed - affected labels remain unassessed"
+step "1/16 fetch feeds";      python3 fetch_feeds.py       || fail "feed fetch failed, continuing with the existing feed"
+step "2/16 vendor newsrooms"; python3 fetch_vendor_news.py || fail "vendor news failed"
+step "3/16 carry reviews";    python3 carry_reviews.py     || fail "carry_reviews failed - CHECK BEFORE BUILDING, prior labels may be lost"
+step "4/16 apply ratings";    python3 apply_ratings.py     || fail "apply_ratings failed"
+step "5/16 extract spans";    python3 extract_spans.py     || fail "span extraction failed - affected labels remain unassessed"
 
-step "6/15 label items"
+step "6/16 label items"
 if [ "$LABEL" = "0" ]; then
   python3 label_items.py --rules-only || fail "deterministic label pass failed"
 elif ! curl -sf --max-time 3 http://localhost:11434/api/tags >/dev/null 2>&1; then
@@ -80,20 +81,37 @@ else
   python3 label_items.py || fail "label pass failed"
 fi
 
-step "7/15 persist labels";   python3 carry_reviews.py     || fail "labels were not persisted"
-step "8/15 resolve entity";   python3 resolve_entity.py    || fail "entity resolution failed"
-step "9/15 article evidence"; python3 article_evidence.py  || fail "article evidence failed"
-step "10/15 fetch releases";  python3 fetch_releases.py    || fail "release fetch failed"
-step "11/15 archive";         python3 archive.py           || fail "archive failed"
-step "12/15 candidates";      python3 suggest_register_rows.py --write >/dev/null \
+step "7/16 persist labels";   python3 carry_reviews.py     || fail "labels were not persisted"
+step "8/16 resolve entity";   python3 resolve_entity.py    || fail "entity resolution failed"
+step "9/16 article evidence"; python3 article_evidence.py  || fail "article evidence failed"
+step "10/16 fetch releases";  python3 fetch_releases.py    || fail "release fetch failed"
+
+step "11/16 fetch papers"
+papers_token="$(cat /proc/sys/kernel/random/uuid 2>/dev/null || printf '%s-%s-%s' "$(date -u +%s)" "$$" "$RANDOM")"
+papers_proof="$(mktemp "${TMPDIR:-/tmp}/nmai-papers-outage.XXXXXX" 2>/dev/null || true)"
+if [ -n "$papers_proof" ] && [ -n "$papers_token" ]; then
+  python3 fetch_papers.py --outage-proof "$papers_proof" --outage-token "$papers_token"
+  papers_rc=$?
+  if [ "$papers_rc" -eq 75 ] && python3 fetch_papers.py --verify-outage --outage-proof "$papers_proof" --outage-token "$papers_token"; then
+    echo "  note: arXiv papers unavailable; continuing with confirmed empty error state"
+  elif [ "$papers_rc" -ne 0 ]; then
+    fail "arXiv papers fetch failed"
+  fi
+  rm -f "$papers_proof"
+else
+  fail "arXiv papers fetch failed"
+fi
+
+step "12/16 archive";         python3 archive.py           || fail "archive failed"
+step "13/16 candidates";      python3 suggest_register_rows.py --write >/dev/null \
                               || fail "candidate scan failed"
 
-step "13/15 fetch market"
+step "14/16 fetch market"
 if [ -f ~/.config/nmai/keys.env ]; then python3 fetch_market.py || fail "market fetch failed"
 else echo "  skipped: no ~/.config/nmai/keys.env"; fi
-step "14/15 trend monitor";    python3 trend_monitor.py --write >/dev/null || fail "trend monitor scan failed"
+step "15/16 trend monitor";    python3 trend_monitor.py --write >/dev/null || fail "trend monitor scan failed"
 
-step "15/15 build"
+step "16/16 build"
 # ⛔ Never pipe build.py into tail/head when chaining with &&. The pipeline's exit status is
 # the LAST command's, so a build that raises still reports success and a stale index.html
 # gets committed. Cost that mistake once, 2026-07-31.

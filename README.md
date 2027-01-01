@@ -11,7 +11,7 @@ Each line shows what is new and its details show how solid it is; the top states
 - **News:** headline, source class, company, at most one warning (track-record caution, owner reporting on itself, or uncompared headline number), plus number basis, owner, links and products.
 - **Rules (Sovereign Watch):** public-body notices, priority 1 (binding AI duty now) to 5 (outside subject).
 - **Models:** OpenRouter or Hugging Face listings from the last 60 days (open weights or "API only").
-- **More:** market prices, sound/film models, linked documents, search signals, coding-tool sources, worked examples, calendar (`AI_OUTLOOK.ics`) and dated archive.
+- **More:** market prices, sound/film models, new AI papers (arXiv), linked documents, search signals, coding-tool sources, worked examples, calendar (`AI_OUTLOOK.ics`) and dated archive.
 
 Full item descriptions stand in [docs/DETAILS.md](docs/DETAILS.md#what-each-item-shows).
 
@@ -67,13 +67,15 @@ commands here, give me the steps to copy, one at a time.
 
 **Labels.** Source class 1 to 5 comes from the web address via `fetch_feeds.py` and [`tier_map.json`](tier_map.json) (1 official record, 2 research, 3 press/analysts/aggregators/unclassified, 4 tool/data seller, 5 company on its own topic or press office; anyone can dispute a class). Fixed rules match companies and NMAI Research topics ([`topic_registry.json`](topic_registry.json)). Number-comparison labels use fixed rules or local `gemma4:12b` (Google) on verbatim sentences with numbers (unchecked unless marked "human checked"; recomputed on text change). Source ownership and AI deals come from hand-kept [`stake_map.json`](stake_map.json) (reporting on an owner counts as class 5; deals change no class); track-record cautions come from a private list. Notice priority, summary and duty come from local `qwen3.8` (Alibaba; a machine guess, not a legal finding).
 
+**New AI papers.** One initial HTTPS request per refresh (plus up to three HTTPS-only arXiv redirects) to the arXiv Query API (`fetch_papers.py` into `papers.json`) takes up to eight newest submissions in `cs.AI` or `cs.LG` (including cross-lists), ordered by submission date, with no model selecting, ranking or summarising them, and shows the list beside the news and under More with the list-level UTC fetch time (labelled as a snapshot when rebuilding older stores) and arXiv's acknowledgement. A local lock file serialises invocations on this computer at least three seconds apart, fails closed before contacting arXiv if lock acquisition, timestamp reading or initial timestamp persistence fails, and aborts fatally without updating `papers.json` if post-contact timestamp persistence fails (arXiv's Terms of Use apply that limit across all machines under one operator's control). On an upstream arXiv, HTTP, incomplete-read, truncated-gzip, XML or encoding outage, `fetch_papers.py` atomically writes a confirmed current empty error state and an invocation-bound temporary proof file (`--outage-proof`, `--outage-token`) and exits 75; `refresh.sh` verifies both the fresh error store and the proof's run token and file digest (`--verify-outage`) before printing a plain warning and continuing daily news publication. Write faults, lock failures, invalid arguments and unverified exits remain fatal; `build.py` renders an unavailable notice if `papers.json` is unreadable or invalid, `board_checks.py` fails closed on any invalid or malformed `papers.json` on disk, and a list from an earlier UTC date is never shown beside a newer feed (a same-day earlier fetch retains its actual fetch time).
+
 **Neutrality.** Mixed feeds follow five published rules rather than personal interests: editorial feed selection (`FEEDS` in `fetch_feeds.py`, `SITEMAPS` in `fetch_vendor_news.py`), age caps (30/90/120/180 days by class), per-feed caps (nine per feed, three per newsroom; event headlines first; older items move to `archive.json`), AI headline filtering for general feeds, and private track-record blocks. Full label table and neutrality rules stand in [docs/DETAILS.md](docs/DETAILS.md#labels-and-neutrality).
 
 ## Limits
 
 In addition to [What it does not do](#what-it-does-not-do):
 
-- **News and ownership gaps.** Unfetched or oversized texts stay "not assessed", shared sentences are skipped, Hacker News dates fall back to post date, ten owner addresses were checked on 1 December 2026 (others older; platform authors "not recorded"; shareholdings unrecorded), and links neither prove support nor prove absence.
+- **News and ownership gaps.** Unfetched or oversized texts stay "not assessed", shared sentences are skipped, Hacker News items without a page or URL path date are dropped when a trailing (YYYY) title year is past the age cap or when the target site returns HTTP 403 (and otherwise fall back to the Hacker News post date), ten owner addresses were checked on 1 December 2026 (others older; platform authors "not recorded"; shareholdings unrecorded), and links neither prove support nor prove absence.
 - **Rules and notices.** Unreadable items pause after three sweeps and retry every seventh; long texts are excerpted around opening and AI terms; quotes do not prove legal reading; "Found" is discovery date.
 - **Models, prices and static data.** Model rows are listings: one model can appear more than once, for example as a smaller or repackaged copy for other hardware. Listing dates can differ from release dates, and unreleased models and benchmarks are omitted. Prices omit SMIC, Hua Hong, Cambricon, Samsung, SK Hynix and euro-area indices with no causation claims; signals are leads; calendar (`AI_OUTLOOK.ics`, no alarms) and archive are hand-kept; without scripts search/filters vanish; tested in Chromium only.
 - **Review limits.** Not every change has been read by a model of another company, and nobody outside NMAI Research has checked the board.
@@ -100,6 +102,7 @@ The step list below is what `refresh.sh` runs, and a test compares the two. Use 
     python3 resolve_entity.py     # the company a story is about, or blank
     python3 article_evidence.py   # owner, links and who is quoted
     python3 fetch_releases.py     # the new models
+    python3 fetch_papers.py       # new AI papers from arXiv
     python3 archive.py            # keeps every item ever fetched
     python3 suggest_register_rows.py --write   # notes for the maintainer, not published
     python3 fetch_market.py       # prices; needs keys
@@ -120,8 +123,9 @@ The author directed the work and approved this version for release.
 | GPT-5.6 Sol, GPT-6 and GPT-6.2 Sol, OpenAI | Codex, version not recorded; in part not recorded | Source-class rules, label records, coding-tools code, Sovereign Watch repair, earlier updates | A subject on the board; coding-tools part covers its own tool Codex |
 | Gemma 4, Gemini 4 Neon and a model not recorded, Google | Antigravity, version not recorded; in part not recorded | Number-comparison checks, labels, draft review of page and selected parts | A subject on the board; no independent check on its own company |
 | Qwen 3.8 (qwen3.8), Alibaba | not recorded | Sovereign Watch notice review | A subject on the board |
-| Gemini 4 Neon, Google | Antigravity 1.6.5 | Draft of this page | A subject on the board; no independent check on its own company |
+| Gemini 4 Neon, Google | Antigravity 1.6.5 | Draft of this page; arXiv new-papers panel; Hacker News date guard | A subject on the board; no independent check on its own company |
 | Claude Fable 5.2, Anthropic | Claude Code 2.1.358 | Planning, check of the draft | A subject on the board; no independent check on its own company |
+| GPT-6.2 Sol, OpenAI | Codex | Review of the arXiv new-papers panel | A subject on the board; no independent check on its own company |
 
 These models are not neutral, and AI errors may survive review.
 

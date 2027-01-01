@@ -30,6 +30,7 @@ PRE_SWEEP_PATTERNS = (
     "data/surveillance_store.json",
     "index.html",
     "latest.txt",
+    "papers.json",
 )
 
 PUBLISH_PATTERNS = (
@@ -40,6 +41,7 @@ PUBLISH_PATTERNS = (
     "feed_items.json",
     "index.html",
     "latest.txt",
+    "papers.json",
     "releases.json",
     "reviews_store.json",
     "upcoming_models.json",

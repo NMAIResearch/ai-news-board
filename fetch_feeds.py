@@ -15,7 +15,7 @@ carry across; nothing reads it and build.py does not render it. Do not revive it
 Run:  python3 fetch_feeds.py     # writes feed_items.json, then re-run build.py
 Edit FEEDS below to change sources. Network required; a feed that fails is skipped.
 """
-import html, json, os, re, sys, urllib.request, xml.etree.ElementTree as ET
+import html, json, os, re, sys, urllib.error, urllib.parse, urllib.request, xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
@@ -191,6 +191,7 @@ URL_PUBLICATION_DATE = (
     re.compile(r"/(\d{4})/(\d{1,2})/(\d{1,2})(?:/|$)"),
     re.compile(rf"/(\d{{4}})/({MONTH_NAME})/(\d{{1,2}})(?:/|$)", re.I),
 )
+TITLE_YEAR = re.compile(r"\((\d{4})\)\s*$")
 
 
 def normalise_publication_date(value):
@@ -246,8 +247,14 @@ def publication_date_from_html(raw):
 
 def publication_date_from_url(url):
     """Extract a date from an explicit YYYY/MM/DD or YYYY/Mon/DD URL path."""
+    try:
+        parsed = urllib.parse.urlsplit(url or "")
+        _ = parsed.port
+        path = parsed.path
+    except ValueError:
+        return ""
     for index, pattern in enumerate(URL_PUBLICATION_DATE):
-        match = pattern.search(url or "")
+        match = pattern.search(path)
         if not match:
             continue
         try:
@@ -261,6 +268,30 @@ def publication_date_from_url(url):
         except ValueError:
             continue
     return ""
+
+
+def publication_date_from_title(title, now):
+    """Return the YYYY-12-31T23:59:59Z end-of-year bound for a trailing '(YYYY)' headline year.
+
+    Only past years (1900 <= year < now.year) qualify; current or future years and
+    non-trailing years are ignored. Used on Hacker News only to drop clearly old links
+    when no HTML or URL path date was found, never to fabricate a displayed publication date.
+    """
+    match = TITLE_YEAR.search(title or "")
+    if not match:
+        return ""
+    year = int(match.group(1))
+    if 1900 <= year < now.year:
+        return f"{year}-12-31T23:59:59Z"
+    return ""
+
+
+def is_hnrss_feed(url):
+    """True only when the feed URL's parsed hostname is hnrss.org."""
+    try:
+        return (urllib.parse.urlsplit(url or "").hostname or "").lower() == "hnrss.org"
+    except ValueError:
+        return False
 
 
 def publication_date_of_url(url):
@@ -386,7 +417,7 @@ def main():
     # day, so at 6 the priority reordering displaced material items rather than adding them.
     # At 9 both fit. Cost is downstream and roughly linear: extract_spans fetches every selected
     # article and label_items runs the local model per item.
-    per_feed, collected, dropped_old, dropped_dup = 9, [], 0, 0
+    per_feed, collected, dropped_old, dropped_dup, dropped_403 = 9, [], 0, 0, 0
     successful_sources = 0
     seen_urls = set()
     now = datetime.now(timezone.utc)
@@ -408,23 +439,45 @@ def main():
 
             # HN's RSS pubDate is when somebody submitted the link, not when the linked
             # article was published. Prefer the article's own date before applying the
-            # cutoff and displaying it. If a page exposes no date, keep the feed date rather
-            # than silently dropping the item.
-            if "hnrss.org" in f:
+            # cutoff and displaying it. When no HTML or URL date is found, drop links whose
+            # trailing (YYYY) title year is already past the cutoff or whose target returns
+            # HTTP 403; otherwise keep the feed date rather than silently dropping the item.
+            if is_hnrss_feed(f):
                 dated = []
                 for title, link, feed_date in fresh:
                     if link and canonical_url(link) in seen_urls:
                         dropped_dup += 1
                         continue
-                    page_date = ""
+                    stype = source_type(link or f)
+                    url_date = publication_date_from_url(link) if link else ""
+                    page_date = url_date
+                    blocked_403 = False
                     if link:
-                        page_date = publication_date_from_url(link)
                         try:
-                            page_date = publication_date_of_url(link) or page_date
+                            page_date = publication_date_of_url(link) or url_date
+                        except urllib.error.HTTPError as e:
+                            blocked_403 = (e.code == 403)
+                            print(f"  no page date for {domain(link)}: {e}", file=sys.stderr)
                         except Exception as e:
                             print(f"  no page date for {domain(link)}: {e}", file=sys.stderr)
+                    if not page_date:
+                        title_bound = publication_date_from_title(title, now)
+                        if title_bound and too_old(title_bound, now, stype):
+                            dropped_old += 1
+                            print(
+                                f"  dropped old HN item by title year ({title_bound[:4]}): {domain(link or f)}",
+                                file=sys.stderr,
+                            )
+                            continue
+                        if blocked_403:
+                            dropped_403 += 1
+                            print(
+                                f"  dropped HN item after HTTP 403 with no URL date: {domain(link)}",
+                                file=sys.stderr,
+                            )
+                            continue
                     effective_date = page_date or feed_date
-                    if too_old(effective_date, now, source_type(link or f)):
+                    if too_old(effective_date, now, stype):
                         dropped_old += 1
                         continue
                     dated.append((title, link, effective_date))
@@ -480,6 +533,7 @@ def main():
                    "items": collected}, fh, indent=1)
     print(f"written: {OUT}  ({len(collected)} items"
           + (f", {dropped_old} dropped older than {MAX_AGE_DAYS}d" if dropped_old else "")
+          + (f", {dropped_403} HN items dropped on HTTP 403 without date" if dropped_403 else "")
           + (f", {dropped_dup} duplicate URLs dropped" if dropped_dup else "")
           + "). Now run: python3 build.py")
 

@@ -268,6 +268,18 @@ def read_optional(*parts, default=None):
     return load_json(path) if os.path.isfile(path) else ({} if default is None else default)
 
 
+def read_papers():
+    """Read optional papers.json without letting a truncated or malformed file stop the build."""
+    path = os.path.join(HERE, "papers.json")
+    if not os.path.isfile(path):
+        return {}
+    try:
+        data = load_json(path)
+    except (OSError, ValueError) as exc:
+        return {"_load_error": f"{type(exc).__name__}: {exc}"}
+    return data if isinstance(data, dict) else {"_load_error": "papers store is not an object"}
+
+
 def matched_feed(feed, spans, registry):
     """The live feed with its topics and research anchors, newest first."""
     incoming = [dict(it, reviewed=it.get("reviewed", False)) for it in feed.get("items", [])]
@@ -329,7 +341,7 @@ def main():
         "items": items, "incoming": incoming, "reviewed": reviewed, "registry": registry, "tier_map": tm, "kinds": kinds,
         "ev": ev, "spans": spans, "mk": mk, "tmap": tmap, "documents": documents, "records": len(alerts),
         "priority": evaluated_alert_priority, "valid": has_valid_alert_evaluation,
-        "health": health, "days": office_days(alerts, health), "releases": releases,
+        "health": health, "days": office_days(alerts, health), "releases": releases, "papers": read_papers(),
         "owner_note": board_page.owner_note(owner_counts([ev.get(source_url(it)) for it in incoming])),
         "primary": article_primary_sources(items, ev), "trends": read_optional("data", "trend_alerts.json"),
         "harnesses": harnesses, "registers": read_optional("registers.json"), "upcoming": read_optional("upcoming_models.json"),

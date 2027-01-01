@@ -4,6 +4,8 @@ What somebody who reads the board or runs a copy of it would notice, newest firs
 
 ## 2027-01-01
 
+- A panel of new AI papers from arXiv (up to eight newest submissions in `cs.AI` or `cs.LG`, including cross-lists, by submission date, with no model) stands beside the news and under More.
+- Links from Hacker News with no page or URL path date are dropped when a trailing (YYYY) headline year is past the age cutoff or when the target site returns HTTP 403.
 - The README now starts with a Summary and links to `docs/DETAILS.md` for full item details, label rules, neutrality notes and the complete limits list.
 
 ## 2026-12-29

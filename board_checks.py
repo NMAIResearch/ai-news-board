@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """Fail-closed integrity checks for data consumed by the static board build."""
 
+from datetime import datetime, timezone
 import json
 import hashlib
 import pathlib
 import re
 
+import fetch_papers
 from url_identity import canonical_url
 
 
@@ -390,10 +392,21 @@ def validate_tier_contract(tier_map):
 
 
 # The files behind single parts of the page. Without one of them the page stands and the part says that it is not available today.
-SHELF_STORES = {"feed_items.json": "News", "releases.json": "Models, and Sound and film models", "data/regulatory_alerts.json": "Rules",
+SHELF_STORES = {"feed_items.json": "News", "releases.json": "Models, and Sound and film models", "papers.json": "New AI papers (arXiv)",
+                "data/regulatory_alerts.json": "Rules",
                 "data/market.json": "Market quotes", "data/trend_alerts.json": "Search and market signals", "harnesses.json": "AI coding tools",
                 "registers.json": "Dated archive: registers", "upcoming_models.json": "Dated archive: announced models",
                 "gov_conflict.json": "Dated archive: government stakes"}
+
+
+def validate_papers(data, *, now=None):
+    """Validate the arXiv new-papers store using the shared full-shape validator."""
+    reference = datetime.now(timezone.utc) if now is None else now
+    errors = fetch_papers.validate_papers_data(data, now=reference)
+    if errors:
+        preview = "\n  - ".join(errors[:20])
+        raise BoardIntegrityError(f"papers integrity check failed:\n  - {preview}")
+    return len(data.get("items", []))
 
 
 def missing_stores(root):
@@ -404,6 +417,11 @@ def missing_stores(root):
             held = (pathlib.Path(root) / name).read_text(encoding="utf-8").strip()
         except FileNotFoundError:
             held = ""
+        except (OSError, UnicodeDecodeError):
+            if name == "papers.json":
+                held = ""
+            else:
+                raise
         if held in ("", "{}", "[]", "null"):
             missing[name] = part
     return missing
@@ -516,6 +534,13 @@ def main():
     harness_count = 0
     if "harnesses.json" not in missing:
         harness_count = validate_harnesses(json.loads((root / "harnesses.json").read_text(encoding="utf-8")))
+    papers_path = root / "papers.json"
+    if papers_path.exists():
+        try:
+            papers_data = json.loads(papers_path.read_text(encoding="utf-8"))
+        except (OSError, UnicodeDecodeError, json.JSONDecodeError) as exc:
+            raise BoardIntegrityError(f"papers store is not valid JSON: {exc}") from exc
+        validate_papers(papers_data)
 
     alert_count = 0
     store_path = root / "data" / "surveillance_store.json"
