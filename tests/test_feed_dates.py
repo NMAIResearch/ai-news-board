@@ -188,7 +188,7 @@ class FeedDeduplicationTests(unittest.TestCase):
 class HnrssDateGuardTests(unittest.TestCase):
     NOW = datetime(2027, 1, 1, 18, 0, tzinfo=timezone.utc)
     FEED_DATE = "Fri, 01 Jan 2027 12:00:00 +0000"
-    HNRSS_URL = "https://hnrss.org/newest?q=AI&points=50"
+    HNRSS_URL = "https://hnrss.org/newest?q=AI&points=150"
 
     def _run_feed(self, feed_url, rss_items, page_behaviour, *, now=None):
         body = "".join(

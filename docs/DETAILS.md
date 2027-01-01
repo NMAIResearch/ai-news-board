@@ -31,10 +31,10 @@ Class 1 is an official record, 2 research, 3 press, analysts, aggregators and si
 
 The feeds are mixed by kind of source on purpose: press, company newsrooms, research institutes, press offices and public bodies. No list of personal interests decides what appears. This does:
 
-- **The choice of feeds,** which is editorial: `FEEDS` in `fetch_feeds.py` and `SITEMAPS` in `fetch_vendor_news.py`.
+- **The choice of feeds,** which is editorial: `FEEDS` in `fetch_feeds.py` (AI trade press, cybersecurity press screened by AI headline keywords, Hacker News at 150 or more points, research institutes, analysts, vendor blogs and public bodies) and `SITEMAPS` in `fetch_vendor_news.py`.
 - **Age:** news, company posts and press offices 30 days, analysts and sellers of tools 90, research 120, official records 180.
 - **Number:** at most nine items of a feed at a time, three of a company's newsroom. Headlines that name an event, such as a takeover, a lawsuit or an outage, go first. What leaves the page stays in `archive.json`.
-- **Subject:** feeds that are not only about AI are filtered by words about AI in the headline.
+- **Subject:** feeds that are not only about AI are screened by a fixed headline keyword list (`AI_TERMS` in `fetch_feeds.py`).
 - **Track record:** the private list can also block a source, which then does not appear.
 
 ## More limits
@@ -44,7 +44,7 @@ The feeds are mixed by kind of source on purpose: press, company newsrooms, rese
 - Whether the labels about numbers are right has not been measured, nor how well the sentences with numbers are picked out. The model's answers were tested for form and speed only, on six requests. In long documents many numbers are law citations or rows of a benchmark, not claims. A sentence that stands in more than one article is left out.
 - When fewer than 500 characters of an article could be read, the board says nothing about its numbers or links. A longer preview in front of a paywall still counts as read.
 - An article that cannot be fetched, or whose sentences with numbers are too long for the model, stays "not assessed", with the reason.
-- A story found through Hacker News with no page or URL path date is dropped when a trailing (YYYY) headline year is past the age cutoff or when the target site returns HTTP 403; otherwise it shows the day it was posted on Hacker News.
+- A story found through Hacker News (150 or more points) with no page or URL path date is dropped when a trailing (YYYY) headline year is past the age cutoff or when the target site returns HTTP 403; otherwise it shows the day it was posted on Hacker News.
 - The list of owners has gaps, an owner can be an indirect one, and the author of a post on a platform is "not recorded". Ten addresses were checked against a filing or the party's own page on 1 December 2026; the others come from an older record.
 - A claim gets a class of its own only where a company writes about itself or an outlet about its owner. Shareholdings are not recorded yet.
 - A link in an article does not show that the paper or record behind it supports the headline, and a missing link proves nothing. Where a page does not mark which part is the article, its links are "not checked".

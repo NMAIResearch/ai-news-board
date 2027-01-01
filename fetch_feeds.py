@@ -83,10 +83,13 @@ FEEDS = [
     # source of the stale January items on the board. Re-add if the feed starts moving.
     ("https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", False),
     ("https://arstechnica.com/ai/feed/", False),
+    # trade press, cybersecurity feeds screened by AI_TERMS (tier 3)
+    ("https://www.bleepingcomputer.com/feed/", True),
+    ("https://krebsonsecurity.com/feed/", True),
     # vendor-own (tier 5)
     ("https://deepmind.google/blog/rss.xml", False),
     # aggregator (tier 3)
-    ("https://hnrss.org/newest?q=AI+OR+LLM+OR+OpenAI+OR+Anthropic&points=50", False),
+    ("https://hnrss.org/newest?q=AI+OR+LLM+OR+OpenAI+OR+Anthropic&points=150", False),
     # ↻ [2026-07-30] primary record (tier 1). Added because the board scored ZERO tier-1 and
     # zero tier-2 sources on 2026-07-30 (30 items at tier 3, 6 at tier 5): a scale whose green
     # end is "regulator, primary record, adversarial process" had an empty green end.
@@ -129,10 +132,11 @@ DOMAIN_TYPE = [
     ("europa.eu", "primary-record"), ("uspto.gov", "primary-record"),
     ("openai.com", "vendor-own"), ("anthropic.com", "vendor-own"),
     ("deepmind.google", "vendor-own"), ("blog.google", "vendor-own"),
-    ("ai.googleblog", "vendor-own"), ("microsoft.com", "vendor-own"),
+    ("ai.googleblog.com", "vendor-own"), ("microsoft.com", "vendor-own"),
     ("about.fb.com", "vendor-own"), ("meta.com", "vendor-own"),
     ("techcrunch.com", "trade-press"), ("venturebeat.com", "trade-press"),
     ("theverge.com", "trade-press"), ("arstechnica.com", "trade-press"),
+    ("bleepingcomputer.com", "trade-press"), ("krebsonsecurity.com", "trade-press"),
     ("wired.com", "trade-press"), ("reuters.com", "trade-press"),
     ("bloomberg.com", "trade-press"), ("ft.com", "trade-press"),
     ("news.ycombinator.com", "aggregator"), ("ycombinator.com", "aggregator"),
@@ -305,8 +309,18 @@ def publication_date_of_url(url):
 
 
 def source_type(url):
+    try:
+        parsed = urllib.parse.urlsplit(url or "")
+        _ = parsed.port
+        scheme = (parsed.scheme or "").lower()
+        host = (parsed.hostname or "").lower().rstrip(".")
+    except ValueError:
+        return "other"
+    if scheme not in ("http", "https") or not host:
+        return "other"
     for dom, t in DOMAIN_TYPE:
-        if dom in url:
+        dom_lower = dom.lower()
+        if host == dom_lower or host.endswith("." + dom_lower):
             return t
     return "other"   # unknown domain: do not assert 'trade press'; the unreviewed flag covers it
 
@@ -405,10 +419,26 @@ def parse(xmlbytes):
     else:                                       # Atom
         ns = "{http://www.w3.org/2005/Atom}"
         for e in root.iter(ns + "entry"):
-            le = e.find(ns + "link")
+            links = e.findall(ns + "link")
+            href = ""
+            for el in links:
+                rel = (el.get("rel") or "").strip().lower()
+                cand = (el.get("href") or "").strip()
+                if rel in ("", "alternate") and cand:
+                    href = cand
+                    break
+            if not href:
+                for el in links:
+                    rel = (el.get("rel") or "").strip().lower()
+                    cand = (el.get("href") or "").strip()
+                    if rel != "self" and cand:
+                        href = cand
+                        break
+            updated = (e.findtext(ns + "updated") or "").strip()
+            published = (e.findtext(ns + "published") or "").strip()
             out.append((clean_title(e.findtext(ns + "title")),
-                        (le.get("href") if le is not None else "").strip(),
-                        (e.findtext(ns + "updated") or "").strip()))
+                        href,
+                        updated or published))
     return out
 
 
