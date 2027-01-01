@@ -2,6 +2,10 @@
 
 What somebody who reads the board or runs a copy of it would notice, newest first.
 
+## 2027-01-01
+
+- The README now starts with a Summary and links to `docs/DETAILS.md` for full item details, label rules, neutrality notes and the complete limits list.
+
 ## 2026-12-29
 
 - `sovereign_watch.py --sweep` ends with an error as soon as no source gives an answer. Before, it did so only
