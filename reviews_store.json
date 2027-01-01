@@ -45179,18 +45179,18 @@
   "label_source": "machine"
  },
  "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training": {
-  "denominator_stated": "?",
+  "denominator_stated": "N",
   "auto_labelled": true,
   "auto_labelled_by": "gemma4:12b",
-  "label_evidence": "model returned an invalid denominator label",
-  "evidence_method": "unassessed",
+  "label_evidence": "model read all 2 figure-sentence(s); 0 of 2 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
   "evidence_coverage": {
-   "seen": 0,
-   "total": 1
+   "seen": 2,
+   "total": 2
   },
   "label_schema_version": 2,
   "content_hash": "1b18ae027ccf47ebe3fac3985dec6014c3783df377203a42e0186e00f1e3f9e5",
-  "evidence_hash": "5cbdf90c5fe6540523dd793f313eaec270ff81ade95ef02765a0fb10b14f5932",
+  "evidence_hash": "c56e0096e28d830c2bca0284e4afafd4139737871103db6615bdab39f1ac5185",
   "reviewed": false,
   "label_source": "machine"
  },
@@ -45552,6 +45552,238 @@
   "label_schema_version": 2,
   "content_hash": "20cdfe45455bf0907936d0c20643b1e661fde460684d329e55a28ae9a58b3031",
   "evidence_hash": "e9900ff54aa202f0b574dde85f014e2a483d4283c77fd3cf665959bd113247c6",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/": {
+  "denominator_stated": "n/a",
+  "auto_labelled": true,
+  "label_evidence": "no figure in 5376 chars of article text",
+  "evidence_method": "rule",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 0
+  },
+  "label_schema_version": 2,
+  "content_hash": "64fabbbe74ca2adace6d7c2b88ea49dbb042b540bc95d31d42d94c43a766e91a",
+  "evidence_hash": "13f5884614280850cc1a068024a70a306ff9235bedec00fb27a408ed052842e3",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/": {
+  "denominator_stated": "n/a",
+  "auto_labelled": true,
+  "label_evidence": "no figure in 3413 chars of article text",
+  "evidence_method": "rule",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 0
+  },
+  "label_schema_version": 2,
+  "content_hash": "f14937a78369a7648b73eeddf6dffee2947fba1dbe34d9d55461d310eca69330",
+  "evidence_hash": "f365ffeeb1b63155d94ba01f261376c98871d52330008ab2babbf9c5ad3deb1d",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/": {
+  "denominator_stated": "partial",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 21 figure-sentence(s); 0 of 21 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 21,
+   "total": 21
+  },
+  "label_schema_version": 2,
+  "content_hash": "0b62b11010206f7f57a3ec6b43c077a4ea86fdda48cffc204fc915921e7ec284",
+  "evidence_hash": "fa3caaaab64d58825e30123bfd013166b3fc789384a6102529a983ab7f65dc90",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift": {
+  "denominator_stated": "n/a",
+  "auto_labelled": true,
+  "label_evidence": "no figure in 3186 chars of article text",
+  "evidence_method": "rule",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 0
+  },
+  "label_schema_version": 2,
+  "content_hash": "4de4b0d913ec886831a5b2c89a696ba3139061397ff7f8ee03060d63a3486593",
+  "evidence_hash": "c7102d92c215820085190cc52a0ea072a7dd6177eda3f64591b3eb7b3a721bf8",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027": {
+  "denominator_stated": "partial",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 8 figure-sentence(s); 1 of 8 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 8,
+   "total": 8
+  },
+  "label_schema_version": 2,
+  "content_hash": "29a3305a0cf262d37abc6a2edd84614ab1c7dc750ca49846489ff749971801c4",
+  "evidence_hash": "e905b68ab60cbb315ce7d425f74170b952678e80c597d80efe87101a3b87d9fe",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/": {
+  "denominator_stated": "partial",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 7 figure-sentence(s); 0 of 7 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 7,
+   "total": 7
+  },
+  "label_schema_version": 2,
+  "content_hash": "cf3df86b9c278e75662afe92810a993764b52a7987b296990962eea61087d775",
+  "evidence_hash": "1a443a7a38299e8fbf0919d46dee6293fc8433efd50030f66e0a51936849ccc3",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/": {
+  "denominator_stated": "?",
+  "auto_labelled": true,
+  "label_evidence": "too little text was read: 231 characters, and the board asks for at least 500",
+  "evidence_method": "unassessed",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 0
+  },
+  "label_schema_version": 2,
+  "content_hash": "ce27cfcd736c655f5342968289b6c1b09ae0da5c8e158ff3cde07b44c7676f90",
+  "evidence_hash": "932a61e3f4814fb1e05ada5791bbbd91a71ea68e24a2267e0aca852e10b2e8c5",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://timjansen.id/p/feed/post/21": {
+  "denominator_stated": "?",
+  "auto_labelled": true,
+  "label_evidence": "too little text was read: 21 characters, and the board asks for at least 500",
+  "evidence_method": "unassessed",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 0
+  },
+  "label_schema_version": 2,
+  "content_hash": "a8799dad9cdd67482a353a0ac46a0de288eec5c6ba223bdde294f934927a5b64",
+  "evidence_hash": "2c8b1b5b151f38996396771fb214979f1792ee403d39d5ece060e29d4793ca5e",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/": {
+  "denominator_stated": "?",
+  "auto_labelled": true,
+  "label_evidence": "article not fetched (http-403)",
+  "evidence_method": "unassessed",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 0
+  },
+  "label_schema_version": 2,
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "evidence_hash": "bd7f46b6d19ecd022b6a45257a79043e176347e06896ab63a1fda00572b0f4d8",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://news.ycombinator.com/item?id=51146328": {
+  "denominator_stated": "partial",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 164 figure-sentence(s); 2 of 164 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 164,
+   "total": 164
+  },
+  "label_schema_version": 2,
+  "content_hash": "8f7c3c4c49da595732ecf232a32e9b1cf5e2ca344e672dfdc5436035a9406c22",
+  "evidence_hash": "0f3ca5d519cfcfbe65d80f26ba55c0fc90c4796881e6fe809bb9167a76580eb5",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://news.ycombinator.com/item?id=51145835": {
+  "denominator_stated": "N",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 245 figure-sentence(s); 1 of 245 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 245,
+   "total": 245
+  },
+  "label_schema_version": 2,
+  "content_hash": "b623b6a0e58adafd785b9e46f0acdf1d71372ea58671f5b7158dbe2f7584b058",
+  "evidence_hash": "a585a5601e2a1cf422e7e44d0a70a2bb91621432058c236b1e5baf17526e1254",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are": {
+  "denominator_stated": "partial",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 3 figure-sentence(s); 0 of 3 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 3,
+   "total": 3
+  },
+  "label_schema_version": 2,
+  "content_hash": "2df0e924cc407b5d1076308ca6bdadf41346dad4233520bb3552627beae8378a",
+  "evidence_hash": "b5e4317d61a1c02819323cc9ed69fc3bbeb7905c94026c6479938e03f335a95e",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://news.ycombinator.com/item?id=51140488": {
+  "denominator_stated": "partial",
+  "auto_labelled": true,
+  "auto_labelled_by": "gemma4:12b",
+  "label_evidence": "model read all 167 figure-sentence(s); 3 of 167 figure-sentence(s) matched a base cue",
+  "evidence_method": "local-model",
+  "evidence_coverage": {
+   "seen": 167,
+   "total": 167
+  },
+  "label_schema_version": 2,
+  "content_hash": "f77d7b666dbf4fe83130dc1a5d0cc99857d7039bb11c140a2477e2fbcdafeed2",
+  "evidence_hash": "7fdd1e68bab735f8e0b83c19e38d177ab85abc840efa2ec2912d10eb94e4c6be",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions": {
+  "denominator_stated": "?",
+  "auto_labelled": true,
+  "label_evidence": "article not fetched (http-403)",
+  "evidence_method": "unassessed",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 0
+  },
+  "label_schema_version": 2,
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "evidence_hash": "bd7f46b6d19ecd022b6a45257a79043e176347e06896ab63a1fda00572b0f4d8",
+  "reviewed": false,
+  "label_source": "machine"
+ },
+ "https://twitter.com/thdxr/status/2138493207973376212": {
+  "denominator_stated": "?",
+  "auto_labelled": true,
+  "label_evidence": "article not fetched (robots-disallowed)",
+  "evidence_method": "unassessed",
+  "evidence_coverage": {
+   "seen": 0,
+   "total": 0
+  },
+  "label_schema_version": 2,
+  "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "evidence_hash": "bd7f46b6d19ecd022b6a45257a79043e176347e06896ab63a1fda00572b0f4d8",
   "reviewed": false,
   "label_source": "machine"
  }

@@ -1,12 +1,24 @@
 {
- "generated": "2026-12-31 18:14 UTC",
+ "generated": "2027-01-01 18:14 UTC",
  "window_days": 60,
  "counts": {
-  "total": 101,
-  "closed": 33,
+  "total": 100,
+  "closed": 32,
   "open_weights": 68
  },
  "releases": [
+  {
+   "lab": "River",
+   "model": "River: River-1 Base",
+   "id": "river/river-1-base",
+   "date": "2027-01-01",
+   "url": "https://openrouter.ai/river/river-1-base",
+   "context_length": 1048576,
+   "evidence": "open-weights",
+   "evidence_note": "weights published at huggingface.co/riverai-org/River-1-Base; downloadable and hashable",
+   "hf_id": "riverai-org/River-1-Base",
+   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
+  },
   {
    "lab": "Nvidia",
    "model": "NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF",
@@ -1194,30 +1206,6 @@
    "evidence_note": "weights published at huggingface.co/Motif-Technologies/Motif-3; downloadable and hashable",
    "hf_id": "Motif-Technologies/Motif-3",
    "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
-  },
-  {
-   "lab": "Z Ai",
-   "model": "Z.ai: GLM 5.3 FlashX Legal",
-   "id": "z-ai/glm-5.3-flashx-legal",
-   "date": "2026-11-02",
-   "url": "https://openrouter.ai/z-ai/glm-5.3-flashx-legal",
-   "context_length": 1048576,
-   "evidence": "closed",
-   "evidence_note": "served over an API only; no artefact to inspect",
-   "hf_id": "",
-   "source": "OpenRouter (reseller, tier 4); date is when the model reached OpenRouter"
-  },
-  {
-   "lab": "Moonshot",
-   "model": "Kimi-K3.1-Pro",
-   "id": "moonshotai/Kimi-K3.1-Pro",
-   "date": "2026-11-02",
-   "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
-   "context_length": null,
-   "evidence": "open-weights",
-   "evidence_note": "weights on Hugging Face; downloadable and hashable",
-   "hf_id": "moonshotai/Kimi-K3.1-Pro",
-   "source": "Hugging Face API; date is repo creation, not necessarily release"
   }
  ],
  "av_window_days": 180,
