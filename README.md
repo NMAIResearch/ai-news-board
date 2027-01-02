@@ -113,23 +113,23 @@ Optional check, once the articles have been fetched: `python3 extract_spans.py -
 
 The notices have a program of their own, `sovereign_watch.py`. A pass allows up to 120 document checks and six model calls.
 
-## AI assistance and interests
+## AI assistance
 
 The author directed the work and approved this version for release.
 
-| Model, maker | Harness | Work done | Its maker's interest |
-|---|---|---|---|
-| Claude Opus 4.8 to 5.6, Anthropic | not recorded | Original method, tiers, present page, wording | A subject on the board; no independent check on its own company |
-| GPT-5.6 Sol, GPT-6 and GPT-6.2 Sol, OpenAI | Codex, version not recorded; in part not recorded | Source-class rules, label records, coding-tools code, Sovereign Watch repair, earlier updates | A subject on the board; coding-tools part covers its own tool Codex |
-| Gemma 4, Gemini 4 Neon and a model not recorded, Google | Antigravity, version not recorded; in part not recorded | Number-comparison checks, labels, draft review of page and selected parts | A subject on the board; no independent check on its own company |
-| Qwen 3.8 (qwen3.8), Alibaba | not recorded | Sovereign Watch notice review | A subject on the board |
-| Gemini 4 Neon, Google | Antigravity 1.6.5 | Draft of this page; arXiv new-papers panel; Hacker News date guard | A subject on the board; no independent check on its own company |
-| Claude Fable 5.2, Anthropic | Claude Code 2.1.358 | Planning, check of the draft | A subject on the board; no independent check on its own company |
-| GPT-6.2 Sol, OpenAI | Codex | Review of the arXiv new-papers panel | A subject on the board; no independent check on its own company |
+| Model, maker | Harness | Work done |
+|---|---|---|
+| Claude Opus 4.8 to 5.6, Anthropic | not recorded | Original method, tiers, present page, wording |
+| GPT-5.6 Sol, GPT-6 and GPT-6.2 Sol, OpenAI | Codex, version not recorded; in part not recorded | Source-class rules, label records, coding-tools code, Sovereign Watch repair, earlier updates |
+| Gemma 4, Gemini 4 Neon and a model not recorded, Google | Antigravity, version not recorded; in part not recorded | Number-comparison checks, labels, draft review of page and selected parts |
+| Qwen 3.8 (qwen3.8), Alibaba | not recorded | Sovereign Watch notice review |
+| Gemini 4 Neon, Google | Antigravity 1.6.5 | Draft of this page; arXiv new-papers panel; Hacker News date guard |
+| Claude Fable 5.2, Anthropic | Claude Code 2.1.358 | Planning, check of the draft |
+| GPT-6.2 Sol, OpenAI | Codex | Review of the arXiv new-papers panel |
 
 These models are not neutral, and AI errors may survive review.
 
-All stand under the same published rules as every other subject. Independent analysis, not investment advice.
+Their makers are subjects on the board and stand under the same published rules as every other subject. Independent analysis, not investment advice.
 
 ## Licence
 
